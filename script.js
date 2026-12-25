@@ -21,40 +21,73 @@ const categories = [
  {id:"concerts",lv:"Koncerti un pasākumi",en:"Concerts & events",ru:"Концерты и события"}
 ];
 const tierNames=["FREE","PREMIUM","LUXURY","EXCLUSIVE"];
-const tierCounts=[6,20,20,20];
+const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
+const tierCounts=[3,5,5,5];
 const designNames={
-lv:["Zelta elegance","Maigais zieds","Klasiskais šarms","Mūsdienu minimālisms","Blush romantika","Botāniskais sapnis"],
-en:["Golden elegance","Soft bloom","Classic charm","Modern minimal","Blush romance","Botanical dream"],
-ru:["Золотая элегантность","Нежный цветок","Классический шарм","Современный минимализм","Розовая романтика","Ботаническая мечта"]
+ lv:[
+  ["Maigais zieds","Zelta minimālisms","Blush romantika"],
+  ["Zelta elegance","Klasiskais šarms","Botāniskais sapnis","Mūsdienu līnijas","Pērļu maigums"],
+  ["Luxury roze","Zīda pieskāriens","Marmora elegance","Šampanieša vakars","Zelta ornaments"],
+  ["Royal gold","Signature romance","Velvet night","Imperial floral","The grand soirée"]
+ ],
+ en:[
+  ["Soft bloom","Golden minimal","Blush romance"],
+  ["Golden elegance","Classic charm","Botanical dream","Modern lines","Pearl softness"],
+  ["Luxury rose","Silk touch","Marble elegance","Champagne evening","Golden ornament"],
+  ["Royal gold","Signature romance","Velvet night","Imperial floral","The grand soirée"]
+ ],
+ ru:[
+  ["Нежный цветок","Золотой минимализм","Розовая романтика"],
+  ["Золотая элегантность","Классический шарм","Ботанический сон","Современные линии","Жемчужная нежность"],
+  ["Роскошная роза","Шёлковое прикосновение","Мраморная элегантность","Шампанский вечер","Золотой орнамент"],
+  ["Королевское золото","Фирменная романтика","Бархатная ночь","Имперский цветочный","Большой вечер"]
+ ]
 };
-let activeCategory="all", lang="lv";
+let activeCategory="all", activeTier="all", lang="lv";
 const $=s=>document.querySelector(s);
 function categoryName(c){return c[lang]}
-function renderCategories(){ $("#categories").innerHTML=categories.map(c=>`<button class="chip ${activeCategory===c.id?"active":""}" data-cat="${c.id}">${categoryName(c)}</button>`).join(""); document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{activeCategory=b.dataset.cat;renderCategories();renderDesigns()}));}
+function renderCategories(){
+ $("#categories").innerHTML=categories.map(c=>`<button class="chip ${activeCategory===c.id?"active":""}" data-cat="${c.id}">${categoryName(c)}</button>`).join("");
+ document.querySelectorAll("#categories .chip").forEach(b=>b.addEventListener("click",()=>{activeCategory=b.dataset.cat;renderCategories();renderDesigns()}));
+}
+function renderTierFilters(){
+ const labels={lv:["Visi līmeņi","Bezmaksas","Premium","Luxury","Exclusive"],en:["All tiers","Free","Premium","Luxury","Exclusive"],ru:["Все уровни","Бесплатные","Premium","Luxury","Exclusive"]}[lang];
+ $("#tierFilters").innerHTML=labels.map((label,i)=>`<button class="chip tier-chip ${activeTier===(i===0?"all":String(i-1))?"active":""}" data-tier="${i===0?"all":String(i-1)}">${label}</button>`).join("");
+ document.querySelectorAll("#tierFilters .chip").forEach(b=>b.addEventListener("click",()=>{activeTier=b.dataset.tier;renderTierFilters();renderDesigns()}));
+}
+function buildCatalog(){
+ const cards=[];
+ categories.slice(1).forEach(cat=>{
+  tierCounts.forEach((count,tier)=>{
+   for(let i=0;i<count;i++){
+    const name=designNames[lang][tier][i];
+    cards.push({n:cards.length+1,tier,cat,name,variant:i});
+   }
+  });
+ });
+ return cards;
+}
 function renderDesigns(){
- const catList=categories.slice(1);
- let cards=[];
- let n=0;
- tierCounts.forEach((count,tier)=>{for(let i=0;i<count;i++){const cat=catList[n%catList.length];const name=designNames[lang][n%6];cards.push({n:n+1,tier,cat,name});n++;}});
- const shown=activeCategory==="all"?cards:cards.filter(c=>c.cat.id===activeCategory);
- $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card" data-design="${c.n}" aria-label="${c.name}, ${tierNames[c.tier]}, ${["€0.00","€4.99","€6.99","€9.99"][c.tier]}"><span class="design-art"><span class="mini-card"><small>YOU ARE INVITED</small><strong>${c.name}</strong><small>${c.cat[lang].toUpperCase()}</small><small style="margin-top:12px">✧</small></span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(2,"0")}</span></h3><span>${tierNames[c.tier]} ${["€0.00","€4.99","€6.99","€9.99"][c.tier]}</span></span></button>`).join("") || `<p>${lang==="lv"?"Šajā kategorijā dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this category yet."}</p>`;
+ const cards=buildCatalog();
+ const shown=cards.filter(c=>(activeCategory==="all"||c.cat.id===activeCategory)&&(activeTier==="all"||String(c.tier)===activeTier));
+ const countText={lv:`Atrasti ${shown.length} dizaini`,en:`${shown.length} designs found`,ru:`Найдено дизайнов: ${shown.length}`}[lang];
+ $("#catalogCount").textContent=countText;
+ $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier}" data-design="${c.n}" aria-label="${c.name}, ${tierNames[c.tier]}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} variant-${c.variant}"><span class="mini-card"><small>YOU ARE INVITED</small><strong>${c.name}</strong><small>${c.cat[lang].toUpperCase()}</small><small style="margin-top:12px">✧</small></span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierNames[c.tier]} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
  document.querySelectorAll(".design-card").forEach(card=>card.addEventListener("click",()=>{
   const selected=cards.find(item=>item.n===Number(card.dataset.design));
   if(!selected)return;
   const title=selected.name+" — "+selected.cat[lang];
-  $("#editName").value=title;
-  $("#previewName").textContent=title;
-  const status=$("#editorStatus");
+  $("#editName").value=title;$("#previewName").textContent=title;
   const messages={
-   lv:selected.tier===0?"Izvēlēts bezmaksas dizaina paraugs. Vari rediģēt tekstu un saglabāt PDF. Maksas dizains izvēlēts priekšskatījumam; apmaksa vēl nav pieslēgta.":"Izvēlēts "+tierNames[selected.tier]+" dizaina paraugs. Vari apskatīt un rediģēt tekstu; tiešsaistes apmaksa un maksas lejupielāde vēl nav pieslēgta.",
-   en:selected.tier===0?"Free design sample selected. Edit the text and save as PDF. Paid designs are preview samples; checkout is not connected yet.":" "+tierNames[selected.tier]+" design sample selected. You can preview and edit the text; online checkout and paid downloads are not enabled yet.",
-   ru:selected.tier===0?"Выбран образец бесплатного дизайна. Измените текст и сохраните PDF. Платные дизайны пока доступны только для просмотра.":"Выбран образец дизайна "+tierNames[selected.tier]+". Можно просмотреть и изменить текст; онлайн-оплата и платное скачивание пока не подключены."
+   lv:selected.tier===0?"Izvēlēts bezmaksas dizaina paraugs. Vari rediģēt tekstu un saglabāt PDF.":"Izvēlēts "+tierNames[selected.tier]+" dizaina paraugs. Maksājumi un maksas lejupielāde vēl nav pieslēgti.",
+   en:selected.tier===0?"Free design sample selected. Edit the text and save as PDF.":" "+tierNames[selected.tier]+" sample selected. Checkout and paid downloads are not enabled yet.",
+   ru:selected.tier===0?"Выбран образец бесплатного дизайна. Измените текст и сохраните PDF.":"Выбран образец "+tierNames[selected.tier]+". Оплата и платное скачивание пока не подключены."
   };
-  status.textContent=messages[lang];
+  $("#editorStatus").textContent=messages[lang];
   $("#create").scrollIntoView({behavior:"smooth",block:"start"});
  }));
 }
-function setLanguage(next){lang=next;document.documentElement.lang=next;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next][key])el.innerHTML=translations[next][key]});renderCategories();renderDesigns();}
+function setLanguage(next){lang=next;document.documentElement.lang=next;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next][key])el.innerHTML=translations[next][key]});renderCategories();renderTierFilters();renderDesigns();}
 $("#language").addEventListener("change",e=>setLanguage(e.target.value));
 const pairs=[["editName","previewName"],["editDate","previewDate"],["editPlace","previewPlace"],["editMessage","previewMessage"]];
 pairs.forEach(([input,preview])=>$("#"+input).addEventListener("input",e=>$("#"+preview).textContent=e.target.value));
