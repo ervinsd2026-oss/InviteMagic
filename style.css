@@ -1052,3 +1052,66 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .header-actions #language{color:#38312d!important;background:#fffdf9!important;color-scheme:light!important;border:1px solid #cdbba8!important;border-radius:22px!important;min-width:64px!important;padding:9px 28px 9px 13px!important;font-size:12px!important;font-weight:700!important;letter-spacing:.08em!important;cursor:pointer!important;appearance:auto!important}
 .header-actions #language option{background:#fffdf9!important;color:#38312d!important;font-weight:600!important;padding:10px!important}
 .header-actions #language:focus{outline:2px solid #b18c68!important;outline-offset:2px!important}
+
+
+/* Gilded language selector + signature InviteMagic wordmark */
+.site-header .header-actions #language{
+  color:#24180d!important;
+  background:linear-gradient(145deg,#fff0bd 0%,#e4c078 24%,#c99a4e 52%,#f3d995 76%,#b9873d 100%)!important;
+  color-scheme:light!important;
+  border:1px solid #f5dfaa!important;
+  border-radius:5px!important;
+  min-width:76px!important;
+  padding:10px 30px 10px 14px!important;
+  font-family:"DM Sans",sans-serif!important;
+  font-size:12px!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 4px rgba(89,55,14,.18),0 3px 12px rgba(0,0,0,.24),0 0 0 1px rgba(185,139,62,.35)!important;
+  cursor:pointer!important;
+  appearance:auto!important;
+}
+.site-header .header-actions #language option{
+  color:#24180d!important;
+  background:#fff4d8!important;
+  font-weight:700!important;
+}
+.site-header .header-actions #language:hover{
+  background:linear-gradient(145deg,#fff5d5 0%,#efd18d 28%,#d6aa5d 58%,#ffe8ae 82%,#c29449 100%)!important;
+  box-shadow:inset 0 1px 0 #fff,0 4px 16px rgba(205,163,91,.3),0 0 0 1px #e6c27e!important;
+}
+.site-header .header-actions #language:focus-visible{
+  outline:2px solid #f7e4b7!important;
+  outline-offset:3px!important;
+}
+
+/* Refined luxury wordmark */
+.site-header .brand{gap:11px!important}
+.site-header .brand .brand-mark{
+  color:#e7c47d!important;
+  font-size:30px!important;
+  text-shadow:0 0 7px rgba(238,207,143,.55),0 0 20px rgba(196,150,76,.32)!important;
+}
+.site-header .brand .brand-name{
+  font-family:"Cormorant Garamond","Playfair Display",serif!important;
+  font-size:clamp(34px,3.4vw,43px)!important;
+  font-weight:600!important;
+  font-style:normal!important;
+  letter-spacing:.055em!important;
+  line-height:.95!important;
+  background:linear-gradient(180deg,#fff8e7 0%,#f0d69e 24%,#bd8b43 48%,#f9e6b8 67%,#d4ad68 88%,#fff0cc 100%)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  color:transparent!important;
+  -webkit-text-stroke:.25px rgba(255,237,196,.35)!important;
+  text-shadow:0 2px 1px rgba(0,0,0,.42),0 5px 18px rgba(0,0,0,.3)!important;
+}
+.site-header .brand .brand-name span{
+  font-weight:500!important;
+  font-style:italic!important;
+  letter-spacing:.015em!important;
+}
+@media(max-width:620px){
+ .site-header .brand .brand-name{font-size:30px!important}
+ .site-header .brand .brand-mark{font-size:24px!important}
+}
