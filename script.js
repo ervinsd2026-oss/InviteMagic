@@ -35,12 +35,17 @@ function tierName(i){return ({lv:["BEZMAKSAS","PREMIUM","LUXURY","EXCLUSIVE"],en
 const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
 
 function premiumArtwork(i){
- const assets=["https://freesvg.org/img/1545769526.png","https://freesvg.org/img/vintage-floral-flourish-design-2.png","https://freesvg.org/img/1526399773.png"];
+ const assets=[
+  "https://freesvg.org/img/Flourishy-Floral-Design-12-Variation-1-No-Background.png",
+  "https://freesvg.org/img/1539122807.png",
+  "https://freesvg.org/img/Gold-Floral-Flourish-Motif-Frame-No-Background.png",
+  "https://freesvg.org/img/Flourishy-Floral-Design-11-Variation-1-No-Background.png"
+ ];
  const layouts=[
-  [0,"tr"],[1,"tl"],[2,"frame"],[0,"four"],[1,"opposite"],[2,"softframe"],[0,"ornate"]
+  [0,"tr"],[1,"frame"],[2,"softframe"],[3,"opposite"],[0,"four"],[2,"ornate"],[1,"tl"]
  ];
  const [asset,layout]=layouts[i%7];
- const second=assets[(asset+1)%3];
+ const second=assets[(asset+1)%assets.length];
  if(layout==="frame") return '<span class="premium-real-art frame"><img src="'+assets[asset]+'" alt=""></span>';
  if(layout==="softframe") return '<span class="premium-real-art softframe"><img src="'+assets[asset]+'" alt=""></span>';
  if(layout==="four") return '<span class="premium-real-art four"><img src="'+assets[asset]+'" alt=""></span>';
