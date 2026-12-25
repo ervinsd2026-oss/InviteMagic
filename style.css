@@ -1337,3 +1337,18 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-card.tier-3 .design-art.family-4 .mini-card strong,
 .design-card.tier-3 .design-art.family-4 .mini-monogram,
 .design-card.tier-3 .design-art.family-4 .mini-bottom{color:#e4c78e!important}
+
+
+/* Pearl & Silk — sixth art direction in the rotating collection */
+.design-art.family-5{--art-accent:#a99b87!important;background:linear-gradient(145deg,#eee7dc,#fffdf8 48%,#d7cabb)!important}
+.design-art.family-5 .mini-card{width:72%!important;height:86%!important;background:linear-gradient(145deg,#fffefa,#f1e9dc)!important;border:1px solid #d5c6b0!important;border-radius:48% 48% 2px 2px / 17% 17% 2px 2px!important;outline:1px solid rgba(255,255,255,.9)!important;outline-offset:4px!important;box-shadow:0 12px 30px rgba(82,68,53,.15)!important;color:#827260!important}
+.design-art.family-5 .mini-monogram{font-size:27px!important;color:#b29b7a!important}
+.design-art.family-5 .mini-card strong{font-family:"Cormorant Garamond",serif!important;font-style:italic!important;letter-spacing:.04em!important}
+.design-art.family-5 .mini-rule{width:60px!important;background:linear-gradient(90deg,transparent,#b7a17f,transparent)!important}
+.design-card.tier-2 .design-art.family-5 .mini-card{border:2px solid #c7b18b!important;box-shadow:0 14px 32px rgba(82,68,53,.2),inset 0 0 0 5px rgba(255,255,255,.6)!important}
+.design-card.tier-3 .design-art.family-5{background:linear-gradient(145deg,#756957,#d6c6a9)!important}
+.design-card.tier-3 .design-art.family-5 .mini-card{background:linear-gradient(145deg,#fff9e9,#e7d8bd)!important;border:2px solid #bca47b!important;color:#75634c!important}
+#liveInvite.family-5 .live-frame{background:linear-gradient(145deg,#fffefa,#f1e9dc)!important;border:1px solid #d5c6b0!important;border-radius:48% 48% 2px 2px / 12% 12% 2px 2px!important;color:#827260!important}
+#liveInvite.family-5 .live-frame h3{font-style:italic!important;color:#827260!important}
+#liveInvite.family-5 .live-divider{background:linear-gradient(90deg,transparent,#b7a17f,transparent)!important;width:70px!important}
+#liveInvite.selected-tier-3.family-5 .live-frame{background:linear-gradient(145deg,#fff9e9,#e7d8bd)!important;border:2px solid #bca47b!important}
