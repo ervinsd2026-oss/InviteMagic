@@ -49,8 +49,8 @@ function premiumArtwork(i){
 }
 function luxuryArtwork(i){
  const designs=[
-  {src:"https://freesvg.org/img/128881.png",name:"Midnight Floral",kind:"midnight"},
-  {src:"https://freesvg.org/img/128959.png",name:"Black Gold Roses",kind:"blackgold"},
+  {src:"https://www.publicdomainpictures.net/pictures/830000/velka/floral-border-square-frame.jpg",name:"Midnight Floral",kind:"midnight"},
+  {src:"https://www.publicdomainpictures.net/pictures/280000/nahled/floral-watercolor-invitation-frame.jpg",name:"Black Gold Roses",kind:"blackgold"},
   {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",name:"Champagne Royal",kind:"champagne"},
   {src:"https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",name:"Ivory Bloom",kind:"ivory"},
   {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-5-x-7-15703755802Hn.jpg",name:"Rose Garden",kind:"rosegarden"},
