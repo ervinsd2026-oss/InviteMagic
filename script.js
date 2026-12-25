@@ -35,25 +35,29 @@ function tierName(i){return ({lv:["BEZMAKSAS","PREMIUM","LUXURY","EXCLUSIVE"],en
 const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
 
 function premiumArtwork(i){
- const assets=[
+ const a=[
   "https://freesvg.org/img/Flourishy-Floral-Design-12-Variation-1-No-Background.png",
-  "https://freesvg.org/img/1539122807.png",
+  "https://freesvg.org/img/1483999629.png",
   "https://freesvg.org/img/Gold-Floral-Flourish-Motif-Frame-No-Background.png",
-  "https://freesvg.org/img/Flourishy-Floral-Design-11-Variation-1-No-Background.png"
+  "https://freesvg.org/img/1543863902.png",
+  "https://freesvg.org/img/1518195893.png",
+  "https://freesvg.org/img/1554496712.png",
+  "https://freesvg.org/download/128531",
+  "https://freesvg.org/img/1548371442.png",
+  "https://freesvg.org/img/1548371434.png"
  ];
+ const img=(src,cls)=>'<img class="'+cls+'" src="'+src+'" alt="" loading="lazy" decoding="async">';
  const layouts=[
-  [0,"tr"],[1,"frame"],[2,"softframe"],[3,"opposite"],[0,"four"],[2,"ornate"],[1,"tl"]
+  '<span class="premium-real-art full">'+img(a[0],"main")+'</span>',
+  '<span class="premium-real-art corners">'+img(a[1],"main")+'</span>',
+  '<span class="premium-real-art circle">'+img(a[2],"main")+'</span>',
+  '<span class="premium-real-art full">'+img(a[3],"main")+'</span>',
+  '<span class="premium-real-art full">'+img(a[4],"main")+'</span>',
+  '<span class="premium-real-art cross">'+img(a[6],"main")+'<img class="accent" src="'+a[5]+'" alt="" loading="lazy" decoding="async"></span>',
+  '<span class="premium-real-art roses">'+img(a[7],"main")+'<img class="accent" src="'+a[8]+'" alt="" loading="lazy" decoding="async"></span>'
  ];
- const [asset,layout]=layouts[i%7];
- const second=assets[(asset+1)%assets.length];
- if(layout==="frame") return '<span class="premium-real-art frame"><img src="'+assets[asset]+'" alt=""></span>';
- if(layout==="softframe") return '<span class="premium-real-art softframe"><img src="'+assets[asset]+'" alt=""></span>';
- if(layout==="four") return '<span class="premium-real-art four"><img src="'+assets[asset]+'" alt=""></span>';
- if(layout==="opposite") return '<span class="premium-real-art opposite"><img src="'+assets[asset]+'" alt=""><img src="'+assets[asset]+'" alt=""></span>';
- if(layout==="ornate") return '<span class="premium-real-art ornate"><img src="'+assets[asset]+'" alt=""><img src="'+second+'" alt=""></span>';
- return '<span class="premium-real-art '+layout+'"><img src="'+assets[asset]+'" alt=""></span>';
+ return layouts[i%layouts.length];
 }
-
 const tierCounts=[3,7,7,7];
 const designNames={
  lv:[
