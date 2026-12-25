@@ -47,6 +47,19 @@ function premiumArtwork(i){
  const d=designs[i%designs.length];
  return '<span class="premium-real-art premium-photo premium-'+d.kind+'"><img class="main" src="'+d.src+'" alt="'+d.name+'" loading="lazy" decoding="async"></span>';
 }
+function luxuryArtwork(i){
+ const designs=[
+  {src:"https://freesvg.org/img/128881.png",name:"Midnight Floral",kind:"midnight"},
+  {src:"https://freesvg.org/img/128959.png",name:"Black Gold Roses",kind:"blackgold"},
+  {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",name:"Champagne Royal",kind:"champagne"},
+  {src:"https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",name:"Ivory Bloom",kind:"ivory"},
+  {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-5-x-7-15703755802Hn.jpg",name:"Rose Garden",kind:"rosegarden"},
+  {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-7-x-5.jpg",name:"Golden Baroque",kind:"baroque"},
+  {src:"https://www.publicdomainpictures.net/pictures/520000/velka/floral-frame-invitation-card.png",name:"Royal Ornate Frame",kind:"ornate"}
+ ];
+ const d=designs[i%designs.length];
+ return '<span class="luxury-real-art luxury-'+d.kind+'"><img class="main" src="'+d.src+'" alt="'+d.name+'" loading="lazy" decoding="async"></span>';
+}
 const tierCounts=[3,7,7,7];
 const designNames={
  lv:[
@@ -97,7 +110,7 @@ function renderDesigns(){
  const shown=cards.filter(c=>(activeCategory==="all"||c.cat.id===activeCategory)&&(activeTier==="all"||String(c.tier)===activeTier));
  const countText={lv:`Atrasti ${shown.length} dizaini`,en:`${shown.length} designs found`,ru:`Найдено дизайнов: ${shown.length}`}[lang];
  $("#catalogCount").textContent=countText;
- $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="suite-envelope" aria-hidden="true"></span><span class="suite-insert" aria-hidden="true"></span><span class="suite-vellum" aria-hidden="true"></span><span class="suite-ribbon" aria-hidden="true"></span><span class="art-frame" aria-hidden="true"></span><span class="art-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="suite-seal" aria-hidden="true">${c.tier===3?"✦":"❧"}</span><span class="mini-card card-face tier-face-${c.tier} family-face-${c.variant} variant-face-${c.variant}"><span class="premium-art" aria-hidden="true">${c.tier===1?premiumArtwork(c.variant):""}</span><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":c.variant===4?"IM":"❦"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?'❧':'—'}</i><span class="free-side-art" aria-hidden="true"><img class="free-real-art free-real-0" src="https://freesvg.org/img/1530121284.png" alt=""><img class="free-real-art free-real-1" src="https://freesvg.org/img/1551573131.png" alt=""><img class="free-real-art free-real-2" src="https://freesvg.org/img/1536171392.png" alt="">
+ $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="suite-envelope" aria-hidden="true"></span><span class="suite-insert" aria-hidden="true"></span><span class="suite-vellum" aria-hidden="true"></span><span class="suite-ribbon" aria-hidden="true"></span><span class="art-frame" aria-hidden="true"></span><span class="art-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="suite-seal" aria-hidden="true">${c.tier===3?"✦":"❧"}</span><span class="mini-card card-face tier-face-${c.tier} family-face-${c.variant} variant-face-${c.variant}"><span class="premium-art" aria-hidden="true">${c.tier===1?premiumArtwork(c.variant):c.tier===2?luxuryArtwork(c.variant):""}</span><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":c.variant===4?"IM":"❦"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?'❧':'—'}</i><span class="free-side-art" aria-hidden="true"><img class="free-real-art free-real-0" src="https://freesvg.org/img/1530121284.png" alt=""><img class="free-real-art free-real-1" src="https://freesvg.org/img/1551573131.png" alt=""><img class="free-real-art free-real-2" src="https://freesvg.org/img/1536171392.png" alt="">
 <svg class="free-botanical botanical-0" viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg">
 <g fill="none" stroke="#78836e" stroke-linecap="round" stroke-linejoin="round">
 <path stroke-width="2.1" d="M490 705C453 635 448 570 425 508C399 438 418 382 447 320C472 266 471 201 450 130"/>
