@@ -92,8 +92,18 @@ function renderDesigns(){
   const preview=$("#liveInvite");
   preview.className="live-invite selected-tier-"+selected.tier+" selected-variant-"+selected.variant+" family-"+selected.variant;
   preview.dataset.category=selected.cat.id;
-  const photoSet=["https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=90","https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1200&q=90","https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=1200&q=90","https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1200&q=90","https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1200&q=90","https://images.unsplash.com/photo-1507504031003-b417219a0aced?auto=format&fit=crop&w=1200&q=90"];
-  const livePhoto=$("#livePhoto");if(livePhoto){livePhoto.src=photoSet[selected.variant%photoSet.length];livePhoto.style.opacity=selected.tier===0?".13":selected.tier===1?".30":selected.tier===2?".38":".30";}
+  const photoSet=[
+   "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=92",
+   "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=92",
+   "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1400&q=92",
+   "https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=1400&q=92",
+   "https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1400&q=92",
+   "https://images.unsplash.com/photo-1507504031003-b417219a0aced?auto=format&fit=crop&w=1400&q=92"
+  ];
+  const tierPhotos=[
+   photoSet[0],photoSet[1],photoSet[2],photoSet[3],photoSet[4],photoSet[5]
+  ];
+  const livePhoto=$("#livePhoto");if(livePhoto){livePhoto.src=photoSet[selected.variant%photoSet.length];livePhoto.style.opacity=selected.tier===0?".20":selected.tier===1?".72":selected.tier===2?".58":".68";}
   const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
   const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e","#bda77d"];
   preview.style.setProperty("--accent",selected.tier===0?variantAccents[selected.variant]:accents[selected.tier]);
