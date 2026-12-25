@@ -1,14 +1,30 @@
-# InviteMagic — pirmā mājaslapas versija
+# InviteMagic
 
-## Kas ir iekļauts
-- Responsīva sākumlapa Luxury stilā ar modernizētu izkārtojumu un saglabātu krēmkrāsas, rozā un zelta paleti.
-- LV / EN / RU valodu pārslēgšana.
-- 14 notikumu kategorijas un 66 kataloga ierakstu paraugi (6 FREE, 20 PREMIUM, 20 LUXURY, 20 EXCLUSIVE).
-- Vienkāršs interaktīvs ielūguma priekšskatījums.
-- Pārlūka drukas logs, kurā var izvēlēties “Save as PDF”.
+Static HTML/CSS/JavaScript invitation maker prototype.
 
-## Publicēšana Cloudflare
-Šī ir statiska HTML/CSS/JS lapa. Cloudflare konfigurācijā jāizmanto repozitorija saknes mape, kurā atrodas `index.html`, `style.css` un `script.js`.
+## Files
+- `index.html` — page structure and language content
+- `style.css` — responsive styling
+- `script.js` — catalog, language switching and editor interactions
+- `wrangler.jsonc` — Cloudflare Workers static asset configuration
 
-## Svarīgi
-Šī ir sākotnējā prototipa versija. Kataloga kartītes ir dizaina vietturi, nevis 66 pabeigti unikāli mākslas darbi. Tiešsaistes maksājumi, lietotāju konti un droša maksas satura piekļuves kontrole vēl nav ieviesti. Pirms pārdošanas tie jāizstrādā un jāpārbauda servera pusē.
+## Catalog
+14 event categories. Each category contains generated sample cards:
+- 3 FREE
+- 5 PREMIUM
+- 5 LUXURY
+- 5 EXCLUSIVE
+
+Prices: FREE €0.00, PREMIUM €4.99, LUXURY €6.99, EXCLUSIVE €9.99.
+
+The cards are varied prototype layouts, not 252 individually illustrated finished designs.
+
+## Cloudflare
+The repository is configured as a Cloudflare Pages project with:
+- Production branch: `main`
+- Build command: none (plain static files)
+- Build output directory: `.` (repository root)
+- Automatic production deployments enabled
+
+## Not yet implemented
+Online payments, customer accounts, server-side paid-download entitlement, and finished unique invitation artwork. Do not treat the prototype's client-side preview or print flow as secure paid-content delivery.
