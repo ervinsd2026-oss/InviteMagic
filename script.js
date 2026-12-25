@@ -36,27 +36,17 @@ const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
 
 function premiumArtwork(i){
  const a=[
-  "https://freesvg.org/img/Flourishy-Floral-Design-12-Variation-1-No-Background.png",
-  "https://freesvg.org/img/1483999629.png",
-  "https://freesvg.org/img/Gold-Floral-Flourish-Motif-Frame-No-Background.png",
-  "https://freesvg.org/img/1543863902.png",
-  "https://freesvg.org/img/1518195893.png",
-  "https://freesvg.org/img/1554496712.png",
-  "https://spaces-cdn.clipsafari.com/1nlim7ef6v589wau74i8kfmo5tpr",
-  "https://freesvg.org/img/1548371442.png",
-  "https://freesvg.org/img/1548371434.png"
+  "https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",
+  "https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",
+  "https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-5-x-7-15703755802Hn.jpg",
+  "https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-7-x-5.jpg",
+  "https://www.publicdomainpictures.net/pictures/520000/velka/floral-frame-invitation-card.png",
+  "https://www.publicdomainpictures.net/pictures/410000/velka/roses-floral-invitation-card.jpg",
+  "https://www.publicdomainpictures.net/pictures/610000/velka/floral-message-card.jpg"
  ];
- const img=(src,cls)=>'<img class="'+cls+'" src="'+src+'" alt="" loading="lazy" decoding="async">';
- const layouts=[
-  '<span class="premium-real-art full">'+img(a[0],"main")+'</span>',
-  '<span class="premium-real-art corners">'+img(a[1],"main")+'</span>',
-  '<span class="premium-real-art circle">'+img(a[2],"main")+'</span>',
-  '<span class="premium-real-art full">'+img(a[3],"main")+'</span>',
-  '<span class="premium-real-art full">'+img(a[4],"main")+'</span>',
-  '<span class="premium-real-art cross">'+img(a[6],"main")+'<img class="accent" src="'+a[5]+'" alt="" loading="lazy" decoding="async"></span>',
-  '<span class="premium-real-art roses">'+img(a[7],"main")+'<img class="accent" src="'+a[8]+'" alt="" loading="lazy" decoding="async"></span>'
- ];
- return layouts[i%layouts.length];
+ const labels=["Ivory Gold Roses","Watercolor Garden","Red Botanical Corners","Wildflower Portrait","Golden Floral Frame","Vintage Rose Garden","Painted Floral Garden"];
+ const src=a[i%a.length];
+ return '<span class="premium-real-art premium-photo"><img class="main" src="'+src+'" alt="'+labels[i%labels.length]+'" loading="lazy" decoding="async"></span>';
 }
 const tierCounts=[3,7,7,7];
 const designNames={
