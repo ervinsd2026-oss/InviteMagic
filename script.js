@@ -83,14 +83,14 @@ function renderDesigns(){
  const shown=cards.filter(c=>(activeCategory==="all"||c.cat.id===activeCategory)&&(activeTier==="all"||String(c.tier)===activeTier));
  const countText={lv:`Atrasti ${shown.length} dizaini`,en:`${shown.length} designs found`,ru:`Найдено дизайнов: ${shown.length}`}[lang];
  $("#catalogCount").textContent=countText;
- $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} variant-${c.variant}"><span class="mini-card"><i class="mini-flower" aria-hidden="true">❀</i><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><i class="mini-bottom" aria-hidden="true">✧</i></span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierName(c.tier)} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
+ $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="mini-card"><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":"IM"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?"❦":c.variant===4?"✧":"—"}</i></span><span class="art-caption">${c.variant===0?"CLASSIC":c.variant===1?"EDITORIAL":c.variant===2?"BOTANICAL":c.variant===3?"ARCHITECTURAL":"COUTURE"}</span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierName(c.tier)} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
  document.querySelectorAll(".design-card").forEach(card=>card.addEventListener("click",()=>{
   const selected=cards.find(item=>item.n===Number(card.dataset.design));
   if(!selected)return;
   const title=selected.name+" — "+selected.cat[lang];
   $("#editName").value=title;$("#previewName").textContent=title;
   const preview=$("#liveInvite");
-  preview.className="live-invite selected-tier-"+selected.tier+" selected-variant-"+selected.variant;
+  preview.className="live-invite selected-tier-"+selected.tier+" selected-variant-"+selected.variant+" family-"+selected.variant;
   preview.dataset.category=selected.cat.id;
   const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
   const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e"];
