@@ -2655,3 +2655,30 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite .selected-card-preview .mini-card.tier-face-1>*:not(.premium-art){position:relative!important;z-index:2!important}
 .design-art .mini-card.tier-face-1 .premium-art,
 #liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-art{z-index:1!important}
+
+
+/* v57 — seven Premium compositions: distinct image framing, paper tone and editorial treatment */
+.design-art .mini-card.tier-face-1{border-radius:1px!important}
+.design-art .mini-card.tier-face-1 .premium-real-art img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-real-art img.main{object-fit:cover!important}
+.design-art .mini-card.tier-face-1 .premium-ivory img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-ivory img.main{object-position:center!important}
+.design-art .mini-card.tier-face-1 .premium-watercolor img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-watercolor img.main{object-position:center 36%!important;transform:scale(1.04)!important}
+.design-art .mini-card.tier-face-1 .premium-rose img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-rose img.main{object-position:center 60%!important;transform:scale(1.08)!important}
+.design-art .mini-card.tier-face-1 .premium-wildflower img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-wildflower img.main{object-position:center!important;transform:scale(1.02)!important}
+.design-art .mini-card.tier-face-1 .premium-frame img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-frame img.main{object-fit:fill!important;opacity:.98!important}
+.design-art .mini-card.tier-face-1 .premium-crest img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-crest img.main{object-position:center 28%!important;transform:scale(1.12)!important;filter:sepia(.13) saturate(.9)!important}
+.design-art .mini-card.tier-face-1 .premium-blush img.main,
+#liveInvite .selected-card-preview .mini-card.tier-face-1 .premium-blush img.main{object-position:center 72%!important;transform:scale(1.09)!important;filter:saturate(.86) brightness(1.025)!important}
+.design-art .mini-card.tier-face-1 .premium-crest,
+.design-art .mini-card.tier-face-1 .premium-blush,
+.design-art .mini-card.tier-face-1 .premium-ivory,
+.design-art .mini-card.tier-face-1 .premium-watercolor,
+.design-art .mini-card.tier-face-1 .premium-rose,
+.design-art .mini-card.tier-face-1 .premium-wildflower,
+.design-art .mini-card.tier-face-1 .premium-frame{background:#fbf6ed!important}
