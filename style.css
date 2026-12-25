@@ -2075,7 +2075,11 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 }
 .design-art .mini-card.tier-face-0.variant-face-0 .botanical-0,
 .design-art .mini-card.tier-face-0.variant-face-1 .botanical-1,
-.design-art .mini-card.tier-face-0.variant-face-2 .botanical-2{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-2 .botanical-2,
+.design-art .mini-card.tier-face-0.variant-face-3 .botanical-3,
+.design-art .mini-card.tier-face-0.variant-face-4 .botanical-4,
+.design-art .mini-card.tier-face-0.variant-face-5 .botanical-5,
+.design-art .mini-card.tier-face-0.variant-face-6 .botanical-6{display:block!important;}
 .design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{color:#aaa18f!important;width:35%!important;right:7%!important;}
 .design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{color:#a2a58f!important;width:39%!important;right:5%!important;top:7%!important;bottom:7%!important;}
 .design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{color:#b1a28e!important;width:42%!important;right:3%!important;top:13%!important;bottom:8%!important;}
@@ -2114,3 +2118,17 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  #create #liveInvite.selected-tier-0 .live-frame{background:#fffefa!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
  #create #liveInvite.selected-tier-0 .live-botanical{display:flex!important;visibility:visible!important;}
 }
+
+/* v31 — every FREE card gets its own botanical ornament */
+.design-art .mini-card.tier-face-0 .free-side-art svg{display:none!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .botanical-0{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .botanical-1{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .botanical-2{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-3 .free-side-art .botanical-3{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-4 .free-side-art .botanical-4{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-5 .free-side-art .botanical-5{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-6 .free-side-art .botanical-6{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-3 .free-side-art{color:#aaa18f!important;width:39%!important;right:5%!important;top:10%!important;bottom:10%!important;}
+.design-art .mini-card.tier-face-0.variant-face-4 .free-side-art{color:#b4a58e!important;width:37%!important;right:6%!important;top:9%!important;bottom:9%!important;}
+.design-art .mini-card.tier-face-0.variant-face-5 .free-side-art{color:#9fa58f!important;width:40%!important;right:4%!important;top:8%!important;bottom:8%!important;}
+.design-art .mini-card.tier-face-0.variant-face-6 .free-side-art{color:#b1a08a!important;width:38%!important;right:6%!important;top:12%!important;bottom:12%!important;}
