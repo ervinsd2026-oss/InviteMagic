@@ -72,7 +72,7 @@ function buildCatalog(){
   tierCounts.forEach((count,tier)=>{
    for(let i=0;i<count;i++){
     const name=designNames[lang][tier][i];
-    cards.push({n:cards.length+1,tier,cat,name,variant:i});
+    cards.push({n:cards.length+1,tier,cat,name,variant:(i+tier)%6});
    }
   });
  });
@@ -93,7 +93,7 @@ function renderDesigns(){
   preview.className="live-invite selected-tier-"+selected.tier+" selected-variant-"+selected.variant+" family-"+selected.variant;
   preview.dataset.category=selected.cat.id;
   const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
-  const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e"];
+  const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e","#bda77d"];
   preview.style.setProperty("--accent",selected.tier===0?variantAccents[selected.variant]:accents[selected.tier]);
   const messages={
    lv:selected.tier===0?"Izvēlēts bezmaksas dizains. Priekšskatījumā redzams tā noformējums — vari mainīt tekstu, datumu, vietu un krāsu.":"Izvēlēts "+tierName(selected.tier)+" dizaina paraugs. Vari apskatīt un personalizēt noformējumu; maksājumi vēl nav pieslēgti.",
