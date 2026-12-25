@@ -2249,3 +2249,30 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  .design-art .mini-card.tier-face-0 .free-side-art{width:43%!important;right:0!important;top:12%!important;bottom:10%!important}
  .design-art .mini-card.tier-face-0>*:not(.free-side-art){max-width:62%!important}
 }
+
+
+/* v40 — restore natural botanical colour and blend the artwork with the card paper */
+.design-art .mini-card.tier-face-0{
+  background-color:#fffdf7!important;
+  background-image:radial-gradient(ellipse at 82% 48%,rgba(211,197,169,.14),transparent 54%),linear-gradient(105deg,#fffdf8 0%,#fffdf7 58%,#faf7ef 100%)!important;
+  isolation:isolate!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art{
+  top:12%!important;right:1%!important;bottom:10%!important;width:40%!important;
+  opacity:1!important;-webkit-mask-image:none!important;mask-image:none!important;
+  overflow:hidden!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art img.free-botanical{
+  display:none!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  object-fit:contain!important;object-position:center right!important;mix-blend-mode:multiply!important;
+  opacity:.94!important;filter:contrast(1.04) saturate(.92)!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art img.botanical-0,
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art img.botanical-1,
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art img.botanical-2{display:block!important}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{width:37%!important;right:3%!important;top:17%!important;bottom:15%!important}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{width:40%!important;right:1%!important;top:12%!important;bottom:11%!important}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{width:42%!important;right:0!important;top:10%!important;bottom:9%!important}
+.design-art .mini-card.tier-face-0>*:not(.free-side-art){position:relative!important;z-index:3!important}
+.design-art .mini-card.tier-face-0 .free-side-art{z-index:2!important}
+@media(max-width:640px){.design-art .mini-card.tier-face-0 .free-side-art{width:39%!important;right:0!important}}
