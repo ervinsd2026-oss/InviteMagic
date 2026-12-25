@@ -204,3 +204,89 @@ body{background:var(--night);color:#f5eadb;font-family:"DM Sans",sans-serif}
 .footer p,.footer small{color:#d5c0a0}
 @media(max-width:700px){.main-nav{gap:13px;font-size:9px}.site-header{padding:0 4vw}.hero{background:radial-gradient(ellipse at 50% 35%,#593821,#120c09 75%)}.hero h1{font-size:56px}.hero-text{font-size:19px}.hero-art{margin-top:15px}.trust-strip{background:#17100c}.section{background:#f0e2cf}}
 @media print{body{background:white;color:black}.site-header,.announcement,.footer,.hero,.trust-strip,.section:not(#create),.create-intro,.editor-controls{display:none!important}.create-section{background:white;padding:0}.editor{display:block;box-shadow:none;padding:0}.preview-wrap{background:white;padding:0}.live-invite{box-shadow:none}}
+
+
+/* FLORAL ROYAL BOUTIQUE — ornamental finish */
+:root{--gold:#c8a05f;--gold-light:#f0d7a4;--rose:#bd8b80;--night:#100a09;--night-soft:#1d1210}
+body{background:#100a09;color:#f6eadb}
+.announcement{background:#090606;color:#e8c98e;border-bottom:1px solid #73552f;letter-spacing:.26em;padding:12px}
+.site-header{background:rgba(13,8,7,.97);border-bottom:1px solid #6c4d2b;box-shadow:0 8px 35px #0005}
+.brand{font-family:"Cormorant Garamond","Playfair Display",serif;font-size:32px;letter-spacing:.02em;color:#f7ebdc}
+.main-nav{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e5d5c1}
+.header-actions select{background:#160e0b;color:#f3e5d1;border-color:#86663a}
+.button{background:linear-gradient(135deg,#f5dfb0,#c69a55 52%,#8f612f);color:#24170f;border:1px solid #e6c27f;border-radius:30px;box-shadow:0 8px 25px #0006;font-family:"Cormorant Garamond",serif;font-size:16px;letter-spacing:.08em;text-transform:none;padding:14px 28px}
+.button:hover{background:linear-gradient(135deg,#fff0ca,#d5ac68);color:#1b1009}
+.hero{min-height:700px;padding:85px 9vw;background:radial-gradient(ellipse at 70% 40%,#4a2d24 0,#21130f 42%,#0d0807 82%);position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;background-image:url('floral-ornament.svg');background-position:left center;background-size:auto 115%;background-repeat:no-repeat;opacity:.72;z-index:-1;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0706d9 0%,#100907a8 45%,#120b08a8 100%);z-index:-1;pointer-events:none}
+.hero-copy{max-width:570px}
+.eyebrow{color:#e1bd7b;letter-spacing:.3em}
+.hero h1{font-family:"Cormorant Garamond","Playfair Display",serif;font-size:clamp(66px,7vw,100px);line-height:.9;letter-spacing:-.02em;color:#fff4e5;text-shadow:0 3px 25px #0008}
+.hero h1 em,.section h2 em,.create-intro h2 em{color:#e1bd7b}
+.hero-text{font-family:"Cormorant Garamond",serif;font-size:23px;line-height:1.55;color:#e2d0ba}
+.hero-note{color:#e3cda9}
+.hero-note span:first-child{color:#e8c57e}
+.hero-art{height:530px;background:radial-gradient(ellipse,#d1a15b30,transparent 65%)}
+.invitation-card{width:320px;height:430px;background:linear-gradient(145deg,#fff8eb,#e9d4b8);box-shadow:0 28px 90px #000b;border:1px solid #d5ad6c;transform:rotate(2deg);padding:15px;position:relative}
+.invitation-card:before{content:"";position:absolute;inset:7px;background:url('floral-ornament.svg') center/cover no-repeat;opacity:.14;pointer-events:none}
+.card-frame{position:relative;border:1px solid #b78a4e;outline:1px solid #e0c18c;outline-offset:-8px;color:#79532d;padding:43px 20px}
+.card-frame:before,.card-frame:after{content:"❧";position:absolute;color:#b68a4d;font-size:44px;line-height:1}
+.card-frame:before{top:8px;left:12px;transform:rotate(-25deg)}
+.card-frame:after{bottom:8px;right:12px;transform:rotate(155deg)}
+.card-sparkle,.card-bottom{color:#b88948}
+.invite-script{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:43px;color:#67432a}
+.invite-name{font-family:"Cormorant Garamond",serif;color:#3d281b;font-size:27px;letter-spacing:.28em}
+.invite-detail{color:#755735}
+.flower{font-size:150px;color:#c58d80;opacity:.88;text-shadow:0 8px 30px #0007;filter:drop-shadow(0 0 12px #d7ad7433)}
+.flower-one{top:4px;right:1%;font-size:145px}
+.flower-two{bottom:0;left:-2%;font-size:175px}
+.hero-stamp{background:#120b08aa;color:#e9cb91;border-color:#b58a4d}
+.trust-strip{background:#130c09;border-block:1px solid #72522e;color:#ead6b7;padding:25px;letter-spacing:.1em}
+.section{background:linear-gradient(180deg,#f5eadb,#e6d3bc);color:#2c1c13;position:relative}
+.section:before{content:"";display:block;position:absolute;top:0;left:0;right:0;height:18px;background:linear-gradient(90deg,transparent,#b68a4d55,transparent);opacity:.5}
+.section-heading>p{color:#7c6754}
+.section h2,.create-intro h2{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,5vw,66px);color:#2d1d14}
+.chip{background:#fff8ee;border-color:#c8a879;color:#6b4c30;border-radius:22px}
+.chip.active,.chip:hover{background:#21140f;border-color:#bd914e;color:#f3d9a7}
+.design-card{background:#fff8ee;border:1px solid #c8a879;box-shadow:0 12px 30px #4d2e1718;padding:12px;position:relative}
+.design-card:before{content:"";position:absolute;inset:5px;border:1px solid #d7bc91;pointer-events:none;z-index:1}
+.design-art{background:radial-gradient(circle at 50% 40%,#fff5e3,#d6b995);height:250px}
+.design-art:after{content:"❧  ✧  ❧";position:absolute;bottom:15px;color:#b78a4b;font-size:19px;letter-spacing:.4em}
+.design-art:before{inset:10px;border:1px solid #bd945c}
+.mini-card{background:#fffaf0;border:1px solid #d0ad78;outline:1px solid #ead8b8;outline-offset:-7px;color:#79542d;box-shadow:0 10px 24px #5a351d26}
+.mini-card:before{content:"❦";font-size:25px;color:#b98c4c}
+.mini-card strong{font-family:"Cormorant Garamond",serif;font-size:25px;color:#52331f}
+.mini-card small{letter-spacing:.22em}
+.design-meta h3{font-family:"Cormorant Garamond",serif;font-size:22px;color:#2e1d13}
+.design-meta span{color:#986d35}
+.create-section{background:radial-gradient(ellipse at top,#3b251d,#100a08 72%);color:#f4e5cf;position:relative;overflow:hidden}
+.create-section:before{content:"";position:absolute;inset:0;background:url('floral-ornament.svg') left center/auto 100% no-repeat;opacity:.24;pointer-events:none}
+.create-intro,.editor{position:relative}
+.create-intro h2{color:#f8ead8}
+.create-intro>p:last-child{color:#d8c2a5}
+.editor{background:#f8efe2;border:1px solid #c39a5d;box-shadow:0 25px 80px #0008}
+.editor-controls label{color:#684b30}
+.editor-controls input,.editor-controls textarea,.editor-controls select{background:#fffaf2;border-color:#d6bd99;color:#2b1d13}
+.preview-wrap{background:#e5d0b4}
+.live-invite{background:#fff7e9;box-shadow:0 18px 45px #3a211b38;border:1px solid #c6a06a}
+.live-frame{outline:1px solid #d4b37e;outline-offset:-8px}
+.live-frame:before{content:"❦";color:var(--accent,#a77c63);font-size:25px}
+.live-ornament{color:var(--accent,#a77c63)}
+.steps{color:#2c1c13}
+.step{border-color:#c5a77e}
+.step>span{color:#a8793e}
+.step p{color:#796451}
+.pricing-section{background:linear-gradient(180deg,#f1e2cf,#dfc8aa)}
+.price-card{background:linear-gradient(150deg,#fff9ef,#ead7bd);border:1px solid #c5a06c;box-shadow:0 12px 32px #56361918}
+.price-card.featured{border:2px solid #a77a3b;box-shadow:0 18px 45px #57371d2b}
+.price-card .tier{color:#93662e}
+.price{font-family:"Cormorant Garamond",serif;color:#2c1b11;font-size:46px}
+.price-card>p:not(.tier),.price-card li{color:#705a42}
+.price-card li:before{color:#a77b3f}
+.price-link{color:#80592e;border-color:#b88d50}
+.popular{background:#9c6a2d;color:#fff1d8}
+.footer{background:linear-gradient(110deg,#090605,#2b1912 60%,#0d0807);border-top:1px solid #a77c40;color:#f3e4cf}
+.footer .brand{font-family:"Cormorant Garamond",serif;font-size:31px}
+.footer .brand span:last-child,.footer .brand-mark{color:#dfb66f}
+.footer p,.footer small{color:#d5c0a0}
+@media(max-width:700px){.hero{padding:55px 7vw;background:radial-gradient(ellipse at 50% 45%,#4a2d24,#0d0807 78%)}.hero:before{background-size:auto 80%;opacity:.4}.hero h1{font-size:65px}.hero-text{font-size:20px}.hero-art{height:450px}.invitation-card{width:275px;height:380px}.flower-one{font-size:100px}.flower-two{font-size:125px}.trust-strip{gap:16px;flex-wrap:wrap}.section{padding:72px 6vw}}
