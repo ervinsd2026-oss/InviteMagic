@@ -2201,3 +2201,51 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 @media(max-width:600px){
  .design-art .mini-card.tier-face-0 .free-side-art{width:43%!important;right:0!important}
 }
+
+
+/* v39 — botanical artwork blended into the invitation face */
+.design-art .mini-card.tier-face-0{
+  isolation:isolate!important;
+  background:
+    radial-gradient(ellipse at 77% 52%,rgba(190,177,151,.10),transparent 48%),
+    linear-gradient(112deg,#fffdf8 0%,#fffdf8 53%,#f8f5ed 100%)!important;
+}
+.design-art .mini-card.tier-face-0>*:not(.free-side-art){
+  z-index:3!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art{
+  z-index:2!important;
+  top:9%!important;
+  right:1%!important;
+  bottom:8%!important;
+  width:47%!important;
+  opacity:1!important;
+  overflow:visible!important;
+  pointer-events:none!important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.22) 15%,#000 38%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.22) 15%,#000 38%);
+}
+.design-art .mini-card.tier-face-0 .free-side-art img.free-botanical{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center right!important;
+  mix-blend-mode:multiply!important;
+  opacity:.46!important;
+  filter:sepia(.20) saturate(.60) contrast(.88)!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{width:39%!important;right:4%!important;top:15%!important;bottom:13%!important}
+.design-art .mini-card.tier-face-1 .free-side-art,
+.design-art .mini-card.tier-face-2 .free-side-art,
+.design-art .mini-card.tier-face-3 .free-side-art{display:none!important}
+@media print{
+ .design-art .mini-card.tier-face-0 .free-side-art img.free-botanical{
+  -webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;opacity:.5!important
+ }
+}
+@media(max-width:640px){
+ .design-art .mini-card.tier-face-0 .free-side-art{width:43%!important;right:0!important;top:12%!important;bottom:10%!important}
+ .design-art .mini-card.tier-face-0>*:not(.free-side-art){max-width:62%!important}
+}
