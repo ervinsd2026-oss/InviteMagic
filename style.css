@@ -1740,3 +1740,36 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  .design-art .mini-card.card-face strong{font-size:16px!important}
  .design-art .mini-card.card-face .mini-monogram{font-size:25px!important}
 }
+
+
+/* v25 — identical artwork carries through the live card and print/PDF */
+.live-frame{isolation:isolate!important;overflow:hidden!important;}
+.live-frame .live-photo{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;z-index:0!important;opacity:.20!important;pointer-events:none!important;mix-blend-mode:multiply!important;}
+.live-frame>*:not(.live-photo){position:relative;z-index:2;}
+#liveInvite.selected-tier-0 .live-frame{background:linear-gradient(180deg,rgba(255,253,248,.72),rgba(255,250,241,.88))!important;border:1px solid #c9b18b!important;color:#6b5942!important;}
+#liveInvite.selected-tier-0 .live-photo{opacity:.13!important;}
+#liveInvite.selected-tier-1 .live-photo{opacity:.30!important;}
+#liveInvite.selected-tier-2 .live-photo{opacity:.38!important;}
+#liveInvite.selected-tier-3 .live-frame{background:linear-gradient(145deg,rgba(18,23,21,.88),rgba(8,13,12,.94))!important;color:#f0d7a1!important;border:2px solid #c8a86c!important;}
+#liveInvite.selected-tier-3 .live-photo{opacity:.30!important;mix-blend-mode:screen!important;filter:sepia(.7) saturate(.75) contrast(1.15)!important;}
+#liveInvite.selected-tier-3 .live-frame h3,#liveInvite.selected-tier-3 .live-frame p,#liveInvite.selected-tier-3 .live-ornament{color:#f0d7a1!important;}
+#liveInvite .live-frame:after{content:"";position:absolute;inset:15px;z-index:1;pointer-events:none;border:1px solid rgba(181,143,82,.48);}
+@page{size:A5 portrait;margin:0;}
+@media print{
+ html,body{width:148mm!important;height:210mm!important;margin:0!important;padding:0!important;background:#fff!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
+ body *{visibility:hidden!important;}
+ #create,#create *{visibility:visible!important;}
+ #create{position:absolute!important;inset:0!important;width:148mm!important;height:210mm!important;margin:0!important;padding:0!important;background:#fff!important;display:block!important;}
+ #create .editor{display:block!important;width:148mm!important;height:210mm!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:#fff!important;}
+ #create .preview-wrap{display:flex!important;align-items:center!important;justify-content:center!important;width:148mm!important;height:210mm!important;margin:0!important;padding:10mm!important;background:#fff!important;border:0!important;}
+ #create .live-invite{display:block!important;position:relative!important;width:128mm!important;height:190mm!important;max-width:none!important;aspect-ratio:auto!important;margin:0!important;padding:4mm!important;overflow:hidden!important;border:1px solid #b18b52!important;border-radius:0!important;box-shadow:none!important;break-inside:avoid!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
+ #create .live-frame{display:flex!important;width:100%!important;height:100%!important;padding:20mm 13mm!important;overflow:hidden!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
+ #create .live-photo{display:block!important;visibility:visible!important;opacity:.30!important;}
+ #create .live-frame>*{visibility:visible!important;}
+ #create .live-frame:after{display:block!important;}
+ #create .live-frame h3{font-size:30pt!important;line-height:1.12!important;}
+ #create .live-message{font-size:15pt!important;}
+ #create .live-frame p{font-size:11pt!important;}
+ #create .live-ornament{font-size:24pt!important;}
+ #create .editor-controls,#create .preview-label,#create .create-intro{display:none!important;}
+}
