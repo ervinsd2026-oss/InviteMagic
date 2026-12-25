@@ -59,16 +59,18 @@ function exclusiveArtwork(i){
   {name:"Imperial Gold Letterpress",kind:"ivory",bg:"#f4eddf",gold:"#b38a4c",soft:"#d4bd94"}
  ];
  const d=designs[i%designs.length];
+ const gradId="exclusive-g-"+i;
  const botanical='<g fill="none" stroke="url(#g)" stroke-width="2.1" stroke-linecap="round"><path d="M25 210C75 180 65 105 145 45M25 210C90 195 125 230 150 300M475 490C425 520 435 595 355 655M475 490C410 505 375 470 350 400"/><path d="M68 165q-35-42-5-67q38 14 5 67Zm43-57q-2-53 42-60q23 40-42 60Zm-7 121q-52-12-52-55q43-11 52 55Zm352 225q35 42 5 67q-38-14-5-67Zm-43 57q2 53-42 60q-23-40 42-60Zm7-121q52 12 52 55q-43 11-52-55Z"/></g><g fill="none" stroke="url(#g)" stroke-width="1.5"><path d="M120 88c-28-18-28-48 0-62c28 14 28 44 0 62Zm0-13c-15-10-15-25 0-34c15 9 15 24 0 34ZM380 612c28 18 28 48 0 62c-28-14-28-44 0-62Zm0 13c15 10 15 25 0 34c-15-9-15-24 0-34Z"/></g>';
  const flowers='<g stroke="url(#g)" stroke-width="1.5" fill="none"><g transform="translate(95 112)"><circle r="13"/><path d="M0-13C-23-45-48-20-20 0C-48 20-23 45 0 13C23 45 48 20 20 0C48-20 23-45 0-13Z"/><circle r="4" fill="url(#g)"/></g><g transform="translate(405 588)"><circle r="13"/><path d="M0-13C-23-45-48-20-20 0C-48 20-23 45 0 13C23 45 48 20 20 0C48-20 23-45 0-13Z"/><circle r="4" fill="url(#g)"/></g></g>';
  const deco='<g fill="none" stroke="url(#g)" stroke-width="2"><path d="M70 70H430V630H70Z M90 90H410V610H90Z M130 70V150H370V70 M130 630V550H370V630 M70 210H145V490H70 M430 210H355V490H430"/><path d="M250 45l18 25-18 25-18-25Z M250 605l18 25-18 25-18-25Z M45 350l25-18 25 18-25 18Z M405 350l25-18 25 18-25 18Z"/></g>';
  const wreath='<g fill="none" stroke="url(#g)" stroke-width="2"><path d="M65 350C65 185 155 85 250 85S435 185 435 350S345 615 250 615S65 515 65 350Z"/><path d="M85 350C85 200 165 105 250 105S415 200 415 350S335 595 250 595S85 500 85 350Z"/></g>'+flowers;
  const frame='<g fill="none" stroke="url(#g)"><rect x="34" y="34" width="432" height="632" rx="3" stroke-width="3"/><rect x="48" y="48" width="404" height="604" stroke-width="1.5"/><path d="M34 115Q95 115 95 34M466 115Q405 115 405 34M34 585Q95 585 95 666M466 585Q405 585 405 666" stroke-width="3"/><path d="M34 350h30m402 0h-30M250 34v30m0 602v-30" stroke-width="2"/></g>';
  let motif=d.kind==="botanical"?botanical+flowers:d.kind==="emerald"?wreath+botanical:d.kind==="deco"?deco:d.kind==="blush"?frame+flowers:d.kind==="filigree"?wreath+deco:d.kind==="bordeaux"?botanical+flowers:frame+deco;
+ motif=motif.replaceAll("url(#g)","url(#"+gradId+")");
  const pale=d.kind==="blush"||d.kind==="ivory";
  const ink=pale?"#5d4938":"#f3e5c7";
  const gold=d.gold;
- return '<span class="exclusive-art excl-'+d.kind+'" aria-hidden="true"><svg viewBox="0 0 500 700" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="'+d.soft+'"/><stop offset=".48" stop-color="'+gold+'"/><stop offset="1" stop-color="'+d.soft+'"/></linearGradient><radialGradient id="paper"><stop stop-color="'+d.bg+'"/><stop offset="1" stop-color="'+d.bg+'"/></radialGradient></defs><rect width="500" height="700" fill="url(#paper)"/>'+motif+'</svg></span>';
+ return '<span class="exclusive-art excl-'+d.kind+'" aria-hidden="true"><svg viewBox="0 0 500 700" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="' + gradId + '" x1="0" y1="0" x2="1" y2="1"><stop stop-color="'+d.soft+'"/><stop offset=".48" stop-color="'+gold+'"/><stop offset="1" stop-color="'+d.soft+'"/></linearGradient><radialGradient id="paper"><stop stop-color="'+d.bg+'"/><stop offset="1" stop-color="'+d.bg+'"/></radialGradient></defs><rect width="500" height="700" fill="url(#paper)"/>'+motif+'</svg></span>';
 }
 
 const tierCounts=[3,7,7,7];
@@ -77,13 +79,13 @@ const designNames={
   ["Klasiski baltais","Smalkā līnija","Botāniskais akcents"],
   ["Ziedu akvarelis","Zelta botānika","Pērļu rāmis","Zīda lente","Romantiskais loks","Dārza noskaņa","Smalks ornaments"],
   ["Šampanieša marmors","Zīda faktūra","Franču salons","Reljefa elegance","Melnā kaklasaite","Pērļu greznība","Zelta galerija"],
-  ["Royal Noir","Bordo samts","Imperatora zīmogs","Art Deco nakts","Melnā marmora zelts","Rokoko greznība","Maison Signature"]
+  ["Black Botanical Masterpiece","Emerald Royal Garden","Midnight Art Deco","Champagne Blush Couture","Royal Midnight Filigree","Bordeaux Gold Couture","Imperial Gold Letterpress"]
  ],
  en:[
   ["Classic White","Fine Line","Botanical Accent"],
   ["Watercolor Bloom","Gilded Botanics","Pearl Frame","Silk Ribbon","Romantic Bow","Garden Mood","Delicate Ornament"],
   ["Champagne Marble","Silk Texture","French Salon","Embossed Elegance","Black Tie","Pearl Opulence","Golden Gallery"],
-  ["Royal Noir","Burgundy Velvet","Imperial Seal","Art Deco Night","Black Marble Gold","Rococo Grandeur","Maison Signature"]
+  ["Black Botanical Masterpiece","Emerald Royal Garden","Midnight Art Deco","Champagne Blush Couture","Royal Midnight Filigree","Bordeaux Gold Couture","Imperial Gold Letterpress"]
  ],
  ru:[
   ["Классический белый","Тонкая линия","Ботанический акцент"],
