@@ -833,3 +833,99 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  .hero-art .invite-kicker,.hero-art .invite-detail{font-size:6px!important}
  .hero-art .hero-side-note{display:none!important}.hero-art .hero-stamp{display:none!important}
 }
+
+
+/* Signature invitation card — refined, bespoke luxury finish */
+.hero-art .invitation-card{
+  width:310px!important;height:430px!important;
+  padding:15px!important;
+  transform:rotate(-1.2deg)!important;
+  border:1px solid #d6b879!important;
+  border-radius:2px!important;
+  background:
+    linear-gradient(125deg,rgba(255,255,255,.92),rgba(246,235,216,.96) 48%,rgba(255,253,246,.98)),
+    #f8f0e2!important;
+  box-shadow:
+    0 34px 85px rgba(0,0,0,.68),
+    0 0 0 4px #17100b,
+    0 0 0 5px #d4b16e,
+    0 0 0 10px rgba(212,177,110,.20),
+    inset 0 0 24px rgba(150,112,59,.10)!important;
+}
+.hero-art .card-frame{
+  border:1px solid #b58b4d!important;
+  outline:1px solid rgba(181,139,77,.48)!important;
+  outline-offset:-7px!important;
+  padding:39px 23px 30px!important;
+  background:
+    radial-gradient(ellipse at 50% 12%,rgba(224,195,143,.22),transparent 54%),
+    linear-gradient(145deg,#fffefa 0%,#f7efdf 52%,#fffdf7 100%)!important;
+  box-shadow:inset 0 0 0 5px rgba(255,255,255,.45),inset 0 0 35px rgba(168,128,73,.07)!important;
+}
+.hero-art .card-frame:before,
+.hero-art .card-frame:after{
+  content:"❧"!important;
+  font-family:"Cormorant Garamond",serif!important;
+  font-size:25px!important;
+  color:#b18a50!important;
+  opacity:.9!important;
+}
+.hero-art .card-frame:before{top:12px!important;left:15px!important;transform:rotate(-35deg)!important}
+.hero-art .card-frame:after{right:15px!important;bottom:10px!important;transform:rotate(145deg)!important}
+.hero-art .card-sparkle{
+  font-size:30px!important;
+  color:#b18a50!important;
+  text-shadow:0 1px 0 #fff,0 2px 8px rgba(164,120,56,.22)!important;
+}
+.hero-art .invite-kicker{
+  font-size:7px!important;letter-spacing:.34em!important;
+  color:#927044!important;margin:18px 0 17px!important;
+}
+.hero-art .invite-script{
+  font-family:"Cormorant Garamond",serif!important;
+  font-style:italic!important;font-weight:500!important;
+  font-size:39px!important;line-height:1!important;
+  color:#6f5138!important;margin:19px 0 13px!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.8)!important;
+}
+.hero-art .invite-name{
+  font-family:"Cormorant Garamond",serif!important;
+  font-weight:600!important;font-size:42px!important;
+  letter-spacing:.19em!important;color:#a27a40!important;
+  margin:12px 0 17px!important;
+  text-shadow:0 1px 0 #fff,0 2px 5px rgba(133,94,42,.16)!important;
+}
+.hero-art .invite-occasion{
+  font-family:"Cormorant Garamond",serif!important;
+  font-size:10px!important;letter-spacing:.25em!important;
+  color:#92744f!important;margin:14px 0 17px!important;
+}
+.hero-art .invite-detail{
+  font-size:7px!important;letter-spacing:.2em!important;
+  line-height:1.8!important;color:#78644e!important;margin:8px 0!important;
+}
+.hero-art .card-rule{
+  width:86px!important;height:1px!important;
+  background:linear-gradient(90deg,transparent,#b58b4d 22%,#d7bd8c 50%,#b58b4d 78%,transparent)!important;
+  margin:5px auto!important;
+}
+.hero-art .card-bottom{
+  font-size:25px!important;color:#b18a50!important;margin-top:12px!important;
+}
+@media(max-width:900px){
+ .hero-art .invitation-card{width:270px!important;height:385px!important;padding:12px!important}
+ .hero-art .card-frame{padding:30px 17px 22px!important}
+ .hero-art .invite-script{font-size:33px!important}
+ .hero-art .invite-name{font-size:35px!important}
+}
+@media(max-width:620px){
+ .hero-art .invitation-card{width:218px!important;height:310px!important;padding:9px!important}
+ .hero-art .card-frame{padding:23px 12px 17px!important}
+ .hero-art .card-sparkle{font-size:23px!important}
+ .hero-art .invite-script{font-size:27px!important;margin:13px 0 9px!important}
+ .hero-art .invite-name{font-size:28px!important;margin:7px 0 10px!important}
+ .hero-art .invite-kicker{font-size:6px!important;margin:12px 0!important}
+ .hero-art .invite-detail{font-size:6px!important;margin:5px 0!important}
+ .hero-art .invite-occasion{font-size:7px!important;margin:9px 0!important}
+ .hero-art .card-bottom{font-size:20px!important;margin-top:7px!important}
+}
