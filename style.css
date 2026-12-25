@@ -5,3 +5,106 @@
 
 /* Invitation selection and editor feedback */
 .design-card{width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer;transition:transform .2s,box-shadow .2s}.design-card:hover,.design-card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 28px #79675418;outline:2px solid #b89578;outline-offset:2px}.design-card:focus-visible{outline-offset:4px}.design-card .design-art{width:100%}.editor-status{margin:2px 0 0;padding:11px 12px;background:#f7f1e9;border-left:2px solid #a77c63;color:#74685f;font-size:11px;line-height:1.6}
+
+
+/* InviteMagic — modern editorial refresh (palette preserved) */
+:root{
+  --cream:#f7f1e9;--paper:#fffdf9;--ink:#38312d;--muted:#81756c;
+  --gold:#a77c63;--line:#e7dcd0;--blush:#ead8d3;
+}
+body{background:#fffdfa;letter-spacing:.005em;-webkit-font-smoothing:antialiased}
+.announcement{padding:10px 16px;background:#6e594b;font-size:10px;letter-spacing:.2em}
+.site-header{height:88px;padding:0 clamp(22px,7vw,110px);background:rgba(255,253,250,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,220,208,.72)}
+.brand{font-size:27px;letter-spacing:-1px}
+.main-nav{gap:clamp(16px,2.7vw,38px);font-size:12px}
+.main-nav a{position:relative;padding:8px 0;transition:color .2s}
+.main-nav a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .25s}
+.main-nav a:hover:after{right:0}
+.header-actions select{padding:9px 13px;border-radius:30px;background:#fffdfa}
+.button{border-radius:999px;padding:15px 25px;box-shadow:0 7px 18px rgba(104,79,60,.09);transition:transform .2s,box-shadow .2s,background .2s}
+.button:hover{transform:translateY(-2px);box-shadow:0 11px 22px rgba(104,79,60,.15)}
+.button-small{padding:11px 18px}
+.hero{min-height:620px;padding:clamp(58px,8vw,112px) clamp(24px,10vw,150px);gap:7vw;background:radial-gradient(ellipse at 82% 28%,rgba(234,216,211,.5),transparent 38%),linear-gradient(125deg,#f7f1e9 0%,#fbf7f2 100%)}
+.hero h1{font-size:clamp(50px,6.3vw,82px);line-height:1.02;letter-spacing:-2.2px;margin:22px 0}
+.hero-text{font-size:15px;line-height:2;max-width:460px}
+.eyebrow{letter-spacing:.24em;font-size:9px}
+.hero-note{margin-top:42px}
+.hero-art{height:475px}
+.invitation-card{width:300px;height:395px;border-radius:3px;padding:14px;box-shadow:0 30px 70px rgba(104,79,60,.16);transform:rotate(2deg);transition:transform .5s}
+.invitation-card:hover{transform:rotate(0deg) translateY(-5px)}
+.card-frame{border-color:#d4b99e}
+.flower{filter:blur(.1px);opacity:.48}
+.hero-stamp{background:rgba(255,253,249,.6);backdrop-filter:blur(5px)}
+.trust-strip{padding:25px 18px;gap:clamp(20px,5vw,75px);font-size:10px;letter-spacing:.08em;background:#fffdfa}
+.section{padding:clamp(72px,8vw,112px) clamp(22px,8vw,120px)}
+.section-heading{margin-bottom:42px}
+.section h2,.create-intro h2{letter-spacing:-1.3px;line-height:1.12}
+.section-heading>p{font-size:12px}
+.category-chips{gap:10px;margin-bottom:32px}
+.chip{padding:10px 16px;border-radius:999px;transition:background .2s,color .2s,border .2s,transform .2s}
+.chip:hover{transform:translateY(-1px)}
+.catalog-grid{gap:24px}
+.design-card{border:1px solid #eee6de;border-radius:14px;padding:10px;background:#fff;overflow:hidden;box-shadow:0 3px 14px rgba(85,65,48,.025);transition:transform .25s,box-shadow .25s,border-color .25s}
+.design-card:hover,.design-card:focus-visible{transform:translateY(-5px);box-shadow:0 18px 36px rgba(85,65,48,.10);border-color:#d9c4b0}
+.design-art{height:250px;border-radius:8px;background:radial-gradient(circle at 50% 40%,#fffdfa 0%,#f3e7df 78%)}
+.design-art:before{inset:17px;border-color:rgba(173,139,109,.48)}
+.mini-card{border-radius:2px;box-shadow:0 14px 28px rgba(111,89,69,.12);transition:transform .3s}
+.design-card:hover .mini-card{transform:scale(1.025)}
+.design-meta{padding:16px 7px 8px}
+.design-meta h3{font-size:18px}
+.create-section{padding:clamp(70px,8vw,105px) clamp(20px,8vw,120px);background:linear-gradient(145deg,#f7f1e9,#f3e9e3)}
+.create-intro{margin-bottom:48px}
+.create-intro>p:last-child{max-width:540px;margin:18px auto 0}
+.editor{gap:clamp(22px,4vw,48px);max-width:1120px;padding:clamp(18px,3vw,36px);border:1px solid rgba(231,220,208,.8);border-radius:18px;box-shadow:0 22px 65px rgba(104,79,60,.08)}
+.editor-controls{gap:17px}
+.editor-controls label{font-size:10px;letter-spacing:.04em}
+.editor-controls input,.editor-controls textarea,.editor-controls select{border-radius:9px;padding:13px 14px;transition:border-color .2s,box-shadow .2s}
+.editor-controls input:focus,.editor-controls textarea:focus,.editor-controls select:focus{outline:none;border-color:#b89578;box-shadow:0 0 0 3px rgba(184,149,120,.13)}
+.preview-wrap{border-radius:13px;padding:clamp(16px,3vw,30px);background:linear-gradient(145deg,#f3ece4,#eee3da)}
+.live-invite{border-radius:2px;box-shadow:0 18px 42px rgba(104,79,60,.12)}
+.live-frame{outline-offset:-9px}
+.editor-status{border-radius:0 9px 9px 0;padding:13px 15px}
+.steps{gap:clamp(18px,4vw,48px)}
+.step{border-top:1px solid #ddcdbd;padding-top:24px}
+.step h3{font-size:23px}
+.pricing-section{background:#fbf8f4}
+.price-grid{gap:18px}
+.price-card{border:1px solid #eee5dc;border-radius:15px;padding:30px 24px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.price-card:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(104,79,60,.08)}
+.price-card.featured{border-color:#b89578;box-shadow:0 12px 32px rgba(140,110,75,.09)}
+.price{letter-spacing:-1px}
+.price-card ul{min-height:128px}
+.popular{border-radius:999px;padding:7px 11px}
+.price-link{display:inline-block;padding-bottom:7px}
+.footer{padding:45px clamp(22px,8vw,120px);background:linear-gradient(110deg,#6e594b,#806755)}
+@media(max-width:850px){
+ .site-header{height:76px;padding:0 5vw}
+ .hero{padding:65px 7vw 55px}
+ .hero-art{height:420px}
+ .section{padding:75px 6vw}
+ .design-art{height:215px}
+ .editor{border-radius:14px}
+}
+@media(max-width:520px){
+ .announcement{font-size:8px;letter-spacing:.14em}
+ .site-header{height:68px}
+ .brand{font-size:22px}
+ .hero{padding:52px 6vw 42px}
+ .hero h1{font-size:49px;letter-spacing:-1.6px}
+ .hero-art{height:340px}
+ .invitation-card{width:245px;height:325px}
+ .trust-strip{font-size:9px;gap:13px 20px}
+ .section{padding:62px 5vw}
+ .catalog-grid{gap:12px}
+ .design-art{height:165px}
+ .design-card{padding:7px;border-radius:11px}
+ .design-art:before{inset:10px}
+ .design-meta{padding:12px 4px 5px}
+ .design-meta h3{font-size:14px}
+ .create-section{padding:62px 5vw}
+ .editor{padding:13px;gap:18px}
+ .price-card{border-radius:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
+}
