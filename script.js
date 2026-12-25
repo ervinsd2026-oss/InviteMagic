@@ -134,14 +134,16 @@ function renderDesigns(){
   const frame=preview.querySelector(".live-frame");
   const old=frame.querySelector(".selected-card-preview");if(old)old.remove();
   const sourceFace=card.querySelector(".mini-card");if(!sourceFace)return;
+  const wrapper=document.createElement("div");
+  wrapper.className="selected-card-preview design-art art-"+selected.tier;
   const exactFace=sourceFace.cloneNode(true);
-  exactFace.classList.add("selected-card-preview");
   exactFace.setAttribute("aria-label",selected.name+" — "+selected.cat[lang]);
   exactFace.querySelector("strong").textContent=title;
   const miniDate=exactFace.querySelector(".mini-date");if(miniDate)miniDate.textContent=$("#editDate").value;
   const miniSmall=exactFace.querySelectorAll("small");if(miniSmall.length>1)miniSmall[1].textContent=$("#editPlace").value.toUpperCase();
   const overline=exactFace.querySelector(".mini-overline");if(overline)overline.textContent=$("#editMessage").value||translations[lang].inviteLabel;
-  frame.appendChild(exactFace);
+  wrapper.appendChild(exactFace);
+  frame.appendChild(wrapper);
   const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
   const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e","#bda77d","#a77c63"];
   preview.style.setProperty("--accent",selected.tier===0?variantAccents[selected.variant]:accents[selected.tier]);
@@ -162,7 +164,7 @@ $("#language").addEventListener("change",e=>setLanguage(e.target.value));
 const pairs=[["editName","previewName"],["editDate","previewDate"],["editPlace","previewPlace"],["editMessage","previewMessage"]];
 pairs.forEach(([input,preview])=>$("#"+input).addEventListener("input",e=>{
  $("#"+preview).textContent=e.target.value;
- const face=$("#liveInvite .selected-card-preview");if(!face)return;
+ const face=$("#liveInvite .selected-card-preview .mini-card");if(!face)return;
  if(input==="editName"){const el=face.querySelector("strong");if(el)el.textContent=e.target.value;}
  if(input==="editDate"){const el=face.querySelector(".mini-date");if(el)el.textContent=e.target.value;}
  if(input==="editPlace"){const els=face.querySelectorAll("small");if(els.length>1)els[1].textContent=e.target.value.toUpperCase();}
