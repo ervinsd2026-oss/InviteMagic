@@ -108,3 +108,21 @@ body{background:#fffdfa;letter-spacing:.005em;-webkit-font-smoothing:antialiased
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* Expanded catalog and tier filters */
+.tier-filters{margin-top:-12px;padding-bottom:8px}
+.catalog-count{font-size:11px;color:#8a796c;margin:-8px 0 18px}
+.design-card{min-width:0}
+.design-art{transition:background .25s}
+.art-0{background:linear-gradient(145deg,#f6eee7,#fffaf5)}
+.art-1{background:linear-gradient(145deg,#eee0d5,#faf4ed)}
+.art-2{background:linear-gradient(145deg,#ead8d3,#f9eeeb)}
+.art-3{background:linear-gradient(145deg,#dfd2c4,#f6eee5)}
+.art-1 .mini-card{border:1px solid #d5b894}
+.art-2 .mini-card{border:2px double #c5a58b}
+.art-3 .mini-card{border:1px solid #b18c68;outline:1px solid #d8c2a8;outline-offset:4px}
+.variant-1 .mini-card{background:#fffaf5}
+.variant-2 .mini-card{background:#fbf0ed}
+.variant-3 .mini-card{background:#f8f2e9}
+.variant-4 .mini-card{background:#fffdf9}
+@media(max-width:520px){.tier-filters{gap:7px}.tier-filters .chip{font-size:10px;padding:8px 11px}}
