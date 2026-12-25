@@ -60,6 +60,7 @@ function exclusiveArtwork(i){
  ];
  const d=designs[i%designs.length];
  const gradId="exclusive-g-"+i;
+ const paperId="exclusive-paper-"+i;
  const botanical='<g fill="none" stroke="url(#g)" stroke-width="2.1" stroke-linecap="round"><path d="M25 210C75 180 65 105 145 45M25 210C90 195 125 230 150 300M475 490C425 520 435 595 355 655M475 490C410 505 375 470 350 400"/><path d="M68 165q-35-42-5-67q38 14 5 67Zm43-57q-2-53 42-60q23 40-42 60Zm-7 121q-52-12-52-55q43-11 52 55Zm352 225q35 42 5 67q-38-14-5-67Zm-43 57q2 53-42 60q-23-40 42-60Zm7-121q52 12 52 55q-43 11-52-55Z"/></g><g fill="none" stroke="url(#g)" stroke-width="1.5"><path d="M120 88c-28-18-28-48 0-62c28 14 28 44 0 62Zm0-13c-15-10-15-25 0-34c15 9 15 24 0 34ZM380 612c28 18 28 48 0 62c-28-14-28-44 0-62Zm0 13c15 10 15 25 0 34c-15-9-15-24 0-34Z"/></g>';
  const flowers='<g stroke="url(#g)" stroke-width="1.5" fill="none"><g transform="translate(95 112)"><circle r="13"/><path d="M0-13C-23-45-48-20-20 0C-48 20-23 45 0 13C23 45 48 20 20 0C48-20 23-45 0-13Z"/><circle r="4" fill="url(#g)"/></g><g transform="translate(405 588)"><circle r="13"/><path d="M0-13C-23-45-48-20-20 0C-48 20-23 45 0 13C23 45 48 20 20 0C48-20 23-45 0-13Z"/><circle r="4" fill="url(#g)"/></g></g>';
  const deco='<g fill="none" stroke="url(#g)" stroke-width="2"><path d="M70 70H430V630H70Z M90 90H410V610H90Z M130 70V150H370V70 M130 630V550H370V630 M70 210H145V490H70 M430 210H355V490H430"/><path d="M250 45l18 25-18 25-18-25Z M250 605l18 25-18 25-18-25Z M45 350l25-18 25 18-25 18Z M405 350l25-18 25 18-25 18Z"/></g>';
