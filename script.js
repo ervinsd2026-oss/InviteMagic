@@ -33,25 +33,25 @@ const categories = [
 const tierNames=["FREE","PREMIUM","LUXURY","EXCLUSIVE"];
 function tierName(i){return ({lv:["BEZMAKSAS","PREMIUM","LUXURY","EXCLUSIVE"],en:["FREE","PREMIUM","LUXURY","EXCLUSIVE"],ru:["БЕСПЛАТНО","ПРЕМИУМ","ЛЮКС","ЭКСКЛЮЗИВ"]})[lang][i]}
 const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
-const tierCounts=[3,5,5,5];
+const tierCounts=[7,7,7,7];
 const designNames={
  lv:[
-  ["Maigais zieds","Zelta minimālisms","Blush romantika"],
-  ["Zelta elegance","Klasiskais šarms","Botāniskais sapnis","Mūsdienu līnijas","Pērļu maigums"],
-  ["Luxury roze","Zīda pieskāriens","Marmora elegance","Šampanieša vakars","Zelta ornaments"],
-  ["Royal gold","Signature romance","Velvet night","Imperial floral","The grand soirée"]
+  ["Tīrs papīrs","Smalkā līnija","Mūsdienu režģis","Klasiskais burts","Maigais tonis","Arhitektūras forma","Vienkāršā elegance"],
+  ["Ziedu akvarelis","Zelta botānika","Pērļu rāmis","Zīda lente","Romantiskais loks","Dārza noskaņa","Smalks ornaments"],
+  ["Šampanieša marmors","Zīda faktūra","Franču salons","Reljefa elegance","Melnā kaklasaite","Pērļu greznība","Zelta galerija"],
+  ["Royal Noir","Bordo samts","Imperatora zīmogs","Art Deco nakts","Melnā marmora zelts","Rokoko greznība","Maison Signature"]
  ],
  en:[
-  ["Soft bloom","Golden minimal","Blush romance"],
-  ["Golden elegance","Classic charm","Botanical dream","Modern lines","Pearl softness"],
-  ["Luxury rose","Silk touch","Marble elegance","Champagne evening","Golden ornament"],
-  ["Royal gold","Signature romance","Velvet night","Imperial floral","The grand soirée"]
+  ["Pure Paper","Fine Line","Modern Grid","Classic Type","Soft Tone","Architectural Form","Quiet Elegance"],
+  ["Watercolor Bloom","Gilded Botanics","Pearl Frame","Silk Ribbon","Romantic Bow","Garden Mood","Delicate Ornament"],
+  ["Champagne Marble","Silk Texture","French Salon","Embossed Elegance","Black Tie","Pearl Opulence","Golden Gallery"],
+  ["Royal Noir","Burgundy Velvet","Imperial Seal","Art Deco Night","Black Marble Gold","Rococo Grandeur","Maison Signature"]
  ],
  ru:[
-  ["Нежный цветок","Золотой минимализм","Розовая романтика"],
-  ["Золотая элегантность","Классический шарм","Ботанический сон","Современные линии","Жемчужная нежность"],
-  ["Роскошная роза","Шёлковое прикосновение","Мраморная элегантность","Шампанский вечер","Золотой орнамент"],
-  ["Королевское золото","Фирменная романтика","Бархатная ночь","Имперский цветочный","Большой вечер"]
+  ["Чистая бумага","Тонкая линия","Современная сетка","Классический шрифт","Мягкий оттенок","Архитектурная форма","Тихая элегантность"],
+  ["Акварельные цветы","Золотая ботаника","Жемчужная рамка","Шёлковая лента","Романтический бант","Садовое настроение","Тонкий орнамент"],
+  ["Шампанский мрамор","Шёлковая фактура","Французский салон","Рельефная элегантность","Чёрный галстук","Жемчужная роскошь","Золотая галерея"],
+  ["Королевский нуар","Бордовый бархат","Императорская печать","Ночь ар-деко","Чёрный мрамор и золото","Рококо","Maison Signature"]
  ]
 };
 let activeCategory="all", activeTier="all", lang="lv", previousLang="lv";
@@ -72,7 +72,7 @@ function buildCatalog(){
   tierCounts.forEach((count,tier)=>{
    for(let i=0;i<count;i++){
     const name=designNames[lang][tier][i];
-    cards.push({n:cards.length+1,tier,cat,name,variant:(i+tier)%6});
+    cards.push({n:cards.length+1,tier,cat,name,variant:i});
    }
   });
  });
@@ -83,7 +83,7 @@ function renderDesigns(){
  const shown=cards.filter(c=>(activeCategory==="all"||c.cat.id===activeCategory)&&(activeTier==="all"||String(c.tier)===activeTier));
  const countText={lv:`Atrasti ${shown.length} dizaini`,en:`${shown.length} designs found`,ru:`Найдено дизайнов: ${shown.length}`}[lang];
  $("#catalogCount").textContent=countText;
- $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="suite-envelope" aria-hidden="true"></span><span class="suite-insert" aria-hidden="true"></span><span class="suite-vellum" aria-hidden="true"></span><span class="suite-ribbon" aria-hidden="true"></span><span class="art-frame" aria-hidden="true"></span><span class="art-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="suite-seal" aria-hidden="true">${c.tier===3?"✦":"❧"}</span><span class="mini-card card-face tier-face-${c.tier} family-face-${c.variant}"><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":c.variant===4?"IM":"❦"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?"❦":c.variant===4?"✧":"—"}</i></span><span class="art-caption">${c.tier===0?"ESSENTIAL":c.tier===1?"SIGNATURE":c.tier===2?"LUXURY SUITE":"MAISON EXCLUSIVE"}</span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierName(c.tier)} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
+ $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="suite-envelope" aria-hidden="true"></span><span class="suite-insert" aria-hidden="true"></span><span class="suite-vellum" aria-hidden="true"></span><span class="suite-ribbon" aria-hidden="true"></span><span class="art-frame" aria-hidden="true"></span><span class="art-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="suite-seal" aria-hidden="true">${c.tier===3?"✦":"❧"}</span><span class="mini-card card-face tier-face-${c.tier} family-face-${c.variant} variant-face-${c.variant}"><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":c.variant===4?"IM":"❦"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?"❦":c.variant===4?"✧":"—"}</i></span><span class="art-caption">${c.tier===0?"ESSENTIAL":c.tier===1?"SIGNATURE":c.tier===2?"LUXURY SUITE":"MAISON EXCLUSIVE"}</span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierName(c.tier)} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
  document.querySelectorAll(".design-card").forEach(card=>card.addEventListener("click",()=>{
   const selected=cards.find(item=>item.n===Number(card.dataset.design));
   if(!selected)return;
@@ -100,10 +100,8 @@ function renderDesigns(){
    "https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1400&q=92",
    "https://images.unsplash.com/photo-1507504031003-b417219a0aced?auto=format&fit=crop&w=1400&q=92"
   ];
-  const tierPhotos=[
-   photoSet[0],photoSet[1],photoSet[2],photoSet[3],photoSet[4],photoSet[5]
-  ];
-  const livePhoto=$("#livePhoto");if(livePhoto){livePhoto.src=photoSet[selected.variant%photoSet.length];livePhoto.style.opacity=selected.tier===0?".20":selected.tier===1?".72":selected.tier===2?".58":".68";}
+  
+  const livePhoto=$("#livePhoto");if(livePhoto){livePhoto.src=photoSet[selected.variant%photoSet.length];livePhoto.style.opacity="0";}
   const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
   const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e","#bda77d"];
   preview.style.setProperty("--accent",selected.tier===0?variantAccents[selected.variant]:accents[selected.tier]);
