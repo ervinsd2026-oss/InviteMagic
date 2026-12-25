@@ -8,6 +8,11 @@ Object.assign(translations.lv,{showcaseEyebrow:"ATRODI SAVU STILU",showcaseTitle
 Object.assign(translations.en,{showcaseEyebrow:"FIND YOUR STYLE",showcaseTitle:"Invitations for every occasion",showWedding:"Weddings",showBirthday:"Birthdays",showAnniversary:"Anniversaries",showChildren:"Children's parties",showHolidays:"Celebrations",showOther:"Other occasions",heroCardKicker:"WITH JOY IN OUR HEARTS",heroCardScript:"You are invited<br>to celebrate",heroCardOccasion:"A SPECIAL CELEBRATION",heroCardDate:"SATURDAY · MAY 15 · 18:00",heroCardPlace:"RIGA, LATVIA",previewKicker:"YOU ARE INVITED",defaultName:"Your special occasion",defaultDate:"May 15, 2027 · 18:00",defaultPlace:"Riga, Latvia",defaultMessage:"We would be delighted to celebrate this day with you!",colorGold:"Warm gold",colorBlush:"Blush pink",colorSage:"Sage green",colorLavender:"Lavender",inviteLabel:"YOU ARE INVITED",tierAll:"All tiers",tierFree:"Free",tierPremium:"Premium",tierLuxury:"Luxury",tierExclusive:"Exclusive"});
 Object.assign(translations.ru,{showcaseEyebrow:"НАЙДИ СВОЙ СТИЛЬ",showcaseTitle:"Приглашения для любого события",showWedding:"Свадьбы",showBirthday:"Дни рождения",showAnniversary:"Юбилеи",showChildren:"Детские праздники",showHolidays:"Праздники",showOther:"Другие события",heroCardKicker:"С РАДОСТЬЮ В СЕРДЦЕ",heroCardScript:"Приглашаем вас<br>разделить праздник",heroCardOccasion:"ОСОБЕННОЕ ТОРЖЕСТВО",heroCardDate:"СУББОТА · 15 МАЯ · 18:00",heroCardPlace:"РИГА, ЛАТВИЯ",previewKicker:"ВЫ ПРИГЛАШЕНЫ",defaultName:"Ваше особенное событие",defaultDate:"15 мая 2027 года · 18:00",defaultPlace:"Рига, Латвия",defaultMessage:"Будем рады разделить этот день вместе с вами!",colorGold:"Тёплое золото",colorBlush:"Пудрово-розовый",colorSage:"Шалфейный",colorLavender:"Лавандовый",inviteLabel:"ВЫ ПРИГЛАШЕНЫ",tierAll:"Все уровни",tierFree:"Бесплатные",tierPremium:"Премиум",tierLuxury:"Люкс",tierExclusive:"Эксклюзив"});
 
+
+Object.assign(translations.lv,{sideKicker:"SVĒTKU MĀKSLA",sideTitle:"Mirkļi, kas<br>paliek<br>mūžīgi",sideFoot:"IZSMALCINĀTI IELŪGUMI · KOPŠ 2026",heroStamp:"RADĪTS<br>AR MĪLESTĪBU",tierCardFree:"BEZMAKSAS",tierCardPremium:"PREMIUM",tierCardLuxury:"LUXURY",tierCardExclusive:"EXCLUSIVE"});
+Object.assign(translations.en,{sideKicker:"THE ART OF CELEBRATION",sideTitle:"Moments<br>made<br>eternal",sideFoot:"EXQUISITE INVITATIONS · EST. 2026",heroStamp:"MADE<br>WITH LOVE",tierCardFree:"FREE",tierCardPremium:"PREMIUM",tierCardLuxury:"LUXURY",tierCardExclusive:"EXCLUSIVE"});
+Object.assign(translations.ru,{sideKicker:"ИСКУССТВО ПРАЗДНИКА",sideTitle:"Мгновения,<br>которые<br>останутся навсегда",sideFoot:"ИЗЫСКАННЫЕ ПРИГЛАШЕНИЯ · С 2026",heroStamp:"СОЗДАНО<br>С ЛЮБОВЬЮ",tierCardFree:"БЕСПЛАТНО",tierCardPremium:"ПРЕМИУМ",tierCardLuxury:"ЛЮКС",tierCardExclusive:"ЭКСКЛЮЗИВ"});
+
 const categories = [
  {id:"all",lv:"Visi",en:"All",ru:"Все"},
  {id:"birthdays",lv:"Dzimšanas dienas",en:"Birthdays",ru:"Дни рождения"},
@@ -49,7 +54,7 @@ const designNames={
   ["Королевское золото","Фирменная романтика","Бархатная ночь","Имперский цветочный","Большой вечер"]
  ]
 };
-let activeCategory="all", activeTier="all", lang="lv";
+let activeCategory="all", activeTier="all", lang="lv", previousLang="lv";
 const $=s=>document.querySelector(s);
 function categoryName(c){return c[lang]}
 function renderCategories(){
@@ -97,9 +102,9 @@ function setLanguage(next){
  if(!translations[next])next="lv";
  lang=next;document.documentElement.lang=next;
  document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next][key]!==undefined)el.innerHTML=translations[next][key]});
- document.querySelectorAll("[data-i18n-value]").forEach(el=>{const key=el.dataset.i18nValue;if(translations[next][key]!==undefined){el.value=translations[next][key];const target=el.id==="editName"?"previewName":el.id==="editDate"?"previewDate":el.id==="editPlace"?"previewPlace":el.id==="editMessage"?"previewMessage":null;if(target)$("#"+target).textContent=el.value;}});
+ document.querySelectorAll("[data-i18n-value]").forEach(el=>{const key=el.dataset.i18nValue;if(translations[next][key]!==undefined && el.value===translations[previousLang][key]){el.value=translations[next][key];const target=el.id==="editName"?"previewName":el.id==="editDate"?"previewDate":el.id==="editPlace"?"previewPlace":el.id==="editMessage"?"previewMessage":null;if(target)$("#"+target).textContent=el.value;}});
  $("#language").setAttribute("aria-label",next==="lv"?"Valodas izvēle":next==="ru"?"Выбор языка":"Language selection");
- renderCategories();renderTierFilters();renderDesigns();
+ renderCategories();renderTierFilters();renderDesigns();previousLang=next;
 }
 $("#language").addEventListener("change",e=>setLanguage(e.target.value));
 const pairs=[["editName","previewName"],["editDate","previewDate"],["editPlace","previewPlace"],["editMessage","previewMessage"]];
