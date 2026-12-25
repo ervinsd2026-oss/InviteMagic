@@ -33,22 +33,22 @@ const categories = [
 const tierNames=["FREE","PREMIUM","LUXURY","EXCLUSIVE"];
 function tierName(i){return ({lv:["BEZMAKSAS","PREMIUM","LUXURY","EXCLUSIVE"],en:["FREE","PREMIUM","LUXURY","EXCLUSIVE"],ru:["БЕСПЛАТНО","ПРЕМИУМ","ЛЮКС","ЭКСКЛЮЗИВ"]})[lang][i]}
 const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
-const tierCounts=[7,7,7,7];
+const tierCounts=[3,7,7,7];
 const designNames={
  lv:[
-  ["Tīrs papīrs","Smalkā līnija","Mūsdienu režģis","Klasiskais burts","Maigais tonis","Arhitektūras forma","Vienkāršā elegance"],
+  ["Klasiski baltais","Smalkā līnija","Botāniskais akcents"],
   ["Ziedu akvarelis","Zelta botānika","Pērļu rāmis","Zīda lente","Romantiskais loks","Dārza noskaņa","Smalks ornaments"],
   ["Šampanieša marmors","Zīda faktūra","Franču salons","Reljefa elegance","Melnā kaklasaite","Pērļu greznība","Zelta galerija"],
   ["Royal Noir","Bordo samts","Imperatora zīmogs","Art Deco nakts","Melnā marmora zelts","Rokoko greznība","Maison Signature"]
  ],
  en:[
-  ["Pure Paper","Fine Line","Modern Grid","Classic Type","Soft Tone","Architectural Form","Quiet Elegance"],
+  ["Classic White","Fine Line","Botanical Accent"],
   ["Watercolor Bloom","Gilded Botanics","Pearl Frame","Silk Ribbon","Romantic Bow","Garden Mood","Delicate Ornament"],
   ["Champagne Marble","Silk Texture","French Salon","Embossed Elegance","Black Tie","Pearl Opulence","Golden Gallery"],
   ["Royal Noir","Burgundy Velvet","Imperial Seal","Art Deco Night","Black Marble Gold","Rococo Grandeur","Maison Signature"]
  ],
  ru:[
-  ["Чистая бумага","Тонкая линия","Современная сетка","Классический шрифт","Мягкий оттенок","Архитектурная форма","Тихая элегантность"],
+  ["Классический белый","Тонкая линия","Ботанический акцент"],
   ["Акварельные цветы","Золотая ботаника","Жемчужная рамка","Шёлковая лента","Романтический бант","Садовое настроение","Тонкий орнамент"],
   ["Шампанский мрамор","Шёлковая фактура","Французский салон","Рельефная элегантность","Чёрный галстук","Жемчужная роскошь","Золотая галерея"],
   ["Королевский нуар","Бордовый бархат","Императорская печать","Ночь ар-деко","Чёрный мрамор и золото","Рококо","Maison Signature"]
