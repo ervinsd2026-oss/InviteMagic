@@ -2387,3 +2387,14 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  .design-art .mini-card.tier-face-0 .free-side-art svg,
  #liveInvite.selected-tier-0 .live-frame .live-botanical svg{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
+
+/* v43a — use the same refined floral artwork in the large live preview and PDF */
+#liveInvite.selected-tier-0 .live-botanical svg{display:none!important}
+#liveInvite.selected-tier-0.selected-variant-0 .live-botanical .botanical-0,
+#liveInvite.selected-tier-0.selected-variant-3 .live-botanical .botanical-0,
+#liveInvite.selected-tier-0.selected-variant-6 .live-botanical .botanical-0{display:block!important}
+#liveInvite.selected-tier-0.selected-variant-1 .live-botanical .botanical-1,
+#liveInvite.selected-tier-0.selected-variant-4 .live-botanical .botanical-1{display:block!important}
+#liveInvite.selected-tier-0.selected-variant-2 .live-botanical .botanical-2,
+#liveInvite.selected-tier-0.selected-variant-5 .live-botanical .botanical-2{display:block!important}
+#liveInvite.selected-tier-0 .live-frame .live-photo{display:none!important}
