@@ -1971,3 +1971,42 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite.selected-variant-4 .live-frame{outline:2px solid currentColor!important;outline-offset:-14px!important;}
 #liveInvite.selected-variant-5 .live-frame{border:5px double currentColor!important;}
 #liveInvite.selected-variant-6 .live-frame{border-radius:100px 100px 0 0!important;}
+
+/* v29 — FREE tier: three distinct invitation-card designs, based on the clean reference direction */
+.design-art .mini-card.tier-face-0.variant-face-0{
+ background:#fffefa!important;color:#514b43!important;border:1px solid #d9d2c7!important;
+ box-shadow:0 8px 20px rgba(30,24,17,.13)!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-0:before{
+ inset:9px!important;border:1px solid #e4ded4!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-0 .mini-monogram{font-family:"Cormorant Garamond",serif;font-size:23px!important;color:#8b7967!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 strong{font-family:"Cormorant Garamond",serif;font-size:19px!important;letter-spacing:.04em!important;}
+.design-art .mini-card.tier-face-0.variant-face-1{
+ background:linear-gradient(90deg,#e9e3d9 0 12%,#fffefa 12%)!important;
+ color:#514b43!important;border:1px solid #ddd5ca!important;
+ align-items:flex-start!important;text-align:left!important;padding:18px 10px 15px 19%!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-1:before{inset:8px!important;border:0!important;border-left:1px solid #c9bba8!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 .mini-monogram{align-self:flex-start!important;color:#9b8a76!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 .mini-rule{margin-left:0!important;width:32px!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 strong{font-family:"Cormorant Garamond",serif;font-size:18px!important;line-height:1.05!important;}
+.design-art .mini-card.tier-face-0.variant-face-2{
+ background:linear-gradient(145deg,#fffefa,#f5f1e9)!important;color:#62584d!important;
+ border:1px solid #d8d0c4!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-2:before{
+ inset:8px!important;border:1px solid #d8d0c4!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-2:after{
+ content:"❧"!important;inset:auto 8px 8px auto!important;width:auto!important;height:auto!important;
+ border:0!important;background:none!important;color:#a89a87!important;font-family:serif!important;
+ font-size:23px!important;opacity:.8!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-2 .mini-monogram{color:#8d806e!important;}
+.design-art .mini-card.tier-face-0.variant-face-2 strong{font-family:"Cormorant Garamond",serif;font-size:18px!important;}
+#liveInvite.selected-tier-0 .live-frame{background:#fffefa!important;color:#514b43!important;border:1px solid #d9d2c7!important;}
+#liveInvite.selected-tier-0.selected-variant-0 .live-frame{outline:1px solid #e4ded4!important;outline-offset:-9px!important;}
+#liveInvite.selected-tier-0.selected-variant-1 .live-frame{align-items:flex-start!important;text-align:left!important;padding-left:16%!important;background:linear-gradient(90deg,#e9e3d9 0 10%,#fffefa 10%)!important;}
+#liveInvite.selected-tier-0.selected-variant-2 .live-frame{background:linear-gradient(145deg,#fffefa,#f5f1e9)!important;outline:1px solid #d8d0c4!important;outline-offset:-10px!important;}
+#liveInvite.selected-tier-0 .live-frame h3{font-family:"Cormorant Garamond",serif!important;letter-spacing:.02em!important;}
