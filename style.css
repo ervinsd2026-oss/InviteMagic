@@ -2715,3 +2715,29 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite .selected-card-preview .mini-card.tier-face-2 .luxury-baroque img.main{object-fit:cover!important;object-position:center!important}
 .design-art .mini-card.tier-face-2 .luxury-ornate img.main,
 #liveInvite .selected-card-preview .mini-card.tier-face-2 .luxury-ornate img.main{object-fit:cover!important;object-position:center!important;filter:sepia(.12) saturate(.9)!important}
+
+
+/* v59 — Exclusive collection: seven individual card-face art directions */
+.design-art .mini-card.tier-face-3 .exclusive-art,
+#liveInvite .selected-card-preview .mini-card.tier-face-3 .exclusive-art{
+ position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;z-index:0!important;overflow:hidden!important;pointer-events:none!important;
+}
+.design-art .mini-card.tier-face-3 .exclusive-art svg,
+#liveInvite .selected-card-preview .mini-card.tier-face-3 .exclusive-art svg{display:block!important;width:100%!important;height:100%!important;opacity:1!important}
+.design-art .mini-card.tier-face-3>*:not(.exclusive-art),
+#liveInvite .selected-card-preview .mini-card.tier-face-3>*:not(.exclusive-art){position:relative!important;z-index:2!important}
+.design-art .mini-card.tier-face-3{overflow:hidden!important}
+.design-art .mini-card.tier-face-3 .mini-monogram,
+.design-art .mini-card.tier-face-3 strong,
+.design-art .mini-card.tier-face-3 .mini-overline,
+.design-art .mini-card.tier-face-3 small,
+.design-art .mini-card.tier-face-3 .mini-date,
+.design-art .mini-card.tier-face-3 .mini-bottom{ text-shadow:0 1px 5px rgba(0,0,0,.24)!important}
+.design-art .mini-card.tier-face-3 .excl-blush,
+.design-art .mini-card.tier-face-3 .excl-ivory{color:#5d4938!important}
+.design-art .mini-card.tier-face-3 .excl-blush~.mini-overline,
+.design-art .mini-card.tier-face-3 .excl-blush~small,
+.design-art .mini-card.tier-face-3 .excl-blush~strong,
+.design-art .mini-card.tier-face-3 .excl-ivory~.mini-overline,
+.design-art .mini-card.tier-face-3 .excl-ivory~small,
+.design-art .mini-card.tier-face-3 .excl-ivory~strong{color:#5d4938!important}
