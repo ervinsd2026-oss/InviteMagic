@@ -49,17 +49,18 @@ function premiumArtwork(i){
 }
 function luxuryArtwork(i){
  const designs=[
-  {src:"https://www.publicdomainpictures.net/pictures/830000/velka/floral-border-square-frame.jpg",name:"Midnight Floral",kind:"midnight"},
-  {src:"https://www.publicdomainpictures.net/pictures/280000/nahled/floral-watercolor-invitation-frame.jpg",name:"Black Gold Roses",kind:"blackgold"},
-  {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",name:"Champagne Royal",kind:"champagne"},
-  {src:"https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",name:"Ivory Bloom",kind:"ivory"},
-  {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-5-x-7-15703755802Hn.jpg",name:"Rose Garden",kind:"rosegarden"},
-  {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-7-x-5.jpg",name:"Golden Baroque",kind:"baroque"},
-  {src:"https://www.publicdomainpictures.net/pictures/520000/velka/floral-frame-invitation-card.png",name:"Royal Ornate Frame",kind:"ornate"}
+  {src:"https://www.publicdomainpictures.net/pictures/790000/velka/vintage-rose-floral-frame-1778769655uyM.jpg",name:"Midnight Floral Roses",kind:"midnight"},
+  {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944853dxJ.jpg",name:"Champagne Royal",kind:"champagne"},
+  {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706946014TSs.jpg",name:"Ivory Baroque",kind:"ivory"},
+  {src:"https://www.publicdomainpictures.net/pictures/830000/cards/floral-border-square-frame.png.card-v2.webp?v=1789721764",name:"Golden Magnolia",kind:"magnolia"},
+  {src:"https://www.publicdomainpictures.net/pictures/280000/nahled/floral-watercolor-invitation-frame.jpg",name:"Blush Watercolor",kind:"blush"},
+  {src:"https://www.publicdomainpictures.net/pictures/560000/velka/frame-floral-vintage-art.png",name:"Royal Ornate",kind:"ornate"},
+  {src:"https://www.publicdomainpictures.net/pictures/790000/velka/vintage-rose-floral-frame-1778769655uyM.jpg",name:"Rose Gold Garden",kind:"rosegold"}
  ];
  const d=designs[i%designs.length];
  return '<span class="luxury-real-art luxury-'+d.kind+'"><img class="main" src="'+d.src+'" alt="'+d.name+'" loading="lazy" decoding="async"></span>';
 }
+
 const tierCounts=[3,7,7,7];
 const designNames={
  lv:[
