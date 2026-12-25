@@ -2152,3 +2152,13 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{color:#9e927c!important;width:40%!important;right:3%!important;}
 .design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{color:#a7a28e!important;width:42%!important;right:2%!important;top:5%!important;bottom:5%!important;}
 .design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{color:#a9947d!important;width:42%!important;right:2%!important;top:8%!important;bottom:5%!important;}
+
+/* v34: restrained minimalist botanical line art */
+.design-art .mini-card.tier-face-0 .free-side-art{right:4%!important;top:10%!important;bottom:10%!important;width:36%!important;opacity:1!important;}
+.design-art .mini-card.tier-face-0 .free-side-art svg{width:100%!important;height:100%!important;display:none!important;overflow:visible!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .botanical-0,
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .botanical-1,
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .botanical-2{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{color:#9b927f!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{color:#aaa18d!important;right:3%!important;width:38%!important;}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{color:#a18f7e!important;right:3%!important;width:38%!important;}
