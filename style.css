@@ -2495,3 +2495,37 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-art .mini-card.tier-face-1 .premium-real-art.ornate img:first-child{right:-5%!important;top:-4%!important}
 .design-art .mini-card.tier-face-1 .premium-real-art.ornate img:last-child{left:-5%!important;bottom:-4%!important;transform:rotate(180deg)!important;opacity:.62!important}
 .design-art .mini-card.tier-face-1>*:not(.premium-art):not(.premium-real-art){position:relative!important;z-index:2!important}
+
+
+/* v49 — three distinct FreeSVG CC0 botanical assets on FREE invitation faces */
+.design-art .mini-card.tier-face-0 .free-side-art .free-botanical{display:none!important}
+.design-art .mini-card.tier-face-0 .free-side-art .free-real-art,
+#liveInvite .selected-card-preview .mini-card.tier-face-0 .free-side-art .free-real-art{
+ position:absolute!important;display:none!important;object-fit:contain!important;
+ pointer-events:none!important;max-width:none!important;max-height:none!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .free-real-0,
+#liveInvite .selected-card-preview .mini-card.tier-face-0.variant-face-0 .free-side-art .free-real-0{display:block!important}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .free-real-1,
+#liveInvite .selected-card-preview .mini-card.tier-face-0.variant-face-1 .free-side-art .free-real-1{display:block!important}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .free-real-2,
+#liveInvite .selected-card-preview .mini-card.tier-face-0.variant-face-2 .free-side-art .free-real-2{display:block!important}
+.design-art .mini-card.tier-face-0 .free-side-art .free-real-0,
+#liveInvite .selected-card-preview .mini-card.tier-face-0 .free-side-art .free-real-0{
+ right:-1%!important;top:17%!important;width:48%!important;height:68%!important;
+ object-position:center right!important;opacity:.96!important;filter:none!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art .free-real-1,
+#liveInvite .selected-card-preview .mini-card.tier-face-0 .free-side-art .free-real-1{
+ right:-7%!important;top:13%!important;width:61%!important;height:76%!important;
+ object-position:right center!important;opacity:.98!important;filter:none!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art .free-real-2,
+#liveInvite .selected-card-preview .mini-card.tier-face-0 .free-side-art .free-real-2{
+ right:-2%!important;top:12%!important;width:55%!important;height:73%!important;
+ object-position:right top!important;opacity:.82!important;
+ filter:sepia(.3) saturate(.65)!important;
+}
+@media print{
+ .design-art .mini-card.tier-face-0 .free-side-art .free-real-art{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+}
