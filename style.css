@@ -531,3 +531,37 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  .hero-art .invite-script{font-size:29px}
  .hero-art .invite-name{font-size:24px;margin-bottom:16px}
 }
+
+
+/* Clean hero composition: remove intrusive rose overlays and refine invitation */
+.hero-art{
+  background-image:
+    radial-gradient(ellipse at 50% 45%,rgba(124,91,57,.22),transparent 58%),
+    linear-gradient(135deg,#211710 0%,#100b08 52%,#2a1c12 100%) !important;
+  background-color:#160f0b !important;
+}
+.hero-art:before,.hero-art:after{display:none!important;content:none!important}
+.hero-art .flower{display:none!important}
+.hero-art .invitation-card{
+  width:300px!important;height:400px!important;
+  transform:translateX(-22px) rotate(-1deg)!important;
+  background:linear-gradient(145deg,#fffefa 0%,#f7f0e5 52%,#eee0ca 100%)!important;
+  border:1px solid #d5b77e!important;
+  box-shadow:0 24px 60px rgba(0,0,0,.48),0 0 0 5px rgba(18,12,8,.78),0 0 0 6px #d5b77e,0 0 0 10px rgba(213,183,126,.18)!important;
+}
+.hero-art .card-frame{
+  padding:35px 20px 24px!important;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(224,201,158,.28),transparent 55%),
+    linear-gradient(150deg,#fffefa,#f6efe3)!important;
+}
+.hero-art .invite-script{font-size:35px!important;line-height:1.04!important;margin:17px 0 10px!important}
+.hero-art .invite-name{font-size:31px!important;letter-spacing:.22em!important;margin:8px 0 17px!important}
+.hero-art .invite-occasion{font-size:7px!important;letter-spacing:.16em!important;margin:12px 0!important;color:#98794f!important}
+.hero-art .invite-detail{font-size:8px!important;letter-spacing:.15em!important;margin:8px!important}
+@media(max-width:760px){
+ .hero-art .invitation-card{width:238px!important;height:326px!important;transform:translateX(-18px) scale(.92) rotate(-1deg)!important}
+ .hero-art .card-frame{padding:27px 14px 18px!important}
+ .hero-art .invite-script{font-size:29px!important}
+ .hero-art .invite-name{font-size:25px!important;margin-bottom:12px!important}
+}
