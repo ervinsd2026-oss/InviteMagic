@@ -1611,3 +1611,132 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  .design-art .mini-card.card-face{padding:10px!important}
  .design-art .mini-card.card-face strong{font-size:clamp(13px,3vw,19px)!important}
 }
+
+
+/* v24 — THE INVITATION ITSELF IS THE ARTWORK */
+.design-art .mini-card.card-face{
+  width:76%!important;height:88%!important;min-width:0!important;
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:center!important;text-align:center!important;
+  padding:22px 18px!important;gap:5px!important;border-radius:1px!important;
+  transform:none!important;
+  background:#fbf6ed!important;color:#55422d!important;
+  box-shadow:0 15px 34px rgba(0,0,0,.26)!important;
+}
+.design-art .mini-card.card-face:after{
+  content:""!important;position:absolute!important;inset:0!important;z-index:0!important;
+  pointer-events:none!important;display:block!important;background-repeat:no-repeat!important;
+  background-position:center!important;background-size:cover!important;
+  opacity:.30!important;mix-blend-mode:multiply!important;mask-image:none!important;
+}
+.design-art .mini-card.card-face:before{
+  content:""!important;position:absolute!important;inset:9px!important;z-index:1!important;
+  pointer-events:none!important;border:1px solid rgba(164,126,69,.65)!important;
+  outline:none!important;border-radius:0!important;
+}
+.design-art .mini-card.card-face>*{position:relative!important;z-index:2!important}
+.design-art .mini-card.card-face .mini-overline{
+  font-family:Georgia,serif!important;font-size:7px!important;letter-spacing:.25em!important;
+  color:#987447!important;margin:0 0 4px!important;
+}
+.design-art .mini-card.card-face .mini-monogram{
+  font-family:"Cormorant Garamond",Georgia,serif!important;font-size:32px!important;
+  line-height:1!important;color:#b18a4d!important;margin:2px 0 5px!important;
+}
+.design-art .mini-card.card-face small{
+  font-family:Georgia,serif!important;font-size:6px!important;letter-spacing:.2em!important;
+  color:#8d7659!important;
+}
+.design-art .mini-card.card-face strong{
+  max-width:94%!important;font-family:"Cormorant Garamond",Georgia,serif!important;
+  font-weight:500!important;font-size:21px!important;line-height:1.04!important;
+  color:#4b3928!important;margin:6px 0!important;
+}
+.design-art .mini-card.card-face .mini-rule{
+  width:42%!important;height:1px!important;margin:4px auto!important;
+  background:linear-gradient(90deg,transparent,#b18b52,transparent)!important;
+}
+.design-art .mini-card.card-face .mini-date{
+  font-family:Georgia,serif!important;font-size:7px!important;letter-spacing:.14em!important;
+  color:#806747!important;
+}
+.design-art .mini-card.card-face .mini-bottom{
+  font-size:17px!important;color:#b18b52!important;font-style:normal!important;margin-top:3px!important;
+}
+
+/* FREE — clean ivory stock, fine type, restrained botanical detail */
+.design-card.tier-0 .mini-card.card-face{
+  background:linear-gradient(145deg,#fffefa,#f5efe5)!important;
+  border:1px solid #d7c7ae!important;box-shadow:0 9px 22px rgba(52,39,25,.16)!important;
+}
+.design-card.tier-0 .mini-card.card-face:after{
+  background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700&auto=format&fit=crop&q=85")!important;
+  background-position:top right!important;opacity:.14!important;
+}
+.design-card.tier-0 .mini-card.card-face:before{inset:8px!important;border-color:rgba(160,132,94,.42)!important}
+
+/* PREMIUM — floral invitation face, ivory paper and delicate gold foil frame */
+.design-card.tier-1 .mini-card.card-face{
+  background:linear-gradient(135deg,#fffaf0,#f4e9d8)!important;
+  border:1px solid #c9a96f!important;
+  box-shadow:inset 0 0 0 4px rgba(255,255,255,.62),0 15px 30px rgba(45,34,22,.24)!important;
+}
+.design-card.tier-1 .mini-card.card-face:after{
+  background-image:url("https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=800&auto=format&fit=crop&q=85")!important;
+  background-position:center 36%!important;opacity:.29!important;
+}
+.design-card.tier-1 .mini-card.card-face:before{
+  inset:8px!important;border:1px solid #b89459!important;
+  outline:1px solid rgba(184,148,89,.35)!important;outline-offset:3px!important;
+}
+.design-card.tier-1 .mini-card.card-face .mini-monogram,
+.design-card.tier-1 .mini-card.card-face strong{color:#8f693c!important}
+
+/* LUXURY — full-bleed rose/botanical art printed into the card, double gold border */
+.design-card.tier-2 .mini-card.card-face{
+  background:linear-gradient(180deg,rgba(255,250,240,.79),rgba(250,241,224,.9)),url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900&auto=format&fit=crop&q=90") center/cover!important;
+  border:1px solid #b8955b!important;
+  box-shadow:inset 0 0 0 5px rgba(255,255,255,.48),0 18px 34px rgba(42,30,18,.28)!important;
+}
+.design-card.tier-2 .mini-card.card-face:after{
+  background-image:url("https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=800&auto=format&fit=crop&q=85")!important;
+  background-position:center!important;opacity:.23!important;
+}
+.design-card.tier-2 .mini-card.card-face:before{
+  inset:11px!important;border:1px solid #b8955b!important;
+  outline:1px solid rgba(184,149,91,.58)!important;outline-offset:4px!important;
+}
+.design-card.tier-2 .mini-card.card-face .mini-overline,
+.design-card.tier-2 .mini-card.card-face small,
+.design-card.tier-2 .mini-card.card-face .mini-date{color:#765936!important}
+.design-card.tier-2 .mini-card.card-face .mini-monogram,
+.design-card.tier-2 .mini-card.card-face strong{color:#594127!important}
+
+/* EXCLUSIVE — midnight-black invitation, gold botanical artwork and engraved double frame */
+.design-card.tier-3 .mini-card.card-face{
+  background:linear-gradient(145deg,rgba(16,19,17,.91),rgba(25,20,15,.97)),url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=900&auto=format&fit=crop&q=90") center/cover!important;
+  color:#f0dfbd!important;border:1px solid #d9b875!important;
+  box-shadow:inset 0 0 0 5px rgba(219,185,117,.13),0 20px 38px rgba(0,0,0,.42)!important;
+}
+.design-card.tier-3 .mini-card.card-face:after{
+  background-image:url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=800&auto=format&fit=crop&q=85")!important;
+  background-position:center!important;opacity:.20!important;mix-blend-mode:screen!important;
+}
+.design-card.tier-3 .mini-card.card-face:before{
+  inset:10px!important;border:1px solid rgba(222,190,126,.86)!important;
+  outline:1px solid rgba(222,190,126,.46)!important;outline-offset:4px!important;
+}
+.design-card.tier-3 .mini-card.card-face .mini-overline,
+.design-card.tier-3 .mini-card.card-face small,
+.design-card.tier-3 .mini-card.card-face .mini-date,
+.design-card.tier-3 .mini-card.card-face .mini-bottom{color:#e0c58f!important}
+.design-card.tier-3 .mini-card.card-face .mini-monogram,
+.design-card.tier-3 .mini-card.card-face strong{color:#f3dfb2!important}
+.design-card.tier-3 .mini-card.card-face .mini-rule{background:linear-gradient(90deg,transparent,#e1c17d,transparent)!important}
+.design-card.tier-3 .mini-card.card-face:after{filter:sepia(1) saturate(.65)!important}
+@media(max-width:520px){
+ .design-art .mini-card.card-face{width:82%!important;height:90%!important;padding:13px 10px!important}
+ .design-art .mini-card.card-face strong{font-size:16px!important}
+ .design-art .mini-card.card-face .mini-monogram{font-size:25px!important}
+}
