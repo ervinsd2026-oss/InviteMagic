@@ -2179,3 +2179,25 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .botanical-0,.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .botanical-1,.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .botanical-2{display:block!important}
 .design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{color:#a1a48e!important;width:45%!important;right:1%!important}
 .design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{color:#ad987f!important;width:44%!important;right:2%!important}
+
+/* v38 — replace primitive inline flower icons with authentic antique botanical plates */
+.design-art .mini-card.tier-face-0 .free-side-art{
+ position:absolute!important;z-index:2!important;top:5%!important;right:1%!important;bottom:5%!important;
+ width:47%!important;max-width:none!important;display:block!important;overflow:hidden!important;
+ color:inherit!important;pointer-events:none!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art svg{display:none!important}
+.design-art .mini-card.tier-face-0 .free-side-art img.free-botanical{
+ display:none!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ object-fit:contain!important;object-position:center!important;mix-blend-mode:multiply!important;
+ opacity:.84!important;filter:sepia(.18) saturate(.72) contrast(.96)!important;
+}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .botanical-0,
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .botanical-1,
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .botanical-2{display:block!important}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art img{opacity:.82!important}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{right:0!important;width:45%!important;top:8%!important;bottom:8%!important}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{right:1%!important;width:48%!important;top:6%!important;bottom:6%!important}
+@media(max-width:600px){
+ .design-art .mini-card.tier-face-0 .free-side-art{width:43%!important;right:0!important}
+}
