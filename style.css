@@ -1896,3 +1896,78 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  #create #liveInvite .live-photo{display:none!important;}
  #create #liveInvite .live-frame:before{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
 }
+
+
+/* v28 — fix cascade: remove inherited flower photo layers and style the card face itself */
+.design-art{background:#e8e0d4!important;}
+.design-art .suite-envelope,.design-art .suite-insert,.design-art .suite-vellum,
+.design-art .suite-ribbon,.design-art .suite-seal,.design-art .art-frame,
+.design-art .art-motif{display:none!important;}
+.design-art .mini-card.card-face{
+ width:72%!important;height:86%!important;min-height:0!important;
+ margin:auto!important;box-shadow:0 12px 28px rgba(30,24,17,.22)!important;
+ transform:none!important;border-radius:1px!important;
+}
+.design-art .mini-card.card-face:after{
+ content:""!important;position:absolute!important;inset:0!important;
+ background:none!important;background-image:none!important;
+ opacity:1!important;mix-blend-mode:normal!important;mask-image:none!important;
+ pointer-events:none!important;
+}
+.design-art .mini-card.card-face:before{
+ content:""!important;position:absolute!important;inset:8px!important;
+ background:none!important;border:1px solid currentColor!important;
+ opacity:.7!important;pointer-events:none!important;
+}
+/* FREE — seven clean editorial/paper compositions */
+.design-art .mini-card.tier-face-0.variant-face-0{background:#fffefa!important;color:#59564f!important;border:1px solid #d5d0c7!important;}
+.design-art .mini-card.tier-face-0.variant-face-1{background:linear-gradient(90deg,#e9e5dc 0 17%,#fffefa 17%)!important;color:#59564f!important;border:0!important;}
+.design-art .mini-card.tier-face-0.variant-face-2{background:repeating-linear-gradient(0deg,#fffefa 0 22px,#eeebe5 23px 24px)!important;color:#59564f!important;}
+.design-art .mini-card.tier-face-0.variant-face-3{background:radial-gradient(circle at center,#e7e2d9 0 1px,transparent 1.5px),#fffefa!important;background-size:10px 10px!important;color:#59564f!important;}
+.design-art .mini-card.tier-face-0.variant-face-4{background:linear-gradient(115deg,#fffefa 0 47%,#eee9df 47% 53%,#fffefa 53%)!important;color:#59564f!important;}
+.design-art .mini-card.tier-face-0.variant-face-5{background:#f4f0e8!important;color:#59564f!important;border:3px double #bcb4a7!important;}
+.design-art .mini-card.tier-face-0.variant-face-6{background:linear-gradient(#f4f0e8,#fffefa)!important;color:#59564f!important;border-radius:48% 48% 0 0!important;}
+/* PREMIUM — blush, sage, blue-grey, pearl and restrained botanical accents */
+.design-art .mini-card.tier-face-1.variant-face-0{background:radial-gradient(ellipse at 100% 0%,#e6c6c1 0 18%,transparent 42%),#fff8f4!important;color:#765a53!important;}
+.design-art .mini-card.tier-face-1.variant-face-1{background:linear-gradient(90deg,#d9c3b4 0 19%,#fff8f2 19%)!important;color:#765a53!important;}
+.design-art .mini-card.tier-face-1.variant-face-2{background:repeating-linear-gradient(0deg,#fff8f2 0 25px,#eadbd1 26px 27px)!important;color:#765a53!important;}
+.design-art .mini-card.tier-face-1.variant-face-3{background:radial-gradient(circle at 50% 12%,#e7c9c4 0 2px,transparent 3px),#fff8f2!important;background-size:13px 13px!important;color:#765a53!important;}
+.design-art .mini-card.tier-face-1.variant-face-4{background:linear-gradient(125deg,#fff8f2 0 43%,#ead5cc 43% 48%,#fff8f2 48%)!important;color:#765a53!important;}
+.design-art .mini-card.tier-face-1.variant-face-5{background:#f5eee7!important;color:#765a53!important;border:3px double #c49b89!important;}
+.design-art .mini-card.tier-face-1.variant-face-6{background:linear-gradient(#f6e8df,#fff9f3)!important;color:#765a53!important;border-radius:48% 48% 0 0!important;}
+/* LUXURY — champagne, stone, midnight blue, silk and metallic borders */
+.design-art .mini-card.tier-face-2.variant-face-0{background:linear-gradient(135deg,#fbf3e5,#d8c6a9)!important;color:#705633!important;border:2px double #b59661!important;}
+.design-art .mini-card.tier-face-2.variant-face-1{background:linear-gradient(90deg,#c8b18e 0 20%,#f4ead8 20%)!important;color:#705633!important;border:1px solid #b59661!important;}
+.design-art .mini-card.tier-face-2.variant-face-2{background:repeating-linear-gradient(135deg,#f6eedf 0 18px,#e6d7bf 19px 20px)!important;color:#705633!important;}
+.design-art .mini-card.tier-face-2.variant-face-3{background:radial-gradient(ellipse at center,#fff8e9,#d5c09b)!important;color:#705633!important;border:2px solid #b59661!important;}
+.design-art .mini-card.tier-face-2.variant-face-4{background:linear-gradient(115deg,#f5eddf 0 45%,#c9b48e 46% 49%,#f5eddf 50%)!important;color:#705633!important;}
+.design-art .mini-card.tier-face-2.variant-face-5{background:#e9dfcf!important;color:#705633!important;border:4px double #a88955!important;}
+.design-art .mini-card.tier-face-2.variant-face-6{background:linear-gradient(#f4ead8,#c9b18b)!important;color:#705633!important;border-radius:48% 48% 0 0!important;}
+/* EXCLUSIVE — noir, burgundy, emerald, ink and antique gold */
+.design-art .mini-card.tier-face-3.variant-face-0{background:linear-gradient(145deg,#27231f,#090909)!important;color:#e8d2a0!important;border:2px solid #b99a5c!important;}
+.design-art .mini-card.tier-face-3.variant-face-1{background:linear-gradient(90deg,#54252e 0 20%,#171113 20%)!important;color:#ead6aa!important;border:1px solid #b99a5c!important;}
+.design-art .mini-card.tier-face-3.variant-face-2{background:repeating-linear-gradient(135deg,#111b17 0 16px,#1c2a22 17px 18px)!important;color:#e5d3a6!important;}
+.design-art .mini-card.tier-face-3.variant-face-3{background:radial-gradient(ellipse at center,#4a3822,#10100f 70%)!important;color:#eed9a8!important;border:2px double #c5a45f!important;}
+.design-art .mini-card.tier-face-3.variant-face-4{background:linear-gradient(115deg,#141414 0 45%,#7d6134 46% 49%,#141414 50%)!important;color:#ead6a8!important;}
+.design-art .mini-card.tier-face-3.variant-face-5{background:#201b18!important;color:#e8d2a0!important;border:4px double #c4a15b!important;}
+.design-art .mini-card.tier-face-3.variant-face-6{background:linear-gradient(#26372d,#0b100d)!important;color:#e8d2a0!important;border-radius:48% 48% 0 0!important;}
+/* Give each variant a genuinely different text composition */
+.design-art .mini-card.variant-face-1{align-items:flex-start!important;text-align:left!important;padding-left:17%!important;}
+.design-art .mini-card.variant-face-1 .mini-rule{margin-left:0!important;}
+.design-art .mini-card.variant-face-2{justify-content:flex-end!important;padding-bottom:18%!important;}
+.design-art .mini-card.variant-face-3{justify-content:space-evenly!important;}
+.design-art .mini-card.variant-face-4{gap:clamp(7px,1vw,13px)!important;}
+.design-art .mini-card.variant-face-5:before{inset:13px!important;border:3px double currentColor!important;}
+.design-art .mini-card.variant-face-6{justify-content:flex-start!important;padding-top:22%!important;}
+/* Live preview tier differences are also visible in the actual printable invitation */
+#liveInvite.selected-tier-0 .live-frame{background:#fffefa!important;color:#59564f!important;border:1px solid #d5d0c7!important;}
+#liveInvite.selected-tier-1 .live-frame{background:#fff8f4!important;color:#765a53!important;border:1px solid #c49b89!important;}
+#liveInvite.selected-tier-2 .live-frame{background:linear-gradient(135deg,#fbf3e5,#d8c6a9)!important;color:#705633!important;border:3px double #b59661!important;}
+#liveInvite.selected-tier-3 .live-frame{background:linear-gradient(145deg,#27231f,#090909)!important;color:#e8d2a0!important;border:2px solid #b99a5c!important;}
+#liveInvite.selected-tier-3 .live-frame h3,#liveInvite.selected-tier-3 .live-frame p{color:#e8d2a0!important;}
+#liveInvite.selected-variant-1 .live-frame{text-align:left!important;padding-left:15%!important;}
+#liveInvite.selected-variant-2 .live-frame{background-image:repeating-linear-gradient(0deg,transparent 0 26px,rgba(150,120,80,.12) 27px 28px)!important;}
+#liveInvite.selected-variant-3 .live-frame{background-image:radial-gradient(circle,rgba(180,145,85,.2) 0 1px,transparent 2px)!important;background-size:12px 12px!important;}
+#liveInvite.selected-variant-4 .live-frame{outline:2px solid currentColor!important;outline-offset:-14px!important;}
+#liveInvite.selected-variant-5 .live-frame{border:5px double currentColor!important;}
+#liveInvite.selected-variant-6 .live-frame{border-radius:100px 100px 0 0!important;}
