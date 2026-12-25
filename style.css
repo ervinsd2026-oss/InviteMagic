@@ -290,3 +290,39 @@ body{background:#100a09;color:#f6eadb}
 .footer .brand span:last-child,.footer .brand-mark{color:#dfb66f}
 .footer p,.footer small{color:#d5c0a0}
 @media(max-width:700px){.hero{padding:55px 7vw;background:radial-gradient(ellipse at 50% 45%,#4a2d24,#0d0807 78%)}.hero:before{background-size:auto 80%;opacity:.4}.hero h1{font-size:65px}.hero-text{font-size:20px}.hero-art{height:450px}.invitation-card{width:275px;height:380px}.flower-one{font-size:100px}.flower-two{font-size:125px}.trust-strip{gap:16px;flex-wrap:wrap}.section{padding:72px 6vw}}
+
+
+/* FINAL APPROVED MOCKUP PASS — visible roses, gilded frames and boutique contrast */
+.hero{isolation:isolate;overflow:hidden}
+.hero:before{background-position:left center;background-size:auto 125%;opacity:.9}
+.hero:after{background:linear-gradient(90deg,#090605e8 0%,#100907b8 43%,#10090750 100%)}
+.hero-art:before{content:"";position:absolute;inset:-8% -18% -8% -10%;background:url('floral-ornament.svg') center/contain no-repeat;opacity:.48;pointer-events:none;filter:drop-shadow(0 10px 24px #0008)}
+.invitation-card{z-index:2}
+.flower-one,.flower-two{z-index:3}
+.trust-strip{position:relative}
+.trust-strip:before,.trust-strip:after{content:"✧  ❦  ✧";position:absolute;left:50%;transform:translateX(-50%);color:#c8a05f;font-size:12px;letter-spacing:.7em;background:#130c09;padding:0 18px}
+.trust-strip:before{top:-8px}.trust-strip:after{bottom:-8px}
+.section{isolation:isolate;overflow:hidden}
+.section:after{content:"";position:absolute;right:-110px;top:8%;width:360px;height:520px;background:url('floral-ornament.svg') center/contain no-repeat;opacity:.12;pointer-events:none;z-index:-1}
+.section-heading,.category-chips,.catalog-count,.catalog-grid,.catalog-footnote{position:relative;z-index:1}
+.design-card{border:1px solid #b88d50;outline:1px solid #dfc393;outline-offset:-6px;border-radius:2px}
+.design-card:before{inset:8px;border:1px solid #d5b77f}
+.design-art{border-radius:0;background:radial-gradient(ellipse at center,#fff9ec 0%,#ead5b6 70%,#d1ad7f 100%)}
+.design-art:before{inset:12px;border:1px solid #b98c4d}
+.design-art:after{content:"❦     ✧     ❦";bottom:12px;font-family:serif;font-size:20px;letter-spacing:.35em;color:#a8793e}
+.mini-card{border:1px solid #b98d50;outline:1px solid #dfc393;outline-offset:-7px}
+.create-section{isolation:isolate}
+.create-section:before{background:url('floral-ornament.svg') left center/auto 115% no-repeat;opacity:.38}
+.editor{border:1px solid #d2ad70;border-radius:2px}
+.preview-wrap{border:1px solid #c7a06a;border-radius:2px}
+.live-invite{position:relative;border:1px solid #c59a59;border-radius:0;padding:15px}
+.live-invite:before{content:"";position:absolute;inset:5px;border:1px solid #d9bd8d;pointer-events:none}
+.live-frame{position:relative}
+.price-card{border-radius:2px;outline:1px solid #d7bc91;outline-offset:-6px}
+.price-card.featured{border:2px solid #a77a3b}
+.footer{position:relative}
+@media(max-width:700px){
+ .hero-art:before{inset:-4% -10%;opacity:.35}
+ .section:after{right:-190px;opacity:.08}
+ .hero:before{background-position:left center;background-size:auto 90%;opacity:.45}
+}
