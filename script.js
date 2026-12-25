@@ -35,18 +35,17 @@ function tierName(i){return ({lv:["BEZMAKSAS","PREMIUM","LUXURY","EXCLUSIVE"],en
 const tierPrices=["€0.00","€4.99","€6.99","€9.99"];
 
 function premiumArtwork(i){
- const a=[
-  "https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",
-  "https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",
-  "https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-5-x-7-15703755802Hn.jpg",
-  "https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-7-x-5.jpg",
-  "https://www.publicdomainpictures.net/pictures/520000/velka/floral-frame-invitation-card.png",
-  "https://www.publicdomainpictures.net/pictures/410000/velka/roses-floral-invitation-card.jpg",
-  "https://www.publicdomainpictures.net/pictures/610000/velka/floral-message-card.jpg"
+ const designs=[
+  {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",name:"Ivory Gold Roses",kind:"ivory"},
+  {src:"https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",name:"Watercolor Garden",kind:"watercolor"},
+  {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-5-x-7-15703755802Hn.jpg",name:"Rose Botanical",kind:"rose"},
+  {src:"https://www.publicdomainpictures.net/pictures/310000/velka/floral-invitation-card-7-x-5.jpg",name:"Wildflower Portrait",kind:"wildflower"},
+  {src:"https://www.publicdomainpictures.net/pictures/520000/velka/floral-frame-invitation-card.png",name:"Golden Floral Frame",kind:"frame"},
+  {src:"https://www.publicdomainpictures.net/pictures/580000/velka/ivory-and-gold-invitation-art-1706944858ptO.jpg",name:"Champagne Crest",kind:"crest"},
+  {src:"https://www.publicdomainpictures.net/pictures/280000/velka/floral-invitation-card-5-x-7.jpg",name:"Blush Garden Border",kind:"blush"}
  ];
- const labels=["Ivory Gold Roses","Watercolor Garden","Red Botanical Corners","Wildflower Portrait","Golden Floral Frame","Vintage Rose Garden","Painted Floral Garden"];
- const src=a[i%a.length];
- return '<span class="premium-real-art premium-photo"><img class="main" src="'+src+'" alt="'+labels[i%labels.length]+'" loading="lazy" decoding="async"></span>';
+ const d=designs[i%designs.length];
+ return '<span class="premium-real-art premium-photo premium-'+d.kind+'"><img class="main" src="'+d.src+'" alt="'+d.name+'" loading="lazy" decoding="async"></span>';
 }
 const tierCounts=[3,7,7,7];
 const designNames={
