@@ -503,3 +503,31 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .catalog:before,.pricing:before,.how-section:before{content:"";position:absolute;inset:0 auto 0 0;width:min(26vw,340px);background:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=90') left center/cover no-repeat;opacity:.10;mix-blend-mode:multiply;mask-image:linear-gradient(90deg,black,transparent);pointer-events:none}
 .site-header .brand{filter:drop-shadow(0 3px 12px rgba(213,174,111,.16))}
 @media(max-width:760px){.brand .brand-mark{font-size:22px}.brand .brand-name{font-size:27px}.catalog:before,.pricing:before,.how-section:before{width:42vw;opacity:.07}}
+
+
+/* Foreground florals: frame the invitation, keep all lettering clear */
+.hero-art{isolation:isolate;overflow:hidden}
+.hero-art .flower{position:absolute!important;z-index:3!important;display:block!important;pointer-events:none;opacity:.94!important;background-repeat:no-repeat!important;background-size:cover!important;background-position:center!important;filter:drop-shadow(0 10px 20px rgba(37,20,13,.25)) saturate(1.22)}
+.hero-art .flower-one{width:172px!important;height:238px!important;top:3%!important;right:2%!important;left:auto!important;bottom:auto!important;transform:rotate(9deg);clip-path:polygon(15% 0,100% 0,100% 84%,75% 100%,0 75%,0 20%);mask-image:radial-gradient(ellipse at 60% 48%,#000 38%,rgba(0,0,0,.8) 58%,transparent 80%)}
+.hero-art .flower-two{width:188px!important;height:250px!important;bottom:1%!important;left:1%!important;right:auto!important;top:auto!important;transform:rotate(-12deg);clip-path:polygon(0 0,78% 0,100% 28%,95% 100%,12% 90%);mask-image:radial-gradient(ellipse at 45% 55%,#000 35%,rgba(0,0,0,.78) 58%,transparent 82%)}
+.hero-art .invitation-card{z-index:5!important;position:relative!important;width:292px;height:382px;padding:12px;background:linear-gradient(145deg,#fffefb,#f4eadb 55%,#fffaf0);border:1px solid #d1ad70;box-shadow:0 28px 65px rgba(18,10,5,.45),0 0 0 5px rgba(24,15,10,.78),0 0 0 6px #d5b77f,0 0 0 10px rgba(211,183,127,.23);transform:translateX(-22px) rotate(-2deg)}
+.hero-art .card-frame{position:relative;overflow:hidden;border:1px solid #c5a36d;outline:1px solid rgba(197,163,109,.42);outline-offset:-7px;background:radial-gradient(ellipse at 50% 0%,rgba(230,209,171,.32),transparent 55%),linear-gradient(150deg,#fffdf8,#f7efe3);padding:36px 20px 24px}
+.hero-art .card-frame:before,.hero-art .card-frame:after{content:"";position:absolute;width:58px;height:58px;border-color:#bd9860;border-style:solid;opacity:.8;pointer-events:none}
+.hero-art .card-frame:before{top:13px;left:13px;border-width:1px 0 0 1px}
+.hero-art .card-frame:after{right:13px;bottom:13px;border-width:0 1px 1px 0}
+.hero-art .card-sparkle,.hero-art .card-bottom{color:#bd965a;text-shadow:0 1px 0 #fff}
+.hero-art .invite-kicker{color:#98794f;font-size:8px;letter-spacing:.34em}
+.hero-art .invite-script{font-family:"Cormorant Garamond","Playfair Display",serif;font-size:36px;font-style:italic;line-height:.98;color:#74583f;margin:20px 0 12px}
+.hero-art .invite-name{font-family:"Cormorant Garamond",serif;font-size:29px;font-weight:600;letter-spacing:.24em;color:#a27c46;margin:10px 0 22px}
+.hero-art .invite-detail{font-size:8px;letter-spacing:.19em;color:#8b7967;margin:10px}
+.hero-art .card-rule{background:linear-gradient(90deg,transparent,#b99560,transparent);width:64px}
+.hero-art .hero-side-note{z-index:6!important}
+.hero-art .hero-stamp{z-index:6!important}
+@media(max-width:760px){
+ .hero-art .flower-one{width:112px!important;height:158px!important;right:-3%!important;top:4%!important}
+ .hero-art .flower-two{width:125px!important;height:170px!important;left:-4%!important;bottom:3%!important}
+ .hero-art .invitation-card{width:230px!important;height:320px!important;padding:9px!important;transform:translateX(-22px) scale(.9) rotate(-2deg)!important}
+ .hero-art .card-frame{padding:27px 14px 18px}
+ .hero-art .invite-script{font-size:29px}
+ .hero-art .invite-name{font-size:24px;margin-bottom:16px}
+}
