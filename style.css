@@ -1198,3 +1198,59 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite.selected-variant-3 .live-frame{background:linear-gradient(145deg,rgba(242,232,218,.35),rgba(255,255,255,.6))}
 #liveInvite.selected-variant-4 .live-frame h3{letter-spacing:.11em;text-transform:uppercase;font-size:25px}
 @media(max-width:520px){#liveInvite.selected-tier-3{padding:12px}#liveInvite.selected-tier-3 .live-frame:before,#liveInvite.selected-tier-3 .live-frame:after{font-size:23px}}
+
+
+/* INVITEMAGIC — richly styled invitation artwork */
+.design-card{display:block;width:100%;min-width:0;text-align:left;cursor:pointer;border:1px solid #e8ddd0;border-radius:3px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.design-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(67,45,29,.13);border-color:#b99770}
+.design-art{height:260px;isolation:isolate}
+.design-art:before{inset:12px;border:1px solid rgba(164,126,83,.55);z-index:0}
+.design-art:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.72);z-index:0;pointer-events:none}
+.mini-card{width:62%;height:82%;padding:18px 13px 15px;z-index:1;border:1px solid rgba(177,143,103,.72);outline:1px solid rgba(177,143,103,.35);outline-offset:4px;box-shadow:0 12px 26px rgba(57,38,24,.18);overflow:hidden}
+.mini-card:before{content:"";position:absolute;inset:7px;border:1px solid rgba(177,143,103,.32);pointer-events:none}
+.mini-card strong{font-size:clamp(15px,1.5vw,21px);line-height:1.13;max-width:100%;overflow-wrap:anywhere}
+.mini-card small{position:relative;z-index:1;font-size:6px;line-height:1.5}
+.mini-flower{font-style:normal;font-size:24px;line-height:1;color:var(--art-accent,#b18c68);margin-bottom:8px;position:relative;z-index:1}
+.mini-rule{width:34px;height:1px;background:var(--art-accent,#b18c68);margin:5px auto 9px;position:relative;z-index:1}
+.mini-bottom{font-style:normal;font-size:18px;color:var(--art-accent,#b18c68);margin-top:8px;line-height:1}
+.design-art.art-0{--art-accent:#a77c63;background:radial-gradient(ellipse at 50% 20%,#fffdf9 0%,#f1e4d8 100%)}
+.design-art.art-1{--art-accent:#a77c63;background:linear-gradient(135deg,#e9d8c8,#fffaf3 48%,#ddc6ae)}
+.design-art.art-2{--art-accent:#a17a43;background:linear-gradient(135deg,#d9c09a,#fff8e9 46%,#c9a875)}
+.design-art.art-3{--art-accent:#9b713c;background:linear-gradient(135deg,#382c2a,#8e6d4e 48%,#241c1a)}
+.design-card.tier-1 .mini-card{background:linear-gradient(145deg,#fffefa,#f8eee3)}
+.design-card.tier-2 .mini-card{background:linear-gradient(145deg,#fffaf0,#f1dfc2);border:2px double #b18b52;outline:1px solid #e5c994}
+.design-card.tier-3 .mini-card{background:linear-gradient(145deg,#fff8e9,#e7d0a8);border:2px solid #b18b52;outline:2px solid #e4c78e;outline-offset:5px}
+.design-card.tier-3 .mini-card:before{inset:10px;border:1px solid #c5a16b}
+.design-card.tier-3 .mini-card strong{font-size:clamp(16px,1.6vw,23px);text-shadow:0 1px 0 #fff}
+.design-art.variant-1 .mini-card{transform:rotate(-1.5deg);border-radius:1px}
+.design-art.variant-2 .mini-card{background-image:radial-gradient(ellipse at 50% 50%,rgba(210,169,160,.2),transparent 70%)}
+.design-art.variant-2 .mini-flower{color:#b77c88}
+.design-art.variant-3 .mini-card{background:linear-gradient(160deg,#fff 0%,#f2eee7 100%)}
+.design-art.variant-3 .mini-rule{width:55px}
+.design-art.variant-4 .mini-card{border-radius:48% 48% 2px 2px / 18% 18% 2px 2px}
+.design-art.variant-4 .mini-card:before{border-radius:48% 48% 0 0}
+.design-card.tier-3 .design-art{background:radial-gradient(ellipse,#a58a69,#332724 78%)}
+.design-card.tier-3 .mini-card{color:#806039}
+.design-card.tier-3 .mini-flower,.design-card.tier-3 .mini-bottom{color:#a67a3e}
+#liveInvite{position:relative;isolation:isolate;overflow:hidden}
+#liveInvite:before{content:"";position:absolute;inset:7px;border:1px solid rgba(177,143,103,.25);pointer-events:none;z-index:0}
+#liveInvite .live-frame{position:relative;z-index:1;overflow:hidden}
+#liveInvite .live-frame:before{content:"";position:absolute;inset:8px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);pointer-events:none;opacity:.65}
+#liveInvite .live-frame:after{content:"❦";position:absolute;top:17px;right:20px;font-size:22px;color:var(--accent);opacity:.55;pointer-events:none}
+#liveInvite.selected-tier-0{background:linear-gradient(145deg,#fffdf9,#f4e9df)}
+#liveInvite.selected-tier-1{background:linear-gradient(145deg,#fffaf2,#ead8c4);padding:15px}
+#liveInvite.selected-tier-1 .live-frame{background:rgba(255,253,249,.88);outline:1px solid #d5b47c;outline-offset:-8px}
+#liveInvite.selected-tier-2{background:linear-gradient(145deg,#d9c19b,#fff8e9 45%,#c8a878);padding:16px;box-shadow:0 20px 48px rgba(104,79,60,.24)}
+#liveInvite.selected-tier-2 .live-frame{background:linear-gradient(145deg,#fffdf7,#f3e5cc);border:3px double var(--accent);outline:1px solid #d9bd8c;outline-offset:-10px}
+#liveInvite.selected-tier-3{background:radial-gradient(ellipse,#b59a72,#332724 80%);padding:17px;box-shadow:0 24px 55px rgba(50,30,12,.32)}
+#liveInvite.selected-tier-3 .live-frame{background:linear-gradient(145deg,#fff8e9,#ead6b2);border:2px solid #a77c43;outline:2px solid #dfc28b;outline-offset:-8px;color:#806039}
+#liveInvite.selected-tier-3 .live-frame:after{content:"❦";font-size:28px;opacity:.85}
+#liveInvite.selected-variant-1 .live-frame{border-radius:2px}
+#liveInvite.selected-variant-1 .live-frame h3{font-style:italic;letter-spacing:.02em}
+#liveInvite.selected-variant-2 .live-frame{background-image:radial-gradient(ellipse at 50% 50%,rgba(183,124,136,.16),transparent 70%)}
+#liveInvite.selected-variant-2 .live-frame h3{font-family:"Cormorant Garamond",serif;font-weight:600}
+#liveInvite.selected-variant-3 .live-frame{background-image:linear-gradient(145deg,rgba(242,232,218,.35),rgba(255,255,255,.6))}
+#liveInvite.selected-variant-4 .live-frame{border-radius:48% 48% 2px 2px / 12% 12% 2px 2px}
+#liveInvite.selected-variant-4 .live-frame h3{letter-spacing:.1em;text-transform:uppercase;font-size:25px}
+@media(max-width:700px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.design-art{height:220px}.mini-card{width:66%;height:80%}}
+@media(max-width:420px){.catalog-grid{grid-template-columns:1fr}.design-art{height:245px}.mini-card{width:60%}}
