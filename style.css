@@ -2529,3 +2529,9 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 @media print{
  .design-art .mini-card.tier-face-0 .free-side-art .free-real-art{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
+
+/* v50 — tint the engraved white botanical artwork for ivory paper */
+.design-art .mini-card.tier-face-0 .free-side-art .free-real-2,
+#liveInvite .selected-card-preview .mini-card.tier-face-0 .free-side-art .free-real-2{
+ filter:brightness(0) saturate(100%) invert(48%) sepia(15%) saturate(470%) hue-rotate(42deg) brightness(91%) contrast(88%)!important;
+}
