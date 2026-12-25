@@ -2320,3 +2320,18 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 @media print{
  .design-art .mini-card.tier-face-0 .free-side-art svg{print-color-adjust:exact!important;-webkit-print-color-adjust:exact!important}
 }
+
+
+/* v42 — refined right-edge floral engraving; keep all lettering clear */
+.design-art .mini-card.tier-face-0{position:relative!important;overflow:hidden!important;background:linear-gradient(105deg,#fffefa 0%,#fffdf8 72%,#f8f4eb 100%)!important}
+.design-art .mini-card.tier-face-0 .free-side-art{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:1!important;pointer-events:none!important}
+.design-art .mini-card.tier-face-0 .free-side-art svg.free-botanical{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:none!important;opacity:.98!important}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .botanical-0,
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .botanical-1,
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .botanical-2{display:block!important}
+.design-art .mini-card.tier-face-0>*:not(.free-side-art){position:relative!important;z-index:2!important;max-width:58%!important;text-align:left!important;align-self:flex-start!important}
+.design-art .mini-card.tier-face-0 .mini-overline{max-width:58%!important;letter-spacing:.16em!important}
+.design-art .mini-card.tier-face-0 strong{max-width:100%!important;font-size:clamp(9px,1vw,12px)!important;line-height:1.08!important}
+.design-art .mini-card.tier-face-0 .mini-monogram{margin-bottom:5px!important}
+@media(max-width:640px){.design-art .mini-card.tier-face-0>*:not(.free-side-art){max-width:56%!important}}
+@media print{.design-art .mini-card.tier-face-0 .free-side-art svg{print-color-adjust:exact!important;-webkit-print-color-adjust:exact!important}}
