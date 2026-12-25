@@ -2432,3 +2432,69 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite .selected-card-preview .mini-card .mini-date{font-size:clamp(7px,1vw,10px)!important;margin-top:3%!important;max-width:55%!important}
 #liveInvite .selected-card-preview .mini-card .mini-bottom{font-size:clamp(10px,1.6vw,16px)!important;margin-top:auto!important}
 @media print{#liveInvite .selected-card-preview .mini-card{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}
+
+/* v45 — single card surface, left-aligned text, botanical ornament at right */
+.design-art .mini-card.tier-face-0{
+ display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:center!important;
+ text-align:left!important;padding:8% 43% 8% 8%!important;
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+}
+.design-art .mini-card.tier-face-0>*:not(.free-side-art){
+ position:relative!important;z-index:2!important;
+ width:100%!important;max-width:100%!important;
+ text-align:left!important;align-self:flex-start!important;
+ margin-left:0!important;
+}
+.design-art .mini-card.tier-face-0 .mini-overline{margin-bottom:5%!important;letter-spacing:.13em!important}
+.design-art .mini-card.tier-face-0 .mini-monogram{margin:0 0 5%!important}
+.design-art .mini-card.tier-face-0 strong{font-size:clamp(10px,1.3vw,15px)!important;line-height:1.08!important;overflow-wrap:anywhere!important}
+.design-art .mini-card.tier-face-0 .mini-rule{margin:5% 0!important;width:55%!important}
+.design-art .mini-card.tier-face-0 .mini-date{margin-top:5%!important}
+.design-art .mini-card.tier-face-0 .free-side-art{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ z-index:1!important;pointer-events:none!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art svg{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+}
+#liveInvite .live-frame{
+ border:0!important;outline:0!important;box-shadow:none!important;
+ background:transparent!important;padding:0!important;
+}
+#liveInvite .live-frame:before,#liveInvite .live-frame:after{display:none!important;content:none!important}
+#liveInvite .live-frame .selected-card-preview{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ display:block!important;margin:0!important;padding:0!important;
+ border:0!important;background:transparent!important;box-shadow:none!important;
+ overflow:hidden!important;
+}
+#liveInvite .selected-card-preview .mini-card{
+ display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:center!important;
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ min-height:0!important;margin:0!important;padding:8% 43% 8% 8%!important;
+ border-radius:0!important;box-shadow:none!important;transform:none!important;
+ text-align:left!important;overflow:hidden!important;
+}
+#liveInvite .selected-card-preview .mini-card>*:not(.free-side-art){
+ position:relative!important;z-index:2!important;width:100%!important;max-width:100%!important;
+ text-align:left!important;align-self:flex-start!important;margin-left:0!important;
+}
+#liveInvite .selected-card-preview .mini-card .free-side-art{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ z-index:1!important;pointer-events:none!important;
+}
+#liveInvite .selected-card-preview .mini-card .free-side-art svg{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+#liveInvite .selected-card-preview .mini-card strong{font-size:clamp(16px,2.4vw,27px)!important;line-height:1.1!important;overflow-wrap:anywhere!important}
+#liveInvite .selected-card-preview .mini-card small{font-size:clamp(7px,.9vw,10px)!important}
+#liveInvite .selected-card-preview .mini-card .mini-overline{font-size:clamp(7px,1vw,11px)!important}
+#liveInvite .selected-card-preview .mini-card .mini-rule{width:55%!important}
+@media(max-width:640px){
+ .design-art .mini-card.tier-face-0{padding:8% 42% 8% 8%!important}
+ #liveInvite .selected-card-preview .mini-card{padding:8% 42% 8% 8%!important}
+}
+@media print{
+ #liveInvite .live-frame{border:0!important;box-shadow:none!important;background:transparent!important}
+ #liveInvite .live-frame:before,#liveInvite .live-frame:after{display:none!important}
+}
