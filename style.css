@@ -1143,3 +1143,34 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 @media (max-width: 760px) {
   .site-header .brand .brand-name { font-size: 30px !important; }
 }
+
+
+/* Handwritten pencil-calligraphy gold wordmark */
+.site-header .brand .brand-name,
+.footer .brand .brand-name{
+  font-family:"Allura","Segoe Script","Brush Script MT",cursive!important;
+  font-size:clamp(43px,4.2vw,55px)!important;
+  font-weight:400!important;
+  font-style:normal!important;
+  letter-spacing:.005em!important;
+  line-height:.9!important;
+  background:linear-gradient(180deg,#fff3cb 0%,#dcb66c 22%,#a87532 48%,#f8e2a8 65%,#bb873e 82%,#f5dfaa 100%)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  color:transparent!important;
+  -webkit-text-stroke:.35px rgba(130,88,37,.55)!important;
+  text-shadow:
+    .25px .2px 0 rgba(132,91,42,.35),
+    -.2px .3px 0 rgba(255,244,211,.55),
+    0 2px 5px rgba(156,111,48,.22)!important;
+}
+.site-header .brand .brand-name span,
+.footer .brand .brand-name span{
+  font-family:inherit!important;
+  font-weight:inherit!important;
+  font-style:inherit!important;
+  letter-spacing:inherit!important;
+}
+@media(max-width:760px){
+ .site-header .brand .brand-name{font-size:40px!important}
+}
