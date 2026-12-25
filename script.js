@@ -42,7 +42,7 @@ function premiumArtwork(i){
   "https://freesvg.org/img/1543863902.png",
   "https://freesvg.org/img/1518195893.png",
   "https://freesvg.org/img/1554496712.png",
-  "https://freesvg.org/download/128531",
+  "https://spaces-cdn.clipsafari.com/1nlim7ef6v589wau74i8kfmo5tpr",
   "https://freesvg.org/img/1548371442.png",
   "https://freesvg.org/img/1548371434.png"
  ];
@@ -53,7 +53,7 @@ function premiumArtwork(i){
   '<span class="premium-real-art circle">'+img(a[2],"main")+'</span>',
   '<span class="premium-real-art full">'+img(a[3],"main")+'</span>',
   '<span class="premium-real-art full">'+img(a[4],"main")+'</span>',
-  '<span class="premium-real-art cross"><img class="main" src="'+a[6]+'" onerror="this.onerror=null;this.src='https://spaces-cdn.clipsafari.com/1nlim7ef6v589wau74i8kfmo5tpr';" alt="" loading="lazy" decoding="async"><img class="accent" src="'+a[5]+'" alt="" loading="lazy" decoding="async"></span>',
+  '<span class="premium-real-art cross">'+img(a[6],"main")+'<img class="accent" src="'+a[5]+'" alt="" loading="lazy" decoding="async"></span>',
   '<span class="premium-real-art roses">'+img(a[7],"main")+'<img class="accent" src="'+a[8]+'" alt="" loading="lazy" decoding="async"></span>'
  ];
  return layouts[i%layouts.length];
