@@ -2132,3 +2132,13 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-art .mini-card.tier-face-0.variant-face-4 .free-side-art{color:#b4a58e!important;width:37%!important;right:6%!important;top:9%!important;bottom:9%!important;}
 .design-art .mini-card.tier-face-0.variant-face-5 .free-side-art{color:#9fa58f!important;width:40%!important;right:4%!important;top:8%!important;bottom:8%!important;}
 .design-art .mini-card.tier-face-0.variant-face-6 .free-side-art{color:#b1a08a!important;width:38%!important;right:6%!important;top:12%!important;bottom:12%!important;}
+
+/* v32 — refined fine-line botanical engraving for all FREE cards */
+.design-art .mini-card.tier-face-0 .free-side-art{right:4%!important;top:8%!important;bottom:8%!important;width:39%!important;opacity:.96!important;}
+.design-art .mini-card.tier-face-0 .free-side-art svg{width:100%!important;height:100%!important;display:none!important;overflow:visible!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art .botanical-0,
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art .botanical-1,
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art .botanical-2{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{color:#a89c87!important;width:38%!important;right:4%!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{color:#a4a78f!important;width:40%!important;right:3%!important;}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{color:#b09b82!important;width:39%!important;right:4%!important;}
