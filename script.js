@@ -83,60 +83,24 @@ function renderDesigns(){
  const shown=cards.filter(c=>(activeCategory==="all"||c.cat.id===activeCategory)&&(activeTier==="all"||String(c.tier)===activeTier));
  const countText={lv:`Atrasti ${shown.length} dizaini`,en:`${shown.length} designs found`,ru:`Найдено дизайнов: ${shown.length}`}[lang];
  $("#catalogCount").textContent=countText;
- $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="suite-envelope" aria-hidden="true"></span><span class="suite-insert" aria-hidden="true"></span><span class="suite-vellum" aria-hidden="true"></span><span class="suite-ribbon" aria-hidden="true"></span><span class="art-frame" aria-hidden="true"></span><span class="art-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="suite-seal" aria-hidden="true">${c.tier===3?"✦":"❧"}</span><span class="mini-card card-face tier-face-${c.tier} family-face-${c.variant} variant-face-${c.variant}"><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":c.variant===4?"IM":"❦"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?'❧':'—'}</i><span class="free-side-art" aria-hidden="true"><svg class="free-botanical botanical-0" viewBox="0 0 500 700" aria-hidden="true">
-<g fill="none" stroke="#829078" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M500 20 C435 58 420 113 390 156 C356 207 333 248 290 284"/>
-<path d="M0 680 C55 637 77 592 103 548 C126 510 155 477 197 450"/>
-<path d="M420 92 C390 75 372 58 363 31 M399 136 C367 121 348 101 340 78 M368 183 C338 171 316 153 307 129 M338 226 C308 218 286 199 277 177"/>
-<path d="M77 604 C54 588 38 566 34 541 M108 554 C80 540 63 519 59 495 M143 505 C116 494 98 474 94 451"/>
-<path d="M420 92 C445 70 461 48 466 24 M399 136 C429 119 451 99 462 74 M368 183 C397 171 421 150 434 126 M338 226 C367 219 391 202 407 180"/>
-<path d="M77 604 C81 574 94 551 117 532 M108 554 C116 526 134 506 158 490 M143 505 C155 480 176 464 201 451"/>
-<path d="M340 78 C327 59 325 40 334 22 C352 36 356 55 340 78Z M363 31 C350 13 352 -3 367 -17 C381 0 379 17 363 31Z M307 129 C289 110 286 91 297 75 C316 90 320 108 307 129Z M277 177 C258 160 253 141 263 124 C283 138 289 156 277 177Z"/>
-<path d="M462 74 C478 55 494 51 510 60 C498 79 481 84 462 74Z M434 126 C453 107 472 103 488 113 C475 132 455 138 434 126Z M407 180 C426 164 446 163 461 175 C445 192 425 194 407 180Z"/>
-<path d="M59 495 C43 477 41 459 52 444 C69 460 72 478 59 495Z M34 541 C16 524 12 505 23 489 C41 505 45 524 34 541Z M94 451 C78 432 77 414 89 399 C106 416 107 435 94 451Z"/>
-<path d="M117 532 C136 515 155 510 171 520 C155 538 136 544 117 532Z M158 490 C178 475 197 473 212 485 C194 501 175 504 158 490Z"/>
-<path d="M320 260 C301 245 297 225 307 209 C326 224 331 242 320 260Z"/>
-<path d="M320 260 C339 243 359 239 374 250 C358 267 339 271 320 260Z"/>
-<circle cx="320" cy="260" r="5" fill="#b69b79" stroke="none"/>
-</g></svg><svg class="free-botanical botanical-1" viewBox="0 0 500 700" aria-hidden="true">
-<g fill="none" stroke="#9a8979" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M500 0 C450 45 443 104 414 150 C382 199 366 251 330 292 C302 325 286 359 281 398"/>
-<path d="M0 700 C43 648 60 604 83 557 C107 510 137 473 177 443"/>
-<path d="M452 85 C420 77 398 58 390 34 M427 132 C395 126 375 109 366 84 M394 181 C365 174 344 157 336 133 M366 230 C337 224 316 207 307 184 M335 281 C306 275 286 257 279 234"/>
-<path d="M83 557 C56 547 37 526 32 501 M116 500 C88 490 69 469 65 444 M151 462 C125 451 107 430 105 406"/>
-<path d="M390 34 C391 13 403 -3 422 -9 C426 13 414 29 390 34Z M366 84 C365 62 376 46 396 41 C401 63 389 79 366 84Z M336 133 C334 111 345 94 365 90 C370 111 358 128 336 133Z M307 184 C304 162 315 146 335 142 C341 164 329 179 307 184Z"/>
-<path d="M414 150 C435 132 455 128 472 140 C454 158 434 162 414 150Z M366 230 C387 214 408 213 424 226 C406 243 385 245 366 230Z M335 281 C355 264 376 262 393 275 C376 293 355 295 335 281Z"/>
-<path d="M32 501 C16 480 18 460 32 447 C48 465 48 484 32 501Z M65 444 C48 423 50 404 65 391 C81 409 80 428 65 444Z"/>
-<path d="M83 557 C90 532 108 515 130 513 C127 538 108 555 83 557Z M116 500 C128 476 148 463 170 466 C164 491 145 505 116 500Z"/>
-<g stroke="#b18c78" stroke-width="1.8">
-<path d="M281 398 C256 379 250 356 262 336 C286 354 292 376 281 398Z"/>
-<path d="M281 398 C305 377 329 374 348 389 C328 411 304 414 281 398Z"/>
-<path d="M281 398 C278 369 289 349 311 341 C320 367 309 388 281 398Z"/>
-<path d="M281 398 C255 404 237 419 234 441 C261 444 279 427 281 398Z"/>
-<circle cx="281" cy="398" r="7" fill="#b18c78"/>
+ $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card tier-${c.tier} family-${c.variant}" data-design="${c.n}" aria-label="${c.name}, ${tierName(c.tier)}, ${tierPrices[c.tier]}"><span class="design-art art-${c.tier} family-${c.variant}"><span class="suite-envelope" aria-hidden="true"></span><span class="suite-insert" aria-hidden="true"></span><span class="suite-vellum" aria-hidden="true"></span><span class="suite-ribbon" aria-hidden="true"></span><span class="art-frame" aria-hidden="true"></span><span class="art-motif" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="suite-seal" aria-hidden="true">${c.tier===3?"✦":"❧"}</span><span class="mini-card card-face tier-face-${c.tier} family-face-${c.variant} variant-face-${c.variant}"><span class="mini-overline">${c.variant===1?"THE CELEBRATION":c.variant===3?"AN INVITATION":"WITH JOY"}</span><span class="mini-monogram">${c.variant===0?"✧":c.variant===1?"01":c.variant===2?"❧":c.variant===3?"✦":c.variant===4?"IM":"❦"}</span><small>${translations[lang].inviteLabel}</small><strong>${c.name}</strong><span class="mini-rule"></span><small>${c.cat[lang].toUpperCase()}</small><span class="mini-date">15 · 05 · 2027</span><i class="mini-bottom" aria-hidden="true">${c.variant===2?'❧':'—'}</i><span class="free-side-art" aria-hidden="true"><svg class="free-botanical botanical-0" viewBox="0 0 500 700" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="#71836f" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="2.1" d="M488 690C450 620 448 559 420 501S390 398 414 327 459 207 449 112"/>
+<path stroke-width="1.25" d="M445 596C411 584 390 557 382 523M421 501C454 479 470 447 465 411M405 440C371 423 354 393 356 360M403 346C436 326 453 296 447 264M432 235C400 214 388 184 398 155"/>
+<g stroke-width="1.1"><path d="M382 523C355 522 337 504 334 478C361 478 378 494 382 523ZM465 411C442 427 416 420 400 397C423 381 450 386 465 411ZM356 360C331 356 315 336 316 311C342 314 357 332 356 360ZM447 264C425 279 399 271 387 247C411 233 434 239 447 264ZM398 155C373 146 363 123 371 100C395 111 404 132 398 155Z"/>
+<path d="M382 523C388 496 405 481 430 480C428 506 410 522 382 523ZM465 411C465 384 480 365 505 359C508 386 493 405 465 411ZM356 360C364 334 384 321 409 324C403 350 384 363 356 360ZM447 264C451 238 470 222 495 222C491 248 472 264 447 264Z"/></g>
 </g>
-<path d="M250 424 C228 409 209 407 194 418 C211 436 232 439 250 424Z M244 431 C224 449 220 468 230 484 C250 469 255 450 244 431Z"/>
-</g></svg><svg class="free-botanical botanical-2" viewBox="0 0 500 700" aria-hidden="true">
-<g fill="none" stroke="#8b917c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M500 20 C449 48 429 91 402 137 C376 180 345 213 306 245 C269 275 244 307 230 347"/>
-<path d="M0 690 C55 658 89 618 112 575 C136 531 165 496 205 467"/>
-<path d="M438 87 C408 71 392 52 389 27 M405 135 C375 123 357 104 353 80 M367 184 C339 174 320 155 315 132 M326 225 C300 218 281 200 275 177"/>
-<path d="M112 575 C84 562 65 543 60 519 M151 514 C125 504 108 484 104 460 M190 478 C166 465 150 446 149 423"/>
-<path d="M389 27 C398 8 414 -3 434 0 C432 22 416 34 389 27Z M353 80 C359 58 374 45 395 48 C392 70 377 83 353 80Z M315 132 C320 111 335 98 356 102 C354 124 339 137 315 132Z M275 177 C279 156 294 143 315 148 C314 170 299 182 275 177Z"/>
-<path d="M402 137 C425 123 446 124 461 139 C441 154 420 154 402 137Z M367 184 C389 171 410 173 425 188 C405 202 384 201 367 184Z M326 225 C347 212 368 215 382 231 C362 244 341 242 326 225Z"/>
-<path d="M60 519 C44 499 46 479 61 466 C76 485 75 504 60 519Z M104 460 C88 440 91 420 106 408 C121 427 119 446 104 460Z"/>
-<path d="M112 575 C122 551 141 538 163 541 C156 565 138 578 112 575Z M151 514 C165 491 185 481 206 487 C198 511 179 523 151 514Z"/>
-<g stroke="#b59a79" stroke-width="1.7">
-<path d="M230 347 C211 329 207 307 220 291 C238 309 241 329 230 347Z"/>
-<path d="M230 347 C251 329 273 327 289 341 C270 359 249 360 230 347Z"/>
-<path d="M230 347 C230 322 242 304 262 300 C268 323 256 340 230 347Z"/>
-<path d="M230 347 C208 352 193 367 192 387 C215 391 230 375 230 347Z"/>
-<circle cx="230" cy="347" r="6" fill="#b59a79"/>
-<path d="M178 486 C161 470 157 451 169 436 C186 452 190 470 178 486Z"/>
-<path d="M178 486 C197 469 217 467 233 480 C216 498 196 500 178 486Z"/>
-<circle cx="178" cy="486" r="5" fill="#b59a79"/>
-</g>
-</g></svg></span></span></span></span></span></span><span class="art-caption">${c.tier===0?"ESSENTIAL":c.tier===1?"SIGNATURE":c.tier===2?"LUXURY SUITE":"MAISON EXCLUSIVE"}</span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierName(c.tier)} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
+<g fill="none" stroke="#b88f83" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(414 327)"><path d="M0-26C-8-35-23-32-25-18C-27-7-13 0 0 7C13 0 27-8 25-19C22-33 8-35 0-26Z"/><path d="M0-17C-8-23-15-17-12-9C-10-4-4-1 0 2C7-3 13-9 10-15C8-20 3-21 0-17Z"/><circle r="2.5" fill="#b99b6d" stroke="none"/></g>
+<g transform="translate(449 112) scale(.72)"><path d="M0-26C-8-35-23-32-25-18C-27-7-13 0 0 7C13 0 27-8 25-19C22-33 8-35 0-26Z"/><path d="M0-17C-8-23-15-17-12-9C-10-4-4-1 0 2C7-3 13-9 10-15C8-20 3-21 0-17Z"/><circle r="2.5" fill="#b99b6d" stroke="none"/></g>
+<g transform="translate(420 501) scale(.58)"><path d="M0-26C-8-35-23-32-25-18C-27-7-13 0 0 7C13 0 27-8 25-19C22-33 8-35 0-26Z"/><circle r="3" fill="#b99b6d" stroke="none"/></g>
+</g></svg><svg class="free-botanical botanical-1" viewBox="0 0 500 700" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="#87917b" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2" d="M485 700C453 631 433 566 442 499S469 378 438 310 409 181 450 85"/><path stroke-width="1.15" d="M442 499C407 481 389 451 390 418M445 459C472 440 483 412 477 382M438 310C403 292 386 263 390 231M425 263C456 244 469 215 461 186M431 162C402 142 395 112 407 86"/>
+<path stroke-width="1.1" d="M390 418C364 412 350 391 354 367C379 371 393 389 390 418ZM477 382C454 399 429 393 414 370C437 354 462 359 477 382ZM390 231C365 223 353 201 360 178C384 185 396 205 390 231ZM461 186C440 204 415 199 401 177C424 160 448 163 461 186ZM407 86C384 76 375 54 386 34C407 47 415 67 407 86Z"/></g>
+<g fill="none" stroke="#b28d83" stroke-width="1.25" stroke-linecap="round"><g transform="translate(450 85)"><path d="M0-24C-13-40-31-27-25-11C-22-3-10 5 0 11C10 5 22-3 25-11C31-27 13-40 0-24Z"/><path d="M0-13C-8-22-18-13-12-4L0 5L12-4C18-13 8-22 0-13Z"/><circle cy="-3" r="2.7" fill="#b99b6d" stroke="none"/></g><g transform="translate(438 310) scale(.7)"><path d="M0-24C-13-40-31-27-25-11C-22-3-10 5 0 11C10 5 22-3 25-11C31-27 13-40 0-24Z"/><path d="M0-13C-8-22-18-13-12-4L0 5L12-4C18-13 8-22 0-13Z"/><circle cy="-3" r="2.7" fill="#b99b6d" stroke="none"/></g><g transform="translate(442 499) scale(.52)"><path d="M0-24C-13-40-31-27-25-11C-22-3-10 5 0 11C10 5 22-3 25-11C31-27 13-40 0-24Z"/><circle cy="-3" r="3" fill="#b99b6d" stroke="none"/></g></g></svg><svg class="free-botanical botanical-2" viewBox="0 0 500 700" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="#7f8e78" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2" d="M492 690C458 622 459 557 430 495S405 381 443 313 470 194 445 92"/><path stroke-width="1.15" d="M430 495C396 478 379 450 382 418M438 467C468 449 481 420 474 391M416 390C382 376 365 349 370 318M443 313C412 296 397 270 404 241M456 239C482 218 489 188 476 162M445 92C418 75 408 48 421 24"/>
+<path stroke-width="1.05" d="M382 418C357 411 344 390 350 367C374 374 387 393 382 418ZM474 391C452 408 427 402 413 379C437 364 461 368 474 391ZM370 318C345 309 335 287 344 265C368 275 379 295 370 318ZM404 241C379 232 368 209 378 187C401 198 411 220 404 241ZM476 162C454 178 431 171 419 149C442 136 464 140 476 162Z"/></g>
+<g fill="none" stroke="#a98b78" stroke-width="1.15" stroke-linecap="round"><g transform="translate(445 92)"><path d="M0-20C-5-32-19-34-25-23C-32-11-18 0 0 10C18 0 32-11 25-23C19-34 5-32 0-20Z"/><path d="M0-10C-7-18-15-12-10-4L0 4L10-4C15-12 7-18 0-10Z"/><circle r="2.5" fill="#b99b6d" stroke="none"/></g><g transform="translate(443 313) scale(.72)"><path d="M0-20C-5-32-19-34-25-23C-32-11-18 0 0 10C18 0 32-11 25-23C19-34 5-32 0-20Z"/><circle r="3" fill="#b99b6d" stroke="none"/></g><g transform="translate(430 495) scale(.55)"><path d="M0-20C-5-32-19-34-25-23C-32-11-18 0 0 10C18 0 32-11 25-23C19-34 5-32 0-20Z"/><circle r="3" fill="#b99b6d" stroke="none"/></g></g></svg></span></span></span></span></span></span><span class="art-caption">${c.tier===0?"ESSENTIAL":c.tier===1?"SIGNATURE":c.tier===2?"LUXURY SUITE":"MAISON EXCLUSIVE"}</span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(3,"0")}</span></h3><span>${tierName(c.tier)} ${tierPrices[c.tier]}</span></span></button>`).join("")||`<p>${lang==="lv"?"Šajā izvēlē dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this selection yet."}</p>`;
  document.querySelectorAll(".design-card").forEach(card=>card.addEventListener("click",()=>{
   const selected=cards.find(item=>item.n===Number(card.dataset.design));
   if(!selected)return;
