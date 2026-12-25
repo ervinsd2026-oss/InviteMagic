@@ -89,10 +89,16 @@ function renderDesigns(){
   if(!selected)return;
   const title=selected.name+" — "+selected.cat[lang];
   $("#editName").value=title;$("#previewName").textContent=title;
+  const preview=$("#liveInvite");
+  preview.className="live-invite selected-tier-"+selected.tier+" selected-variant-"+selected.variant;
+  preview.dataset.category=selected.cat.id;
+  const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
+  const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e"];
+  preview.style.setProperty("--accent",selected.tier===0?variantAccents[selected.variant]:accents[selected.tier]);
   const messages={
-   lv:selected.tier===0?"Izvēlēts bezmaksas dizaina paraugs. Vari rediģēt tekstu un saglabāt PDF.":"Izvēlēts "+tierName(selected.tier)+" dizaina paraugs. Maksājumi un maksas lejupielāde vēl nav pieslēgti.",
-   en:selected.tier===0?"Free design sample selected. Edit the text and save as PDF.":tierName(selected.tier)+" sample selected. Checkout and paid downloads are not enabled yet.",
-   ru:selected.tier===0?"Выбран образец бесплатного дизайна. Измените текст и сохраните PDF.":"Выбран образец "+tierName(selected.tier)+". Оплата и платное скачивание пока не подключены."
+   lv:selected.tier===0?"Izvēlēts bezmaksas dizains. Priekšskatījumā redzams tā noformējums — vari mainīt tekstu, datumu, vietu un krāsu.":"Izvēlēts "+tierName(selected.tier)+" dizaina paraugs. Vari apskatīt un personalizēt noformējumu; maksājumi vēl nav pieslēgti.",
+   en:selected.tier===0?"Free design selected. Its style is shown in the preview — edit the text, date, place and colour.":tierName(selected.tier)+" design sample selected. You can preview and personalize it; payments are not connected yet.",
+   ru:selected.tier===0?"Выбран бесплатный дизайн. Его оформление показано в предварительном просмотре — измените текст, дату, место и цвет.":"Выбран образец дизайна "+tierName(selected.tier)+". Можно просмотреть и персонализировать его; оплата пока не подключена."
   };
   $("#editorStatus").textContent=messages[lang];
   $("#create").scrollIntoView({behavior:"smooth",block:"start"});
