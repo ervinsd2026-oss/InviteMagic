@@ -1320,3 +1320,20 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite.family-4 .live-ornament{color:#e4c78e!important}
 @media(max-width:700px){.design-art{height:255px!important}.mini-card{width:72%!important}}
 @media(max-width:420px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.design-art{height:225px!important;padding:12px!important}.mini-card{width:78%!important;height:83%!important;padding:13px 9px!important}.mini-card strong{font-size:16px!important}.design-meta{display:block!important}.design-meta h3{margin-bottom:5px!important}}
+
+
+/* Exclusive finish keeps each art direction distinct */
+.design-card.tier-3 .design-art.family-0{background:linear-gradient(145deg,#8b7559,#29221d)!important}
+.design-card.tier-3 .design-art.family-0 .mini-card{background:linear-gradient(145deg,#fff5df,#e7d2a8)!important}
+.design-card.tier-3 .design-art.family-1{background:linear-gradient(120deg,#172b38 0 34%,#b49a73 34% 100%)!important}
+.design-card.tier-3 .design-art.family-1 .mini-card{background:#f7f0e2!important;color:#6b563d!important}
+.design-card.tier-3 .design-art.family-2{background:linear-gradient(145deg,#24382d,#9aa58b)!important}
+.design-card.tier-3 .design-art.family-2:before{opacity:.42!important}
+.design-card.tier-3 .design-art.family-2 .mini-card{background:rgba(248,246,232,.94)!important;color:#53684e!important}
+.design-card.tier-3 .design-art.family-3{background:linear-gradient(145deg,#262523,#b6a58f)!important}
+.design-card.tier-3 .design-art.family-3 .mini-card{background:#f5f0e7!important;color:#4e4941!important}
+.design-card.tier-3 .design-art.family-4{background:radial-gradient(ellipse at 50% 40%,#8d6a43,#181310 78%)!important}
+.design-card.tier-3 .design-art.family-4 .mini-card{background:linear-gradient(145deg,#3b302b,#201a18)!important;color:#f1dfbd!important}
+.design-card.tier-3 .design-art.family-4 .mini-card strong,
+.design-card.tier-3 .design-art.family-4 .mini-monogram,
+.design-card.tier-3 .design-art.family-4 .mini-bottom{color:#e4c78e!important}
