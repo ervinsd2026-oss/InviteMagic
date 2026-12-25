@@ -126,3 +126,81 @@ body{background:#fffdfa;letter-spacing:.005em;-webkit-font-smoothing:antialiased
 .variant-3 .mini-card{background:#f8f2e9}
 .variant-4 .mini-card{background:#fffdf9}
 @media(max-width:520px){.tier-filters{gap:7px}.tier-filters .chip{font-size:10px;padding:8px 11px}}
+
+
+/* InviteMagic — unified luxury boutique direction */
+:root{--cream:#eee3d2;--paper:#fbf5eb;--ink:#211914;--muted:#a99a88;--gold:#c49a55;--line:#5b4632;--blush:#d8b8a4;--night:#100c0a;--night2:#1b120e}
+html{background:var(--night)}
+body{background:var(--night);color:#f5eadb;font-family:"DM Sans",sans-serif}
+.announcement{background:#0b0807;color:#d9b979;border-bottom:1px solid #6f512d;letter-spacing:.24em;padding:11px 16px}
+.site-header{background:rgba(15,10,8,.97);border-bottom:1px solid #5b4328;color:#f4e6d1;height:88px;backdrop-filter:blur(14px)}
+.brand{font-family:"Cormorant Garamond","Playfair Display",serif;font-size:31px;color:#f6e8d2;letter-spacing:.01em}
+.brand span:last-child,.brand-mark{color:#d7ad68}
+.main-nav{color:#e6d6c1;letter-spacing:.08em;text-transform:uppercase;font-size:11px}
+.main-nav a:hover,.text-link:hover{color:#e4bd78}
+.header-actions select{background:#17100c;border-color:#785a34;color:#f4e6d1}
+.button{background:linear-gradient(135deg,#f3d9a2,#b7833e 55%,#e9c987);border:1px solid #e8c887;color:#24170d;border-radius:999px;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:15px;letter-spacing:.035em;text-transform:none;padding:14px 27px;box-shadow:0 7px 24px #0005}
+.button:hover{background:linear-gradient(135deg,#ffe8b6,#c18d48);color:#1b1009;transform:translateY(-1px)}
+.button-small{padding:11px 20px;font-size:14px}
+.hero{min-height:620px;background:radial-gradient(ellipse at 75% 35%,#5a3822 0,#24160f 38%,#100b09 78%);color:#f7ecdc;padding:76px 9vw 66px;position:relative}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#09070699,transparent 70%);opacity:.55}
+.hero-copy,.hero-art{position:relative;z-index:1}
+.eyebrow{color:#d9b36f;letter-spacing:.27em}
+.hero h1,.section h2,.create-intro h2{font-family:"Cormorant Garamond","Playfair Display",serif;font-weight:500;letter-spacing:-.025em}
+.hero h1{font-size:clamp(58px,7vw,91px);line-height:.96;color:#f7ecdc}
+.hero h1 em,.section h2 em,.create-intro h2 em{color:#d8ad69}
+.hero-text{color:#d4c2ae;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.55;max-width:470px}
+.text-link{color:#f1d7a7;border-color:#b58a4d;font-size:14px}
+.hero-note{color:#cbb99f}.hero-note span:first-child{color:#e3ba70}
+.hero-art{background:radial-gradient(ellipse,#c18b4d2b,transparent 66%);border-radius:50%}
+.invitation-card{background:linear-gradient(145deg,#fff8eb,#e9d4b8);box-shadow:0 30px 90px #0009;border:1px solid #c69a5a;transform:rotate(4deg);width:300px;height:395px}
+.card-frame{border-color:#b78a4e;color:#76502a}
+.card-sparkle,.card-bottom{color:#b38440}
+.invite-script{font-family:"Cormorant Garamond",serif;font-size:38px;color:#4b3020}
+.invite-name{color:#3a2619}
+.flower{color:#e1c49b;text-shadow:0 8px 30px #d29d55}
+.hero-stamp{color:#e6c58d;border-color:#c49a55;background:#17100a99}
+.trust-strip{background:#17100c;color:#e3cda9;border-block:1px solid #5a4025;padding:25px 15px;letter-spacing:.08em}
+.section{background:linear-gradient(180deg,#f6ecde,#e9d8c2);color:#2c1e15}
+.section-heading>p{color:#796653}
+.section h2,.create-intro h2{color:#2b1d14}
+.chip{background:#f9f1e5;border-color:#c9ad87;color:#65482c}
+.chip.active,.chip:hover{background:#26180f;color:#f4d69e;border-color:#b88a49}
+.catalog-count,.catalog-footnote{color:#806c56}
+.design-card{background:#fff8ed;border:1px solid #c6a575;box-shadow:0 8px 24px #4c2c1715;transition:transform .25s,box-shadow .25s}
+.design-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #4c2c1728}
+.design-art{background:radial-gradient(circle at 50% 35%,#f8e6c9,#c8a47a)}
+.design-art:before{border-color:#b68a50}
+.mini-card{background:#fff9ef;color:#8a6336;border:1px solid #d5b47c}
+.design-meta h3{color:#2d1e14;font-family:"Cormorant Garamond",serif;font-size:20px}
+.design-meta span{color:#98703e}
+.create-section{background:radial-gradient(ellipse at top,#352318,#120d0a 70%);color:#f4e6d1}
+.create-intro h2{color:#f5e8d5}
+.create-intro>p:last-child{color:#d1bda3}
+.editor{background:#f8efe2;border:1px solid #a87c43;box-shadow:0 22px 65px #0006}
+.editor-controls label{color:#674c32}
+.editor-controls input,.editor-controls textarea,.editor-controls select{background:#fffaf2;border-color:#d5c09f;color:#2d2118}
+.editor-controls small{color:#88745e}
+.editor-status{color:#735536}
+.preview-wrap{background:#e8d5bb}
+.preview-label{color:#76552f}
+.live-invite{background:#fff8ed;box-shadow:0 15px 40px #3a211b33}
+.steps{color:#2c1e15}
+.step{border-color:#c7ac87}
+.step>span{color:#a97b3d}
+.step p{color:#796653}
+.pricing-section{background:linear-gradient(180deg,#f2e5d2,#e4cfb4);color:#2b1d14}
+.price-card{background:linear-gradient(150deg,#fff9ef,#ead8bf);border:1px solid #c7a36f;box-shadow:0 10px 28px #5b381a16}
+.price-card.featured{border:2px solid #a87936;box-shadow:0 14px 38px #68421c25}
+.price-card .tier{color:#8e642f}
+.price{font-family:"Cormorant Garamond",serif;color:#24170e;font-size:42px}
+.price-card>p:not(.tier),.price-card li{color:#6e5942}
+.price-card li:before{color:#a87936}
+.price-link{color:#815b2d;border-color:#b58a4e}
+.popular{background:#9c6a2d;color:#fff4df}
+.payment-note{color:#7b674f}
+.footer{background:linear-gradient(110deg,#090706,#25170f 65%,#0d0907);border-top:1px solid #9a6e35;color:#f4e5cf}
+.footer .brand span:last-child,.footer .brand-mark{color:#d7ad68}
+.footer p,.footer small{color:#d5c0a0}
+@media(max-width:700px){.main-nav{gap:13px;font-size:9px}.site-header{padding:0 4vw}.hero{background:radial-gradient(ellipse at 50% 35%,#593821,#120c09 75%)}.hero h1{font-size:56px}.hero-text{font-size:19px}.hero-art{margin-top:15px}.trust-strip{background:#17100c}.section{background:#f0e2cf}}
+@media print{body{background:white;color:black}.site-header,.announcement,.footer,.hero,.trust-strip,.section:not(#create),.create-intro,.editor-controls{display:none!important}.create-section{background:white;padding:0}.editor{display:block;box-shadow:none;padding:0}.preview-wrap{background:white;padding:0}.live-invite{box-shadow:none}}
