@@ -127,28 +127,25 @@ function renderDesigns(){
   const selected=cards.find(item=>item.n===Number(card.dataset.design));
   if(!selected)return;
   const title=selected.name+" — "+selected.cat[lang];
-  $("#editName").value=title;$("#previewName").textContent=title;
+  $("#editName").value=title;
   const preview=$("#liveInvite");
   preview.className="live-invite selected-tier-"+selected.tier+" selected-variant-"+selected.variant+" family-"+selected.variant;
   preview.dataset.category=selected.cat.id;
-  const photoSet=[
-   "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=92",
-   "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=92",
-   "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1400&q=92",
-   "https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=1400&q=92",
-   "https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1400&q=92",
-   "https://images.unsplash.com/photo-1507504031003-b417219a0aced?auto=format&fit=crop&w=1400&q=92"
-  ];
-  
-  const livePhoto=$("#livePhoto");if(livePhoto){livePhoto.src=photoSet[selected.variant%photoSet.length];livePhoto.style.opacity="0";}
+  const frame=preview.querySelector(".live-frame");
+  const old=frame.querySelector(".selected-card-preview");if(old)old.remove();
+  const sourceFace=card.querySelector(".mini-card");if(!sourceFace)return;
+  const exactFace=sourceFace.cloneNode(true);
+  exactFace.classList.add("selected-card-preview");
+  exactFace.setAttribute("aria-label",selected.name+" — "+selected.cat[lang]);
+  exactFace.querySelector("strong").textContent=title;
+  const miniDate=exactFace.querySelector(".mini-date");if(miniDate)miniDate.textContent=$("#editDate").value;
+  const miniSmall=exactFace.querySelectorAll("small");if(miniSmall.length>1)miniSmall[1].textContent=$("#editPlace").value.toUpperCase();
+  const overline=exactFace.querySelector(".mini-overline");if(overline)overline.textContent=$("#editMessage").value||translations[lang].inviteLabel;
+  frame.appendChild(exactFace);
   const accents=["#a77c63","#a77c63","#9c754b","#b18b52"];
-  const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e","#bda77d"];
+  const variantAccents=["#a77c63","#9b7862","#9b6e72","#718477","#77708e","#bda77d","#a77c63"];
   preview.style.setProperty("--accent",selected.tier===0?variantAccents[selected.variant]:accents[selected.tier]);
-  const messages={
-   lv:selected.tier===0?"Izvēlēts bezmaksas dizains. Priekšskatījumā redzams tā noformējums — vari mainīt tekstu, datumu, vietu un krāsu.":"Izvēlēts "+tierName(selected.tier)+" dizaina paraugs. Vari apskatīt un personalizēt noformējumu; maksājumi vēl nav pieslēgti.",
-   en:selected.tier===0?"Free design selected. Its style is shown in the preview — edit the text, date, place and colour.":tierName(selected.tier)+" design sample selected. You can preview and personalize it; payments are not connected yet.",
-   ru:selected.tier===0?"Выбран бесплатный дизайн. Его оформление показано в предварительном просмотре — измените текст, дату, место и цвет.":"Выбран образец дизайна "+tierName(selected.tier)+". Можно просмотреть и персонализировать его; оплата пока не подключена."
-  };
+  const messages={lv:"Izvēlētais dizains ir ielādēts priekšskatījumā. Vari mainīt tekstu, datumu un vietu.",en:"Your selected design is loaded in the preview. You can edit the wording, date and location.",ru:"Выбранный дизайн загружен в предпросмотр. Можно изменить текст, дату и место."};
   $("#editorStatus").textContent=messages[lang];
   $("#create").scrollIntoView({behavior:"smooth",block:"start"});
  }));
@@ -163,7 +160,14 @@ function setLanguage(next){
 }
 $("#language").addEventListener("change",e=>setLanguage(e.target.value));
 const pairs=[["editName","previewName"],["editDate","previewDate"],["editPlace","previewPlace"],["editMessage","previewMessage"]];
-pairs.forEach(([input,preview])=>$("#"+input).addEventListener("input",e=>$("#"+preview).textContent=e.target.value));
+pairs.forEach(([input,preview])=>$("#"+input).addEventListener("input",e=>{
+ $("#"+preview).textContent=e.target.value;
+ const face=$("#liveInvite .selected-card-preview");if(!face)return;
+ if(input==="editName"){const el=face.querySelector("strong");if(el)el.textContent=e.target.value;}
+ if(input==="editDate"){const el=face.querySelector(".mini-date");if(el)el.textContent=e.target.value;}
+ if(input==="editPlace"){const els=face.querySelectorAll("small");if(els.length>1)els[1].textContent=e.target.value.toUpperCase();}
+ if(input==="editMessage"){const el=face.querySelector(".mini-overline");if(el)el.textContent=e.target.value||translations[lang].inviteLabel;}
+}));
 $("#editColor").addEventListener("change",e=>$("#liveInvite").style.setProperty("--accent",e.target.value));
 $("#printButton").addEventListener("click",()=>window.print());
 setLanguage("lv");
