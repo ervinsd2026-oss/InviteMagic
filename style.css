@@ -2010,3 +2010,107 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite.selected-tier-0.selected-variant-1 .live-frame{align-items:flex-start!important;text-align:left!important;padding-left:16%!important;background:linear-gradient(90deg,#e9e3d9 0 10%,#fffefa 10%)!important;}
 #liveInvite.selected-tier-0.selected-variant-2 .live-frame{background:linear-gradient(145deg,#fffefa,#f5f1e9)!important;outline:1px solid #d8d0c4!important;outline-offset:-10px!important;}
 #liveInvite.selected-tier-0 .live-frame h3{font-family:"Cormorant Garamond",serif!important;letter-spacing:.02em!important;}
+
+
+/* v30 — FREE invitation cards: editorial text on the left, botanical line art on the right */
+.design-art .mini-card.tier-face-0{
+ position:relative!important;display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:center!important;text-align:left!important;
+ width:78%!important;height:88%!important;padding:13px 10px 13px 15px!important;
+ overflow:hidden!important;background:#fffefa!important;color:#514b43!important;
+ border:1px solid #d9d2c7!important;border-radius:1px!important;
+ box-shadow:0 10px 22px rgba(38,31,23,.15)!important;
+}
+.design-art .mini-card.tier-face-0:before{
+ content:""!important;position:absolute!important;inset:8px!important;
+ border:1px solid #e4ded4!important;background:transparent!important;
+ z-index:0!important;pointer-events:none!important;
+}
+.design-art .mini-card.tier-face-0:after{
+ content:""!important;position:absolute!important;inset:0!important;
+ border:0!important;background:none!important;pointer-events:none!important;z-index:1!important;
+}
+.design-art .mini-card.tier-face-0>*:not(.free-side-art){
+ position:relative!important;z-index:2!important;max-width:64%!important;
+ text-align:left!important;align-self:flex-start!important;
+}
+.design-art .mini-card.tier-face-0 .mini-overline{
+ font-family:"DM Sans",sans-serif!important;font-size:5px!important;
+ letter-spacing:.16em!important;color:#938779!important;margin-bottom:8px!important;
+}
+.design-art .mini-card.tier-face-0 .mini-monogram{
+ font-family:"Cormorant Garamond",serif!important;font-size:15px!important;
+ line-height:1!important;color:#9a8b78!important;margin:0 0 7px!important;
+}
+.design-art .mini-card.tier-face-0 small{
+ font-size:5px!important;letter-spacing:.13em!important;color:#8b8175!important;
+ line-height:1.5!important;margin:3px 0!important;
+}
+.design-art .mini-card.tier-face-0 strong{
+ font-family:"Cormorant Garamond",serif!important;font-weight:500!important;
+ font-size:clamp(11px,1.25vw,16px)!important;line-height:1.05!important;
+ letter-spacing:.01em!important;color:#514b43!important;margin:6px 0!important;
+ overflow-wrap:anywhere!important;
+}
+.design-art .mini-card.tier-face-0 .mini-rule{
+ display:block!important;width:25px!important;height:1px!important;
+ background:#b9aa96!important;margin:5px 0!important;
+}
+.design-art .mini-card.tier-face-0 .mini-date{
+ font-family:"DM Sans",sans-serif!important;font-size:5px!important;
+ letter-spacing:.12em!important;color:#8c8276!important;margin-top:6px!important;
+}
+.design-art .mini-card.tier-face-0 .mini-bottom{
+ font-style:normal!important;font-size:8px!important;color:#a89a87!important;
+ margin-top:5px!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art{
+ position:absolute!important;z-index:2!important;right:5%!important;top:11%!important;
+ bottom:11%!important;width:38%!important;max-width:none!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ color:#a0a18d!important;pointer-events:none!important;
+}
+.design-art .mini-card.tier-face-0 .free-side-art svg{
+ display:none;width:100%;height:100%;overflow:visible;
+}
+.design-art .mini-card.tier-face-0.variant-face-0 .botanical-0,
+.design-art .mini-card.tier-face-0.variant-face-1 .botanical-1,
+.design-art .mini-card.tier-face-0.variant-face-2 .botanical-2{display:block!important;}
+.design-art .mini-card.tier-face-0.variant-face-0 .free-side-art{color:#aaa18f!important;width:35%!important;right:7%!important;}
+.design-art .mini-card.tier-face-0.variant-face-1 .free-side-art{color:#a2a58f!important;width:39%!important;right:5%!important;top:7%!important;bottom:7%!important;}
+.design-art .mini-card.tier-face-0.variant-face-2 .free-side-art{color:#b1a28e!important;width:42%!important;right:3%!important;top:13%!important;bottom:8%!important;}
+/* Keep the selected FREE design consistent in the large editor and in the PDF */
+#liveInvite.selected-tier-0 .live-frame{
+ position:relative!important;display:flex!important;flex-direction:column!important;
+ align-items:flex-start!important;justify-content:center!important;text-align:left!important;
+ padding:12% 9% 12% 11%!important;overflow:hidden!important;
+ background:#fffefa!important;color:#514b43!important;border:1px solid #d9d2c7!important;
+}
+#liveInvite.selected-tier-0 .live-frame>*:not(.live-photo):not(.live-botanical){
+ position:relative!important;z-index:2!important;max-width:62%!important;
+ text-align:left!important;align-self:flex-start!important;
+}
+#liveInvite.selected-tier-0 .live-frame .live-botanical{
+ position:absolute!important;z-index:1!important;right:5%!important;top:13%!important;
+ bottom:13%!important;width:34%!important;max-width:none!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ color:#a3a08d!important;pointer-events:none!important;
+}
+#liveInvite.selected-tier-0 .live-botanical svg{width:100%;height:100%;overflow:visible;}
+#liveInvite.selected-tier-0 .live-frame .live-ornament{font-family:"Cormorant Garamond",serif!important;font-size:18px!important;color:#988875!important;}
+#liveInvite.selected-tier-0 .live-frame .live-kicker{font-size:8px!important;letter-spacing:.18em!important;}
+#liveInvite.selected-tier-0 .live-frame h3{font-family:"Cormorant Garamond",serif!important;font-size:clamp(23px,3vw,34px)!important;line-height:1.08!important;letter-spacing:.01em!important;color:#514b43!important;}
+#liveInvite.selected-tier-0 .live-frame .live-message{font-size:13px!important;line-height:1.45!important;color:#6d6256!important;}
+#liveInvite.selected-tier-0 .live-frame .live-divider{width:32px!important;margin:12px 0!important;background:#b9aa96!important;}
+#liveInvite.selected-tier-0 .live-frame p:not(.live-kicker):not(.live-message){font-size:9px!important;letter-spacing:.08em!important;color:#756b60!important;}
+#liveInvite.selected-tier-0.selected-variant-1 .live-botanical{color:#9fa58d!important;transform:scale(.94);transform-origin:center;}
+#liveInvite.selected-tier-0.selected-variant-2 .live-botanical{color:#b0a18d!important;transform:scale(1.05);transform-origin:center;}
+@media(max-width:520px){
+ .design-art .mini-card.tier-face-0{width:84%!important;padding-left:12px!important;}
+ .design-art .mini-card.tier-face-0>*:not(.free-side-art){max-width:66%!important;}
+ .design-art .mini-card.tier-face-0 strong{font-size:11px!important;}
+}
+@media print{
+ #create #liveInvite.selected-tier-0 .live-frame{background:#fffefa!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;}
+ #create #liveInvite.selected-tier-0 .live-botanical{display:flex!important;visibility:visible!important;}
+}
