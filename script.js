@@ -37,7 +37,22 @@ function renderDesigns(){
  let n=0;
  tierCounts.forEach((count,tier)=>{for(let i=0;i<count;i++){const cat=catList[n%catList.length];const name=designNames[lang][n%6];cards.push({n:n+1,tier,cat,name});n++;}});
  const shown=activeCategory==="all"?cards:cards.filter(c=>c.cat.id===activeCategory);
- $("#designGrid").innerHTML=shown.map(c=>`<article class="design-card"><div class="design-art"><div class="mini-card"><small>YOU ARE INVITED</small><strong>${c.name}</strong><small>${c.cat[lang].toUpperCase()}</small><small style="margin-top:12px">✧</small></div></div><div class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(2,"0")}</span></h3><span>${tierNames[c.tier]} ${["€0.00","€4.99","€6.99","€9.99"][c.tier]}</span></div></article>`).join("") || `<p>No designs yet.</p>`;
+ $("#designGrid").innerHTML=shown.map(c=>`<button type="button" class="design-card" data-design="${c.n}" aria-label="${c.name}, ${tierNames[c.tier]}, ${["€0.00","€4.99","€6.99","€9.99"][c.tier]}"><span class="design-art"><span class="mini-card"><small>YOU ARE INVITED</small><strong>${c.name}</strong><small>${c.cat[lang].toUpperCase()}</small><small style="margin-top:12px">✧</small></span></span><span class="design-meta"><h3>${c.name} <span>#${String(c.n).padStart(2,"0")}</span></h3><span>${tierNames[c.tier]} ${["€0.00","€4.99","€6.99","€9.99"][c.tier]}</span></span></button>`).join("") || `<p>${lang==="lv"?"Šajā kategorijā dizainu vēl nav.":lang==="ru"?"В этой категории пока нет дизайнов.":"No designs in this category yet."}</p>`;
+ document.querySelectorAll(".design-card").forEach(card=>card.addEventListener("click",()=>{
+  const selected=cards.find(item=>item.n===Number(card.dataset.design));
+  if(!selected)return;
+  const title=selected.name+" — "+selected.cat[lang];
+  $("#editName").value=title;
+  $("#previewName").textContent=title;
+  const status=$("#editorStatus");
+  const messages={
+   lv:selected.tier===0?"Izvēlēts bezmaksas dizaina paraugs. Vari rediģēt tekstu un saglabāt PDF. Maksas dizains izvēlēts priekšskatījumam; apmaksa vēl nav pieslēgta.":"Izvēlēts "+tierNames[selected.tier]+" dizaina paraugs. Vari apskatīt un rediģēt tekstu; tiešsaistes apmaksa un maksas lejupielāde vēl nav pieslēgta.",
+   en:selected.tier===0?"Free design sample selected. Edit the text and save as PDF. Paid designs are preview samples; checkout is not connected yet.":" "+tierNames[selected.tier]+" design sample selected. You can preview and edit the text; online checkout and paid downloads are not enabled yet.",
+   ru:selected.tier===0?"Выбран образец бесплатного дизайна. Измените текст и сохраните PDF. Платные дизайны пока доступны только для просмотра.":"Выбран образец дизайна "+tierNames[selected.tier]+". Можно просмотреть и изменить текст; онлайн-оплата и платное скачивание пока не подключены."
+  };
+  status.textContent=messages[lang];
+  $("#create").scrollIntoView({behavior:"smooth",block:"start"});
+ }));
 }
 function setLanguage(next){lang=next;document.documentElement.lang=next;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next][key])el.innerHTML=translations[next][key]});renderCategories();renderDesigns();}
 $("#language").addEventListener("change",e=>setLanguage(e.target.value));
