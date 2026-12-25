@@ -1519,3 +1519,95 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-card.tier-3 .mini-card{outline:2px double #c7a66e!important;outline-offset:7px!important}
 .design-card.tier-3 .art-motif{opacity:1;filter:drop-shadow(0 2px 5px rgba(0,0,0,.4))}
 @media(max-width:700px){.design-art .art-motif{transform:scale(.72)}}
+
+
+/* CARD FACE REDESIGN v23 — artwork lives ON the invitation itself */
+.design-art .mini-card.card-face{
+  isolation:isolate!important;position:relative!important;overflow:hidden!important;
+  display:flex!important;flex-direction:column!important;justify-content:center!important;
+  align-items:center!important;text-align:center!important;gap:clamp(3px,.55vw,8px)!important;
+  padding:clamp(12px,2.2vw,24px)!important;border-radius:2px!important;
+  background-color:#f8f2e7!important;
+  background-image:linear-gradient(180deg,rgba(255,252,245,.87),rgba(255,250,239,.94))!important;
+  color:#55432e!important;
+}
+.design-art .mini-card.card-face:after{
+  content:"";position:absolute;inset:0;z-index:0!important;pointer-events:none;
+  background-position:center;background-size:cover;opacity:.34;mix-blend-mode:multiply;
+  mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.62) 35%,transparent 78%);
+}
+.design-art .mini-card.card-face>*{position:relative;z-index:2}
+.design-art .mini-card.card-face:before{
+  content:"";position:absolute;z-index:1;inset:8px!important;pointer-events:none;
+  border:1px solid rgba(164,126,69,.65)!important;opacity:1!important;
+}
+.design-art .mini-card.card-face .mini-overline{
+  font-size:clamp(6px,.65vw,9px)!important;letter-spacing:.28em!important;
+  color:#9b784b!important;font-family:Georgia,serif!important;
+}
+.design-art .mini-card.card-face .mini-monogram{
+  font-family:"Cormorant Garamond",Georgia,serif!important;
+  font-size:clamp(25px,3.2vw,43px)!important;line-height:1!important;
+  color:#a5824e!important;margin:2px 0!important;
+}
+.design-art .mini-card.card-face small{
+  font-size:clamp(6px,.62vw,8px)!important;letter-spacing:.2em!important;
+  color:#8d7659!important;
+}
+.design-art .mini-card.card-face strong{
+  max-width:90%!important;font-family:"Cormorant Garamond",Georgia,serif!important;
+  font-weight:500!important;font-size:clamp(15px,1.65vw,23px)!important;
+  line-height:1.04!important;color:#493b2c!important;
+}
+.design-art .mini-card.card-face .mini-rule{
+  width:38%!important;height:1px!important;margin:3px auto!important;
+  background:linear-gradient(90deg,transparent,#b18b52,transparent)!important;
+}
+.design-art .mini-card.card-face .mini-date{
+  font-family:Georgia,serif!important;font-size:clamp(7px,.72vw,10px)!important;
+  letter-spacing:.13em!important;color:#806747!important;
+}
+.design-art .mini-card.card-face .mini-bottom{
+  font-style:normal!important;color:#aa8753!important;font-size:19px!important;
+}
+.design-art .mini-card.family-face-0:after{background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700&auto=format&fit=crop&q=85");opacity:.22}
+.design-art .mini-card.family-face-1:after{background-image:url("https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=700&auto=format&fit=crop&q=85");opacity:.30}
+.design-art .mini-card.family-face-2:after{background-image:url("https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=700&auto=format&fit=crop&q=85");opacity:.30}
+.design-art .mini-card.family-face-3:after{background-image:linear-gradient(135deg,rgba(176,150,108,.3),transparent 42%),url("https://images.unsplash.com/photo-1507504031003-b417219a0aced?w=700&auto=format&fit=crop&q=85");opacity:.25}
+.design-art .mini-card.family-face-4:after{background-image:url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=700&auto=format&fit=crop&q=85");opacity:.30}
+.design-art .mini-card.family-face-5:after{background-image:url("https://images.unsplash.com/photo-1526045478516-99145907023c?w=700&auto=format&fit=crop&q=85");opacity:.27}
+
+/* Premium: printed floral corner and warm ivory stock */
+.design-art .mini-card.tier-face-1{
+ background-image:linear-gradient(180deg,rgba(255,253,248,.79),rgba(255,250,241,.95))!important;
+ border:1px solid #c9b18b!important;box-shadow:inset 0 0 0 4px rgba(255,255,255,.55),0 12px 25px rgba(50,38,26,.17)!important;
+}
+.design-art .mini-card.tier-face-1:before{inset:7px!important;border:1px solid rgba(173,139,91,.55)!important}
+/* Luxury: handmade deckled-paper illusion, double engraved gold rule */
+.design-art .mini-card.tier-face-2{
+ background-image:linear-gradient(145deg,rgba(255,250,239,.82),rgba(246,236,218,.94))!important;
+ border:1px solid #b79762!important;box-shadow:inset 0 0 0 5px rgba(255,255,255,.48),0 16px 30px rgba(50,38,26,.23)!important;
+}
+.design-art .mini-card.tier-face-2:before{inset:10px!important;border:1px solid #b99b6a!important;outline:1px solid rgba(185,155,106,.38);outline-offset:3px}
+/* Exclusive: midnight ink invitation with gold foil lettering and crest */
+.design-art .mini-card.tier-face-3{
+ background-image:linear-gradient(160deg,rgba(31,35,31,.91),rgba(13,20,19,.97))!important;
+ border:1px solid #d5b875!important;color:#f1dfbb!important;
+ box-shadow:inset 0 0 0 5px rgba(211,179,117,.12),0 20px 36px rgba(0,0,0,.38)!important;
+}
+.design-art .mini-card.tier-face-3:after{opacity:.17!important;mix-blend-mode:screen}
+.design-art .mini-card.tier-face-3:before{inset:10px!important;border:1px solid rgba(220,190,130,.75)!important;outline:1px solid rgba(220,190,130,.35);outline-offset:4px}
+.design-art .mini-card.tier-face-3 .mini-overline,
+.design-art .mini-card.tier-face-3 small,
+.design-art .mini-card.tier-face-3 .mini-date,
+.design-art .mini-card.tier-face-3 .mini-bottom{color:#d8bd86!important}
+.design-art .mini-card.tier-face-3 .mini-monogram,
+.design-art .mini-card.tier-face-3 strong{color:#f0d7a1!important}
+.design-art .mini-card.tier-face-3 .mini-rule{background:linear-gradient(90deg,transparent,#e0c17f,transparent)!important}
+/* Keep the card face, not the surrounding suite, as the visual focal point */
+.design-art .mini-card.card-face{z-index:8!important;transform:translateZ(0)}
+.design-art .art-caption{opacity:.78!important}
+@media(max-width:700px){
+ .design-art .mini-card.card-face{padding:10px!important}
+ .design-art .mini-card.card-face strong{font-size:clamp(13px,3vw,19px)!important}
+}
