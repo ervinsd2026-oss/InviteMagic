@@ -2473,3 +2473,25 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 .design-art .mini-card.tier-face-1 .mini-monogram{color:#b18b68!important}
 .design-art .mini-card.tier-face-1 .mini-rule{background:#b99a69!important}
 .design-art .mini-card.tier-face-1 strong{color:#725a4a!important}
+
+/* v48 — use actual public-domain ornamental artwork from FreeSVG, not hand-drawn approximations */
+.design-art .mini-card.tier-face-1 .premium-art{display:none!important}
+.design-art .mini-card.tier-face-1 .premium-real-art{
+ position:absolute!important;inset:0!important;z-index:1!important;display:block!important;
+ width:100%!important;height:100%!important;pointer-events:none!important;overflow:hidden!important;
+}
+.design-art .mini-card.tier-face-1 .premium-real-art img{
+ position:absolute!important;width:54%!important;height:54%!important;object-fit:contain!important;
+ opacity:.92!important;filter:brightness(0) saturate(100%) invert(66%) sepia(18%) saturate(610%) hue-rotate(5deg) brightness(91%) contrast(88%)!important;
+}
+.design-art .mini-card.tier-face-1 .premium-real-art.tr img{right:-2%!important;top:-2%!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.tl img{left:-2%!important;top:-2%!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.frame img,
+.design-art .mini-card.tier-face-1 .premium-real-art.softframe img,
+.design-art .mini-card.tier-face-1 .premium-real-art.four img{inset:0!important;width:100%!important;height:100%!important;object-fit:fill!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.softframe img{opacity:.64!important;transform:scale(.94)!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.opposite img:first-child{right:-5%!important;top:-4%!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.opposite img:last-child{left:-5%!important;bottom:-4%!important;transform:rotate(180deg)!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.ornate img:first-child{right:-5%!important;top:-4%!important}
+.design-art .mini-card.tier-face-1 .premium-real-art.ornate img:last-child{left:-5%!important;bottom:-4%!important;transform:rotate(180deg)!important;opacity:.62!important}
+.design-art .mini-card.tier-face-1>*:not(.premium-art):not(.premium-real-art){position:relative!important;z-index:2!important}
