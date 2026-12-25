@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e9">
+  <meta name="description" content="InviteMagic — eleganti, personalizēti ielūgumi taviem īpašajiem mirkļiem.">
+  <title>InviteMagic — Tavs īpašais mirklis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">Radi ielūgumus, kas paliek atmiņā</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="InviteMagic sākums"><span class="brand-mark">✧</span> Invite<span>Magic</span></a>
+    <nav class="main-nav">
+      <a href="#catalog" data-i18n="navCatalog">Dizaini</a>
+      <a href="#how" data-i18n="navHow">Kā tas strādā</a>
+      <a href="#pricing" data-i18n="navPricing">Cenas</a>
+    </nav>
+    <div class="header-actions">
+      <label class="sr-only" for="language">Language</label>
+      <select id="language" aria-label="Language">
+        <option value="lv">LV</option><option value="en">EN</option><option value="ru">RU</option>
+      </select>
+      <a class="button button-small" href="#create" data-i18n="createButton">Izveidot ielūgumu</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">PERSONALIZĒTI IElŪGUMI</p>
+        <h1 data-i18n="heroTitle">Tavs īpašais<br><em>mirklis.</em></h1>
+        <p class="hero-text" data-i18n="heroText">Pārvērt skaistus notikumus neaizmirstamās atmiņās ar elegantiem, paša veidotiem ielūgumiem.</p>
+        <div class="hero-actions">
+          <a class="button" href="#catalog" data-i18n="exploreButton">Apskatīt dizainus</a>
+          <a class="text-link" href="#create" data-i18n="startFromScratch">Izveidot no nulles ↗</a>
+        </div>
+        <div class="hero-note"><span>✦</span> <span data-i18n="heroNote">Izveido. Personalizē. Saglabā.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Elegants ielūguma paraugs">
+        <div class="flower flower-one">✿</div><div class="flower flower-two">❀</div>
+        <div class="invitation-card">
+          <div class="card-frame">
+            <div class="card-sparkle">✧</div>
+            <p class="invite-kicker">YOU ARE INVITED</p>
+            <div class="card-rule"></div>
+            <p class="invite-script">A special<br>celebration</p>
+            <p class="invite-name">SOPHIA</p>
+            <p class="invite-detail">SATURDAY · 18:00</p>
+            <p class="invite-detail">RIGA, LATVIA</p>
+            <div class="card-bottom">✧</div>
+          </div>
+        </div>
+        <div class="hero-stamp">MADE<br>WITH LOVE</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span data-i18n="trust1">✧ Tavi noteikumi, tavs dizains</span>
+      <span data-i18n="trust2">✧ Tūlītējs priekšskatījums</span>
+      <span data-i18n="trust3">✧ Saglabā drukai PDF formātā</span>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="catalogEyebrow">ATRODI SAVU STILU</p><h2 data-i18n="catalogTitle">Ielūgumi katram <em>notikumam</em></h2></div>
+        <p data-i18n="catalogText">Izvēlies notikumu un atrodi dizainu, kas atspoguļo tavu svētku noskaņu.</p>
+      </div>
+      <div class="category-chips" id="categories"></div>
+      <div class="catalog-grid" id="designGrid"></div>
+      <p class="catalog-footnote" data-i18n="catalogFootnote">Katalogā paredzēti 66 dizaini. Šī ir pirmā versija — dizainu vizuālie paraugi un pilnais katalogs tiks papildināti.</p>
+    </section>
+
+    <section class="create-section" id="create">
+      <div class="create-intro">
+        <p class="eyebrow" data-i18n="editorEyebrow">TAVA RADOŠĀ TELPA</p>
+        <h2 data-i18n="editorTitle">Izveido savu <em>ielūgumu</em></h2>
+        <p data-i18n="editorText">Pielāgo tekstu un apskati izmaiņas uzreiz. Kad esi gatavs, vari saglabāt drukāšanai PDF formātā.</p>
+      </div>
+      <div class="editor">
+        <div class="editor-controls">
+          <label><span data-i18n="nameLabel">Vārds / notikums</span><input id="editName" value="Tavs īpašais notikums" maxlength="60"></label>
+          <label><span data-i18n="dateLabel">Datums un laiks</span><input id="editDate" value="2027. gada 15. maijā · 18:00" maxlength="60"></label>
+          <label><span data-i18n="placeLabel">Vieta</span><input id="editPlace" value="Rīga, Latvija" maxlength="60"></label>
+          <label><span data-i18n="messageLabel">Papildu teksts</span><textarea id="editMessage" rows="3" maxlength="180">Būsim priecīgi svinēt šo dienu kopā ar Tevi!</textarea></label>
+          <label><span data-i18n="colorLabel">Akcenta krāsa</span><select id="editColor"><option value="#a77c63">Silts zelts</option><option value="#b77c88">Blush rozā</option><option value="#667d70">Salvijas zaļš</option><option value="#6d6a86">Lavanda</option></select></label>
+          <button class="button" id="printButton" type="button" data-i18n="downloadButton">Saglabāt kā PDF</button>
+          <small data-i18n="pdfHint">Atvērsies drukas logs — izvēlies “Save as PDF”.</small>
+        </div>
+        <div class="preview-wrap">
+          <div class="preview-label" data-i18n="previewLabel">TAVS PRIEKŠSKATĪJUMS</div>
+          <article class="live-invite" id="liveInvite">
+            <div class="live-frame">
+              <div class="live-ornament">✧</div>
+              <p class="live-kicker">YOU ARE INVITED</p>
+              <h3 id="previewName">Tavs īpašais notikums</h3>
+              <p class="live-message" id="previewMessage">Būsim priecīgi svinēt šo dienu kopā ar Tevi!</p>
+              <div class="live-divider"></div>
+              <p id="previewDate">2027. gada 15. maijā · 18:00</p>
+              <p id="previewPlace">Rīga, Latvija</p>
+              <div class="live-ornament">✧</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="section-heading centered"><div><p class="eyebrow" data-i18n="howEyebrow">VIENKĀRŠI UN SKAISTI</p><h2 data-i18n="howTitle">Trīs soļi līdz <em>īpašam ielūgumam</em></h2></div></div>
+      <div class="steps">
+        <div class="step"><span>01</span><h3 data-i18n="step1Title">Izvēlies dizainu</h3><p data-i18n="step1Text">Atrodi notikumam un noskaņai piemērotāko ielūgumu.</p></div>
+        <div class="step"><span>02</span><h3 data-i18n="step2Title">Personalizē</h3><p data-i18n="step2Text">Pievieno vārdus, datumu, vietu un savu īpašo vēstījumu.</p></div>
+        <div class="step"><span>03</span><h3 data-i18n="step3Title">Saglabā un dalies</h3><p data-i18n="step3Text">Sagatavo ielūgumu drukai vai nosūti digitāli.</p></div>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="section-heading centered"><div><p class="eyebrow" data-i18n="pricingEyebrow">IZVĒLIES SAVU LĪMENI</p><h2 data-i18n="pricingTitle">Skaists dizains ikvienam <em>budžetam</em></h2></div></div>
+      <div class="price-grid">
+        <article class="price-card"><p class="tier">FREE</p><div class="price">€0.00</div><p data-i18n="freeDesc">Vienkārši un skaisti sākumam.</p><ul><li data-i18n="freeFeature1">6 bezmaksas dizaini</li><li data-i18n="freeFeature2">Teksta personalizēšana</li><li data-i18n="freeFeature3">PDF saglabāšana</li></ul><a href="#catalog" class="price-link" data-i18n="chooseDesign">Izvēlēties dizainu</a></article>
+        <article class="price-card"><p class="tier">PREMIUM</p><div class="price">€4.99</div><p data-i18n="premiumDesc">Elegants dizains īpašiem mirkļiem.</p><ul><li data-i18n="premiumFeature1">20 Premium dizaini</li><li data-i18n="premiumFeature2">Personalizēšana</li><li data-i18n="premiumFeature3">Drukai gatavs PDF</li></ul><a href="#catalog" class="price-link" data-i18n="viewDesigns">Apskatīt dizainus</a></article>
+        <article class="price-card featured"><div class="popular" data-i18n="popular">POPULĀRĀKAIS</div><p class="tier">LUXURY</p><div class="price">€6.99</div><p data-i18n="luxuryDesc">Izsmalcinātas detaļas un noskaņa.</p><ul><li data-i18n="luxuryFeature1">20 Luxury dizaini</li><li data-i18n="luxuryFeature2">Papildu stila iespējas</li><li data-i18n="luxuryFeature3">Drukai gatavs PDF</li></ul><a href="#catalog" class="price-link" data-i18n="viewDesigns">Apskatīt dizainus</a></article>
+        <article class="price-card"><p class="tier">EXCLUSIVE</p><div class="price">€9.99</div><p data-i18n="exclusiveDesc">Īpašs noformējums neaizmirstamam iespaidam.</p><ul><li data-i18n="exclusiveFeature1">20 Exclusive dizaini</li><li data-i18n="exclusiveFeature2">Premium personalizēšana</li><li data-i18n="exclusiveFeature3">Digitālo animāciju koncepts</li></ul><a href="#catalog" class="price-link" data-i18n="viewDesigns">Apskatīt dizainus</a></article>
+      </div>
+      <p class="payment-note" data-i18n="paymentNote">Piezīme: tiešsaistes maksājumi vēl nav pieslēgti. Maksas dizainu iegāde tiks aktivizēta nākamajā izstrādes posmā.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">✧</span> Invite<span>Magic</span></a><p data-i18n="footerText">Radīts taviem skaistākajiem mirkļiem.</p><small>© 2026 InviteMagic</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
