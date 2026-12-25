@@ -2440,3 +2440,36 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
  background:transparent!important;padding:0!important;
 }
 #liveInvite .live-frame:before,#liveInvite .live-frame:after{display:none!important;content:none!important}
+
+
+/* v47 — seven distinct Premium invitation compositions, drawn into the card face */
+.design-card.tier-1 .mini-card:after,
+.design-art .mini-card.tier-face-1:after{
+ content:none!important;background:none!important;display:none!important;
+}
+.design-art .mini-card.tier-face-1:before{
+ content:""!important;inset:0!important;border:0!important;outline:0!important;
+ background:none!important;box-shadow:none!important;
+}
+.design-art .mini-card.tier-face-1{
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+ background:linear-gradient(145deg,#fffdf8 0%,#fbf5ec 52%,#f4e9dc 100%)!important;
+ border:1px solid #c9b18b!important;
+ box-shadow:inset 0 0 0 4px rgba(255,255,255,.72),0 12px 25px rgba(50,38,26,.17)!important;
+ color:#765f4e!important;
+}
+.design-art .mini-card.tier-face-1 .premium-art{
+ position:absolute!important;inset:0!important;display:block!important;
+ width:100%!important;height:100%!important;z-index:1!important;
+ pointer-events:none!important;overflow:hidden!important;
+}
+.design-art .mini-card.tier-face-1 .premium-art-svg{
+ display:block!important;width:100%!important;height:100%!important;
+}
+.design-art .mini-card.tier-face-1>*:not(.premium-art){
+ position:relative!important;z-index:2!important;
+}
+.design-art .mini-card.tier-face-1 .mini-overline{color:#947b68!important}
+.design-art .mini-card.tier-face-1 .mini-monogram{color:#b18b68!important}
+.design-art .mini-card.tier-face-1 .mini-rule{background:#b99a69!important}
+.design-art .mini-card.tier-face-1 strong{color:#725a4a!important}
