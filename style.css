@@ -1437,3 +1437,85 @@ body{background:#120c08;color:#f7ead5;font-family:"Cormorant Garamond",Georgia,s
 #liveInvite.selected-tier-3 .live-frame:before{content:"";position:absolute;inset:14px;border:1px solid rgba(158,119,57,.6);pointer-events:none}
 #liveInvite.selected-tier-3 .live-frame h3,#liveInvite.selected-tier-3 .live-message,#liveInvite.selected-tier-3 .live-frame>p{color:#57432b!important}
 #liveInvite.selected-tier-3 .live-ornament{color:#a27a40!important}
+
+
+/* INVITEMAGIC — bespoke invitation artwork, not one repeated card */
+.design-art{isolation:isolate;overflow:hidden}
+.design-art .art-frame,.design-art .art-motif{position:absolute;display:block;pointer-events:none}
+.design-art .art-frame{z-index:2;inset:8%;border:1px solid rgba(164,132,88,.58);opacity:.9}
+.design-art .art-motif{z-index:4;width:74px;height:74px;left:8%;top:9%;opacity:.78}
+.design-art .art-motif i{position:absolute;display:block}
+.design-art .art-motif i:nth-child(1){width:24px;height:40px;left:25px;top:3px;border-radius:100% 0 100% 0;transform:rotate(8deg)}
+.design-art .art-motif i:nth-child(2){width:22px;height:37px;left:7px;top:22px;border-radius:100% 0 100% 0;transform:rotate(-52deg)}
+.design-art .art-motif i:nth-child(3){width:22px;height:37px;left:42px;top:24px;border-radius:100% 0 100% 0;transform:rotate(52deg)}
+.design-art .art-motif i:nth-child(4){width:18px;height:31px;left:27px;top:38px;border-radius:100% 0 100% 0;transform:rotate(180deg)}
+.design-art .art-motif i:nth-child(5){width:12px;height:12px;left:30px;top:29px;border-radius:50%}
+.design-art .art-motif i:nth-child(6){width:1px;height:52px;left:35px;top:19px;transform:rotate(28deg);transform-origin:top}
+.design-art .mini-card{z-index:5!important}
+.design-art .suite-seal{z-index:7!important}
+
+/* 01 — Heirloom: ivory arch, restrained engraved frame */
+.design-art.family-0{background:linear-gradient(135deg,#d9cdbb,#f4eee4 48%,#c9b99f)!important}
+.design-art.family-0 .art-frame{inset:7% 15%;border:1px solid #b69a70;border-radius:48% 48% 2px 2px / 22% 22% 2px 2px;box-shadow:inset 0 0 0 5px rgba(255,255,255,.35)}
+.design-art.family-0 .art-motif{left:auto;right:9%;top:10%;transform:scale(.72);opacity:.52}
+.design-art.family-0 .art-motif i{background:#a68a62}
+.design-art.family-0 .mini-card{width:66%!important;height:83%!important;border:1px solid #c5ad8c!important;border-radius:48% 48% 2px 2px / 17% 17% 2px 2px!important;background:linear-gradient(145deg,#fffefa,#f5eddf)!important}
+.design-art.family-0 .mini-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(174,142,95,.5);border-radius:inherit}
+
+/* 02 — Atelier: editorial split, botanical photograph and asymmetry */
+.design-art.family-1{background:linear-gradient(115deg,#27372e 0 29%,#d6c6ad 29% 31%,#f4eee4 31% 100%)!important}
+.design-art.family-1 .art-frame{inset:9% 7% 9% 34%;border:0;border-left:1px solid #a68a62}
+.design-art.family-1 .art-motif{left:5%;top:18%;transform:scale(1.05) rotate(-17deg)}
+.design-art.family-1 .art-motif i{background:#a7b49b}
+.design-art.family-1 .mini-card{width:61%!important;height:80%!important;margin-left:20%!important;align-items:flex-start!important;text-align:left!important;padding:24px 17px!important;background:linear-gradient(90deg,rgba(255,252,245,.97),rgba(255,252,245,.9))!important;border:0!important;box-shadow:0 18px 34px rgba(34,30,24,.24)!important}
+.design-art.family-1 .mini-card:after{content:"";position:absolute;right:0;top:0;width:30%;height:100%;background:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=420&auto=format&fit=crop&q=80") center/cover;opacity:.5;mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.design-art.family-1 .mini-card>*{position:relative;z-index:2}
+.design-art.family-1 .mini-monogram{align-self:flex-end!important}
+
+/* 03 — Jardin: botanical vellum suite, sage and pressed-flower mood */
+.design-art.family-2{background:linear-gradient(145deg,#65745f,#d5d4bd 52%,#9ba58d)!important}
+.design-art.family-2 .art-frame{inset:6%;border:1px solid rgba(250,246,225,.8);outline:1px solid rgba(45,65,46,.3);outline-offset:4px}
+.design-art.family-2 .art-motif{left:4%;top:7%;transform:scale(1.25) rotate(-12deg)}
+.design-art.family-2 .art-motif i{background:#d9d8bd}
+.design-art.family-2 .mini-card{width:67%!important;height:81%!important;background:rgba(255,251,238,.91)!important;border:1px solid #c6b995!important;box-shadow:0 17px 36px rgba(32,47,33,.28)!important}
+.design-art.family-2 .mini-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(107,128,95,.45)}
+.design-art.family-2 .suite-vellum{display:block!important;z-index:6!important;inset:12% 9%!important;background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.5)!important;transform:rotate(5deg)!important}
+
+/* 04 — Architecture: modern gallery invitation with geometric borders */
+.design-art.family-3{background:linear-gradient(90deg,#c9bda9 0 18%,#f2eee7 18% 82%,#c9bda9 82%)!important}
+.design-art.family-3 .art-frame{inset:6% 12%;border:1px solid #827763;outline:1px solid rgba(130,119,99,.42);outline-offset:5px}
+.design-art.family-3 .art-motif{left:auto;right:5%;top:auto;bottom:7%;transform:scale(.7) rotate(45deg)}
+.design-art.family-3 .art-motif i{background:#a18b68}
+.design-art.family-3 .mini-card{width:67%!important;height:82%!important;background:#f8f6f0!important;border:0!important;box-shadow:0 14px 28px rgba(57,49,39,.2)!important}
+.design-art.family-3 .mini-card:before{content:"";position:absolute;inset:10px;border:1px solid #b7a88f}
+
+/* 05 — Velvet: dark couture, double gilt and crest */
+.design-art.family-4{background:radial-gradient(ellipse at 50% 35%,#65503b,#171411 76%)!important}
+.design-art.family-4 .art-frame{inset:6%;border:1px solid #d2b478;outline:1px solid rgba(210,180,120,.5);outline-offset:5px}
+.design-art.family-4 .art-motif{left:50%;top:4%;transform:translateX(-50%) scale(.8)}
+.design-art.family-4 .art-motif i{background:#d9bd82}
+.design-art.family-4 .mini-card{width:68%!important;height:82%!important;background:linear-gradient(145deg,#342820,#171411)!important;color:#f1dfbd!important;border:1px solid #d2b478!important;outline:1px solid rgba(210,180,120,.7)!important;outline-offset:5px!important;box-shadow:0 20px 38px rgba(0,0,0,.45),inset 0 0 24px rgba(218,184,121,.1)!important}
+.design-art.family-4 .mini-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(218,184,121,.4)}
+.design-art.family-4 .mini-card strong,.design-art.family-4 .mini-monogram,.design-art.family-4 .mini-bottom{color:#e6c98f!important}
+
+/* 06 — Pearl: sculpted scallop, silk ribbon and warm pearl stock */
+.design-art.family-5{background:linear-gradient(135deg,#b6a58e,#f5eee2 45%,#d8c8b3)!important}
+.design-art.family-5 .art-frame{inset:9% 13%;border:1px solid rgba(255,255,255,.9);border-radius:45% 45% 3px 3px / 17% 17% 3px 3px;box-shadow:0 0 0 5px rgba(176,151,117,.16)}
+.design-art.family-5 .art-motif{left:50%;top:7%;transform:translateX(-50%) scale(.7)}
+.design-art.family-5 .art-motif i{background:#b49b79}
+.design-art.family-5 .mini-card{width:69%!important;height:82%!important;border-radius:44% 44% 2px 2px / 15% 15% 2px 2px!important;background:linear-gradient(145deg,#fffefa,#eae0d1)!important;border:1px solid #c8b493!important;box-shadow:0 16px 32px rgba(72,58,43,.2)!important}
+.design-art.family-5 .suite-ribbon{display:block!important;z-index:6!important;left:16%!important;top:8%!important;width:9%!important;height:85%!important;background:linear-gradient(90deg,#9a7958,#ead8b9,#a98a65)!important;transform:rotate(-8deg)!important}
+.design-art.family-5 .suite-seal{display:grid!important;z-index:8!important;left:13%!important;right:auto!important;bottom:16%!important}
+
+/* Tier finishes are intentionally unmistakable */
+.design-card.tier-0 .art-frame{opacity:.42}
+.design-card.tier-0 .art-motif{opacity:.3;transform:scale(.55)}
+.design-card.tier-1 .art-frame{inset:7%;border-width:1px;box-shadow:0 0 0 5px rgba(255,255,255,.16)}
+.design-card.tier-1 .art-motif{opacity:.78}
+.design-card.tier-2 .art-frame{inset:5%;border:1px solid #c7a978;outline:1px solid rgba(255,255,255,.75);outline-offset:4px}
+.design-card.tier-2 .mini-card{outline:1px solid rgba(190,157,103,.72)!important;outline-offset:5px!important}
+.design-card.tier-2 .suite-seal{display:grid!important}
+.design-card.tier-3 .art-frame{inset:4%;border:1px solid #dfc28a;outline:1px solid rgba(223,194,138,.55);outline-offset:5px;box-shadow:inset 0 0 25px rgba(220,190,130,.08)}
+.design-card.tier-3 .mini-card{outline:2px double #c7a66e!important;outline-offset:7px!important}
+.design-card.tier-3 .art-motif{opacity:1;filter:drop-shadow(0 2px 5px rgba(0,0,0,.4))}
+@media(max-width:700px){.design-art .art-motif{transform:scale(.72)}}
